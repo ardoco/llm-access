@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:3611ccce46e75fd832d2d7ec09446dbe1e705864ce45940d567f294ff26176b6",
+  "pageVersion": "sha256:2b301877838b96f5b79ef9943226cf589c9053e77274dc4cd7c66078f43d711f",
   "claims": [
     {
       "id": "claim_1ab7c570d759475992727836a5d6aa47",
@@ -11,8 +11,8 @@
           "version": "repo-lines-v1:sha256:095f7d9fbbc80c76d2ce1c89f0ac4a747616c2a01e7353a2d77109a70dffa93c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE0Yzk4ZDdiNGZlMzRlMzg2NzkxM2I4ODUxZmQzOGE0M2YxYTI3ODNjZDM0MDUxZDNjMzdjMTFkY2ExN2Y2ODIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNkNjcyYWIzYzkzZTI5MmM4ZGJhZWI2YTg3N2RkNGIxMWJhZTUzMTIyZDcwMDk1YTdjMjI4ZjkzNjIwOGQzNGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRlZGNkMDRlNjNkNWRjMmJhNTlkYTNlZGI4NGRhZDM4YjVjM2EyMzM1NTg5MGJjNGY3MzFjOTlkOWU1NWRhNDEifQ"
         },
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManagerTest.java#L165-L175",
-          "version": "repo-lines-v1:sha256:63b1c7b71c131c743a173316446177be7da55e0ed69dbeb00b9bf0e055562338:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjZjA5ZWIwYzU3NDRmYjk3MzMxYjk4ZmYzZmJmMDVhNjAyYmEzZjdmNjdlNWRhNWJlOTA5NTAzM2Y2MjU4MjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJjOGQ2MzNiOTQwZjc2ZjZjYTk0MzM2M2ZlNzkwMjI0Nzc5N2EwZDI2NWMxZGJmNWFjODQxOTczN2I3NGVkZjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBkMTYzYTRmOTc3NjcxZWU5NDhjOGJkY2Y2ODdjNmM3NWQ2NTdjYjZiZmNiZmU0ZGFhYzkyMWQ2MDJlMmUwNGQifQ"
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManagerTest.java#L232-L242",
+          "version": "repo-lines-v1:sha256:97333afc4358a30ffb51131c7ed2024abe275ff938841f397ca6c04464b227a6:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjZjA5ZWIwYzU3NDRmYjk3MzMxYjk4ZmYzZmJmMDVhNjAyYmEzZjdmNjdlNWRhNWJlOTA5NTAzM2Y2MjU4MjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRiYzQ1MmQ5MTdiMTY2NTE1NTE3MTZlMjc0NjEzMDk5MThkZTFhNjczYzhmZGY3Zjc5YTcyN2M0MTk3ZTA4NWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBkMTYzYTRmOTc3NjcxZWU5NDhjOGJkY2Y2ODdjNmM3NWQ2NTdjYjZiZmNiZmU0ZGFhYzkyMWQ2MDJlMmUwNGQifQ"
         }
       ]
     },
@@ -49,24 +49,24 @@
       "statement": "All cache configuration is read from the CacheManager's EnvironmentProvider at two distinct times: CACHE_HIERARCHY (default LOCAL) and CACHE_REPLACEMENT_STRATEGY (default NONE) are read once at construction, while the Redis connection settings are read when a cache is first requested via getCache — a manager configured for REDIS performs no network I/O until that first call. The cache directory is not an environment variable: it is set in code via CacheManager.setCacheDir (null selects the default cache directory, which is created if missing), and getDefaultInstance throws IllegalStateException until setCacheDir has been called.",
       "evidence": [
         {
-          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java#L146-L148",
-          "version": "repo-lines-v1:sha256:3bac875fba9eab985e08128e939b354d94ada3bae9accb866d076ac8e8c4026b:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGJkOTE5NDk3NTIwMDViNzA2ODdmMmZhNDc4NWZhMmZjNmJhMWY3ZjQ3NjUxOWM0NmVmMGVjMTk0Mzg2NzgxMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNmFmNzE4YWY0NzAxNjFiMjA4YjM0YTY5OTg2OTM4MjBmN2ZjYmFlYTJkMzMzN2U3OGVjYjllODU0ZjM2ZGIzZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWRjMTI1ZDVjMjRkOTM2MzUyYjQzOWIyOTRiMDk0ZjJlZDY5YjE0MDMwYjIzNzc4Nzc5YWMzZWQ5YTcwMzE5NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmVhNjc5YjhjMWJlYWM3MGY1NzJlNjY2ZDVhYWVjY2U0MmEzNmRlZDAwMjdhYzFlODlkMzgwMDFkMDE4MTY2NCJ9"
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java#L145-L153",
+          "version": "repo-lines-v1:sha256:334aed48e13df72902e8a566494c4130e8f1f44e5b800fff59d6a691a65138aa:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTY3NjMwODY0OTQwYTkxODFjMTNiNzM3ZTM0NWIwMGQ0NTYwOTQ5NjU1NDlmNmM5MzE4ZGFmZDlkZjkxOWVkMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjE3NjY3OTE3NzQyODlkYTI2OWE5N2FhZTY2NmY4MDQ1ZTg2ZDYzMDAzOGIxZGNjNzNiYzk5MTg5ZGVlZDFiNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjI4NWIzMWYxMjBkYjk3YmI2NjNkNjA0YjI2NDNjOWJiZWMyMDZiMDY5NzYwMjhmNzk3YWY5OTlkNjQxMGIzYyJ9"
         },
         {
-          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java#L186-L190",
-          "version": "repo-lines-v1:sha256:2d1a94b0bbb52cf3b6d490c2eade0eeb5cbb443680f847be88a662b8df6dc8dd:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmIxZWIzNjllNjRhNjJhZTYzYzI3ZTY0NGM3MTBmZjg3MDRiMjdhMzA2OTVkM2UxYmYxN2U4ZTVmNzYzNzA1NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjFjNmI5MDQ0MTM2NzcyN2I1YjczNDdjNWU2NjU3MzA3YWI4NGQ1YmZmMTYxOTMzOTZjMjNkYzY2M2NhMTE0MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjAzMDUxZDJiM2NmNjdiNmY3ZDI1MzM0ZjhkZjE4OWNhZTUyYTg0NDRhNTQ0YWNmMzliZjUxODRiZDNkNjYxOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDkxYjFmZDczNjAwM2ExZDVmOWZlYzBlOWZiYzUwNWRiMmFkZTgwMzVjYmJjNjVjNjgwZTMyNGY5NzFkM2M4ZSJ9"
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java#L183-L195",
+          "version": "repo-lines-v1:sha256:a3100ba4b064edb70ae71ef00989bf07c9fb65fc550fe6f46c22fed6bd4ebac1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM5Y2JiYzY1NDY5ZGIxY2EyODQyZWZkOTdkZjdlZTJjZTZjYzE1NzE0ODJkMDFhMThiNzkwYTEwYzdjNTEwZjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiMTk2MzhjMDA2Y2FjYzE3OGJhNmUzN2MzYzkwZjY2OWExNWJjYTI1ODU3NmJjYmQ4MThiZTI4NGFhYTUxYjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE0N2RmYWVjYzdmYjk4MDYyNjdjNmI4NGU3OTViMzk5ZGM2MjRhMDhkYjMxMWFkODU2M2FkZjY1MjZjMTQ3NWQifQ"
         },
         {
-          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java#L65-L80",
-          "version": "repo-lines-v1:sha256:1409c5d9820c52e81ff36712b98c54494f4a068bbff47009e6109d320f1b8d2a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjczOTY0ZDQ0YzEwMDNiMzBiZThkYzkxODFiZjRiMWZmNDk3OWZmMWM5ZGVlYWRjMWYzMGUyMzAwODAwODJiNjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA4M2UwZWE1NGVkYTJmNGZkNTM2MzM3NmYwZDU4M2ZmZDQ2MTNlNGEyYTM2Y2QxNTAxMTQ0YTFmNDMzMTczMTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRlZjEwODQwNGYzZjViZDU0ZmFhODFhYTY4ZGEzYWY3YmE1MWY4ZDY0MTNhN2UxYmJmZGEwMjhlYmE0Yzc0YjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImYwOWYxZGMzMmE3Y2FlZDk4MDcwNjc2N2RlMzE2MjA0M2NkY2Y1OTU5NzQwNmU3ZjFmZjMzOWEzOGRjMjA4MjMifQ"
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java#L62-L93",
+          "version": "repo-lines-v1:sha256:80325aa160957ccc0d4f12cb3dfce7fdcca7a059d6dccc7894e2fa0dcd28bb2f:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUzMjlmYjJiMTE1YTI4YzYzYmZhNDk5MjA1YTE2ZmJmNmEzYjY2OTc3YWUwMWU2NjhiNTg5NjIwYWFlYmU1NjgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk0NWEwM2JlMWY2YzlmNmZlYWJiM2UzNWNkY2RhNjY4YjFiYzAyNWJjNTIxZWYxMWMwYmZiNDdlNWUxODQ4MTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ2ODU4ZTRlZmVhMWQ3ZTJlZGE1NzQ4ZGE2ZTE4OWJiYmJiNzI5NmQ4OTZiNzdkZThjNTViMjdjNzE5MzBkOTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdiOTc5NzRkNGVmYTdhZDMyZGIyNWNkNjRlMTdkZmJjYjRlOWQ0Nzc1N2Y1NTgxNDAwYTgwYTJlMzE0ODQ3MDUifQ"
         },
         {
-          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java#L94-L120",
-          "version": "repo-lines-v1:sha256:a15ad6560ed52711cbf4d5c262cdccab589ca0c5b03c36b890ab0793d899216b:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYxNWExMTcwZjY0NjI2ZDhkYjAwYzYzOGRjMzkwYzlmODk5ZTQ0YzY0M2UyNWUzZWM2NTFlN2YwOTgyM2MzZTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2YjA0NDkxNDY5NzIyZTgzNjNhOTRlNDA0NDUzOGUwMTNhMmEyMTdlMzZiMWU1NjhiYTYwYWNiN2I0YzhmMmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNjMmRkNTg3YTZiM2I2MWI0OWNjYThhZDYyMzdkNGE0NWI5M2M2MTI4YzdhM2JlZDQ0Mjk5ZDE1Y2FiYzIwMTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVkY2UyODRjMzllNmJjMzYyZDQ4MjcxOTEzNjQ0MDlmODY4M2UxZTA2OTQzODU1ZTZiN2QwNDEyMWZhNWY1M2QifQ"
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java#L95-L125",
+          "version": "repo-lines-v1:sha256:7bdd03a60cd3585429982a72bad489038537cff6874a8c9817df97627ef55b17:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM1ODU4YWFjYWIwZDJhNDFkYWJlYWI0NDMxNGU2YTk1NDkyM2M1YjFiODhmZGRhNGZmODYxMzFhMGRkMjg2MjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMzYjM2MTNlYjkwOTEyYzU5NzY3NzRhNjg5NmQ2Mjc4OTk2MzAwYTU3YzcwMzU3YzdmOWVhYTQ0ODg5NTg5MjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjczMDcxMjZkYTZiMjE4ZmQwNmQzOGZiNjdiOTE2ZTI3YjQzODdmYTgzYjM4ODllMzdhODU4MjgxYTFiZGNmNTgifQ"
         },
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManagerTest.java#L131-L141",
-          "version": "repo-lines-v1:sha256:3e0b49c330a9b5cd684148cb027413ae1aa96e739707fda695a058626567326c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjczZWU1N2YwYmYzYWUzMzNmZDE0MjVlYTMyYTFjZThlMmQ1ZDczZjhkOWRmZWU1Njc0NmZmYzA0MTJiYTVmZjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE3MGNlN2NkNzQyMjZlMDdlMTcyYjQ2MTQ3NmFhMGFiNDJjYTQ0ODAwYmU5MjcwNTIxMzQ3MjBlZjE4YmNlNjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY2MWRmNDNhNzdjY2U5NDA0YzdhMDVjMTExM2NhZDA1OTk3MjQ4NDZjZWE2ZDAxNGY1NTIwYzg5YmUxZDRhMTAifQ"
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManagerTest.java#L195-L205",
+          "version": "repo-lines-v1:sha256:7dbb12a3d7d1833173234615efbc9b85be75a2219708ee451aaed70a7fe5c3b8:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjZjA5ZWIwYzU3NDRmYjk3MzMxYjk4ZmYzZmJmMDVhNjAyYmEzZjdmNjdlNWRhNWJlOTA5NTAzM2Y2MjU4MjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFkYWQzNWRhNGZkZTlhZGM2ZDJkOWEwMTg4NGJjMTI0ZjhmOGRmZTExNTliMmIzOGFhOTlhYzY5MzE3MzQ5YTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM2YzEyMzQyZDZlNThhZTIxZWI2MjNmMWY0YzFjZmFjYmJkMTE2MjE0OTdhOTQ2NWQ3OWEwZjg3MGMwNjc0NzIifQ"
         }
       ]
     },
@@ -75,7 +75,7 @@
       "statement": "CACHE_HIERARCHY is a comma-separated, case-insensitive list of cache types ordered primary first; in a layered hierarchy every put is write-through to all layers, every get consults all layers and backfills a value present in one layer into the layer that lacks it (in either direction), and under the default NONE conflict strategy the primary (first-listed) layer's value wins when two layers disagree.",
       "evidence": [
         {
-          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java#L273-L290",
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java#L268-L285",
           "version": "repo-lines-v1:sha256:002a238a316362601c93881069b4c16327ac8999c1cec259395f87e47b83884b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk5ZmVjMDgyNGE0MTQwM2EwOWNkMTYzNWY4ZTBjYTc1M2EzYjNkZjFhNTZhNGRkYzlkN2I0ZWRiN2VkMGFjMzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNkOWI5ODVhZTZjZGM3Mjk4OGI0OGZlMzcyODc3MjJiODk0MjMxZTllYWFmOTA4NjFmMmRjMWI5ZGY1OGRlMjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjEwYzcyM2U3MzFhNzFhMjgzOTM1YjE0Yzk4OGIyODg1ZjQ4MjI1MTIwOGVhYjUzMzlhMjM4NDZjZDY4ZDM1NzgifQ"
         },
         {
@@ -90,23 +90,27 @@
     },
     {
       "id": "claim_f6f7195069d84673bc70caf37b5af94f",
-      "statement": "The LOCAL layer keeps entries in memory and persists them atomically (temp file plus REPLACE_EXISTING copy) only on write(), auto-flushing solely once more than MAX_DIRTY (50) modifications have accumulated; CacheManager.flush() cascades to every cache it handed out, while the Redis-backed flush is a no-op because Redis persists immediately — so a run that relies on the local cache directory must end with an explicit CacheManager.flush().",
+      "statement": "The LOCAL layer keeps entries in memory and persists them atomically (temp file plus REPLACE_EXISTING copy) only on write(), auto-flushing solely once more than MAX_DIRTY (50) modifications have accumulated; the first local-cache access registers a JVM shutdown hook that flushes every registered local cache on normal JVM exit (a failing cache is logged, not fatal), and local caches for the same file are shared across CacheManager instances. CacheManager.flush() cascades to every cache it handed out, while the Redis-backed flush is a no-op because Redis persists immediately — so an explicit CacheManager.flush() at the end of a run remains the recommended contract (the hook does not cover abnormal termination, and only a flush guarantees complete files while the process is still running).",
       "evidence": [
         {
-          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java#L294-L298",
-          "version": "repo-lines-v1:sha256:04c60936a85e1ff541f19c1c70c61f3a9c60684383c40b9c09ff518e825a2214:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGI1N2I1YWQzOGU5NzU4MDk0NzI0NTk3NTZlMTE3NTA3NzdlMThmOWFhYTk2NWYzYTNhMGI3NWViYTI3ZWQwZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTgwZWUyMTZkNTVhOTdlZDFjMjYxOGVkMDhkN2IzMjYyNWFjNzNmNWQzZmVlNWJkNDgyNjM1NTI3MDRmODYxYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTBjNzIzZTczMWE3MWEyODM5MzViMTRjOTg4YjI4ODVmNDgyMjUxMjA4ZWFiNTMzOWEyMzg0NmNkNjhkMzU3OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTk5YmRlZmVlYWNhNjM0MGUwMjkwZGM4NmU4ODljODlkNWUxODlhYTViYTQ0YjU4NWIzYjcwNzM0ZjRhNjJkOCJ9"
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java#L291-L295",
+          "version": "repo-lines-v1:sha256:0ea861de9138b4449f3378cdc7dad6c38769b63298064b2f410f343653442707:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWUxZGQxMmJlYTlhNGVkY2JlNDAyOTBlMjY1OTcwNGQ0MWQwNzMyYmZjNWI1NmU0MGJlOWJkNjQyMWVhZGMyOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDg5M2Y0MGUzNzgxZWI4OTZjODJkMDQ2YTA4MDY3YTExZTM1Y2RmMmYxZGZhZjI2ZmVhOTBiOGRiNjY3NjQxMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjczYmYxZGEyNzVhNjk2YmEyYTQxMzNkOGMxMTllNDdkNTYzYWE5MmJmMDFiY2NmODQwODU5MGU5OTFiMjNjNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTRlZThlOWRkYWQyZTg4NGFiZjc3NTQ1MWU1YThjZmE2ZDYwYmExNWJhMjRjYTBmYTE5Y2YzZmZiMDc0YjNhNyJ9"
         },
         {
-          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/LocalCache.java#L107-L121",
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/LocalCache.java#L172-L186",
           "version": "repo-lines-v1:sha256:9a223822bd2e411153a1e389e256ad4bff23330cdecc1ce6555f80e754a268be:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRlOTM3ZTI4NTFkZTQ2YWYzYzExYWU5YTliMGUzZjJiMzBjNjRkYzA1ODI0NzQ3ZGFlZWRkMGYzOGQzZmNhNTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY0OGExYTk3NGYwNmQ2MzRhNmM0NzM5NjgwY2E0ODA1ZmRiODA4OWIxZmE1ZTQzMjNlZDFjM2U3N2I1ZTcxMzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA3NDU3MTdhNDA3NzEyNWE3ODQ5MmUzNjUwZTNjMzg4MDU1ODE4NjkwYTVmOTNmOTNhOTdlYTRlYjgyNDMzMWIifQ"
         },
         {
-          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/LocalCache.java#L151-L174",
-          "version": "repo-lines-v1:sha256:6e103c6e4dd7847a453604b83c1a5bde80f2a46f3b1cc3f0f1fae95d91652aa7:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMwZjkwMWIwNTFmZThlZjg1OGIxYjgxYjJkM2U3MzMyYzg4ZjhkOWJjYjAzMGFkYTk5OWU4ODk5MTczODE4YjgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM3OTJiNzAzMDUyOWI0NmQyYTI2NWIwNTc1YjI2MGJlYmNiYTRkMzg3MDlhNjUzYmY5ZTdlNDA5ZTg1MDQ3MTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVlMmI5ZTIxZmRjODZmYzJjMmVlNDQ3MjE4NWQ2NzY0NjdiZGQxY2JmMmUyNGI0ZGM2NDRhYjFhYmIzMzI1NDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk5OWJkZWZlZWFjYTYzNDBlMDI5MGRjODZlODg5Yzg5ZDVlMTg5YWE1YmE0NGI1ODViM2I3MDczNGY0YTYyZDgifQ"
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/LocalCache.java#L226-L240",
+          "version": "repo-lines-v1:sha256:69ab97609c419c80c1e31893c92d813aea0831368caa7041405b8362bd692f8e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY4M2VmYWYwYzBjNTYzODMwMjVhNjA5MjE2OWIyZGZiZTU4MjgwZmIyN2Q0NmYxY2FkMzA2M2ZjNjYxMzAyNmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2YjA0NDkxNDY5NzIyZTgzNjNhOTRlNDA0NDUzOGUwMTNhMmEyMTdlMzZiMWU1NjhiYTYwYWNiN2I0YzhmMmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg2OTI0ZWU5NmQzNGVmNDc5YzUxM2E4NWM2NDQxOTM5OWVlMTE2ZTYyN2I5ZGY1YjdkNDAwYzBlMjg4NzExMDIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM2OTQ2ZTEwMWU1ZTc4ZDkwYTUxMGM2OWYyNjZlZjc2NTQwZDMwOWIxYjgyMjY5NWI1MzE3MmVkMmNhYTAyNTkifQ"
         },
         {
-          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/RedisCache.java#L59-L62",
-          "version": "repo-lines-v1:sha256:b6fd0e521733949cf9b0c87d5782d7a6b3acbc9ce6a73448926933dea3dfa766:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmQ4ODQ0NTE1MDIyNDMwOGFiZjA4MDM1OGJkMzAwM2FkNDJmM2U4MjI2MTZjNWYwZGUyZGJkNzM4NDViNGE3ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzY5NDZlMTAxZTVlNzhkOTBhNTEwYzY5ZjI2NmVmNzY1NDBkMzA5YjFiODIyNjk1YjUzMTcyZWQyY2FhMDI1OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmZmYWZhOTZhMjcxOTViOGFmYmI4NWMwNjU3ZGQzNjhjNTc2Y2Y3ZmNjNDRlOTAzYmZkMWE1ZjBjMTllOTVkZCJ9"
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/LocalCache.java#L85-L119",
+          "version": "repo-lines-v1:sha256:23e86ac4961c1d2a6f8398b81c3636b15cb672717b66716e24d73d68e5487d11:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNkMWUxZTI2MGJkYTc3MmZhYTk4MTU1ZDM4MDhmMDk1YzhiZDJhN2U5YTUzNmNiNzdiOWE0N2M3MTQ0NjE2NzgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU3OWFjN2YzMjFiYzQwYjc2NjRmNmEzZjljMzI2ZWNmNDkyMGIxMzBjM2RiNDgwNWZmMmRkZTkyMjBkZTQ3ZGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU2ZGQ0N2MxZTlmNWU5MjlmNjc0ODhmZmE3NTI2NGZjNGJiN2MxYjcyZTQ0N2M3ZmUyOWE0ZDA5Y2Q4N2Y5OWEifQ"
+        },
+        {
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/RedisCache.java#L59-L61",
+          "version": "repo-lines-v1:sha256:a69b1d1d34f5e6871e6d26ac875d56803c419fa739072d374f1dc706bfee205d:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmQ4ODQ0NTE1MDIyNDMwOGFiZjA4MDM1OGJkMzAwM2FkNDJmM2U4MjI2MTZjNWYwZGUyZGJkNzM4NDViNGE3ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDg5M2Y0MGUzNzgxZWI4OTZjODJkMDQ2YTA4MDY3YTExZTM1Y2RmMmYxZGZhZjI2ZmVhOTBiOGRiNjY3NjQxMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzY5NDZlMTAxZTVlNzhkOTBhNTEwYzY5ZjI2NmVmNzY1NDBkMzA5YjFiODIyNjk1YjUzMTcyZWQyY2FhMDI1OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWU2NjU0ZWIxOTlmOTUyNmI5ZjRjN2UxOGUxMTU3ZGJlNTUxZGIxY2M0ZDc5ZWM4ZjdiMDEwYWZiNjYwZGVmNiJ9"
         }
       ]
     },
@@ -115,16 +119,16 @@
       "statement": "The LOCAL cache directory is the replication artifact: its JSON files are self-contained, so shipping the directory lets others reproduce a run offline (no API keys, no Redis, no model access) with CACHE_HIERARCHY=LOCAL. Running experiments with CACHE_HIERARCHY=REDIS,LOCAL (or REST_REDIS,LOCAL) fills it via write-through writes plus backfill of entries that exist only in the remote layer, and CacheManager.flush() at the end ensures everything is on disk before the directory is shipped.",
       "evidence": [
         {
-          "resource": "repo://README.md#L241-L248",
-          "version": "repo-lines-v1:sha256:dab1af2f0aed79d48a1ca97eb24655e20b3a67d54c21a4c2b31504571e5b2312:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYThkYmNmOTc3M2QxYzdiMTcxNWNjMmJjNWExMmQ4OTEyYmRmNGE1MWVlOWJiMmQ3ZWQwODUzNDQwM2I3NzJjOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjRjMWU0NjI2NDg0YWQ1YTY1MjljZTlmZDUwM2M4NmY1YmE2NjhlYzllMjQ0OTc3NzRlNWM5NjViMzhhZTY4OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzZjODZkY2Q4ZDgzYjQwOWRlOGYyNWY0MTc2MjQ3MjYyZjVmMjI1MTgzMmZmZTFkNTFkYTg0YzU5YTI3YTM4MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjIzYjQzMjM2ZThjMDFkN2U4YmI0Zjc2OTFmYWUwM2NmZTg1ZDgxNjJlNmJiZDU5YjY3OGRiMGUwNDUyZWJmNSJ9"
+          "resource": "repo://README.md#L279-L284",
+          "version": "repo-lines-v1:sha256:cb897ff4759a6c04a00c9133ff4a48128c52a0f33c51c61be143f835d45b2a56:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjIxNGY5ZTk1MmEzNTNlMjI0NDI5MGUxNDg4ZjM1OTlhMjIzYmQ4MTU2N2JhMmQyZDA1MDZmZGI4MzlmOWFhNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjRjMWU0NjI2NDg0YWQ1YTY1MjljZTlmZDUwM2M4NmY1YmE2NjhlYzllMjQ0OTc3NzRlNWM5NjViMzhhZTY4OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjQyMmNjODNkNWYxM2UyNGZjNGJkZmJkODdlZGM4NGNjNjljODJjMjFiZjVhM2ExZjk2NWVmYmRlODA2Y2VkNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjIzYjQzMjM2ZThjMDFkN2U4YmI0Zjc2OTFmYWUwM2NmZTg1ZDgxNjJlNmJiZDU5YjY3OGRiMGUwNDUyZWJmNSJ9"
         },
         {
-          "resource": "repo://README.md#L349-L365",
-          "version": "repo-lines-v1:sha256:5369d3657c36ec902a63d41c0be4e0d93a75b7a75c86b7e4529badd1aaa448cf:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhZDA3MDkyMTI0NzI3Y2VmZGVhOWNiMGM0ZjVjNGM1MGQ0MDUzZGZkMTA3N2U1YzA1ZWMxYzIwZmY5OWIxZGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3MTliZWQxY2QxOTI3ZTNkM2IzODM4MmJhOTlkNDRiYzZiZjMxNTQyMWZhZTZiODg1MmE4MmEyYWVkNDJlZGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI5NmU4OTk5NjY4N2MzZjcxOGRhZDc0MzdkMzRhNjkwOGQ5MDNmYTk5ZWFiYjk0NDg3YjI5OTQ2MWVmZDY5NmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU5Yzc1OTBhMTY3NGVlNzk1MWE2OTkxZWE1NWRiM2I0ZDFhZTcyODA2YjRmZDQ5OTc4ZDQ4ZGQ1NzdmMjA3MDYifQ"
+          "resource": "repo://README.md#L385-L404",
+          "version": "repo-lines-v1:sha256:bc78ab2316806df5372cfb074176060b4f6ec17b2735a911dd95fc8e61da7f07:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhZDA3MDkyMTI0NzI3Y2VmZGVhOWNiMGM0ZjVjNGM1MGQ0MDUzZGZkMTA3N2U1YzA1ZWMxYzIwZmY5OWIxZGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI5NmU4OTk5NjY4N2MzZjcxOGRhZDc0MzdkMzRhNjkwOGQ5MDNmYTk5ZWFiYjk0NDg3YjI5OTQ2MWVmZDY5NmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjExZWRiMzExZTA2MWQ5YTlmMDc1M2EzYWQyM2UxYmYyNGViODk4YzgwMjhiYWJiNjQyZmY1OWNlZDdlYWFhMjUifQ"
         },
         {
-          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java#L296-L300",
-          "version": "repo-lines-v1:sha256:16c5918286a8d49303674f2f8757af63f44b5fe5ea0cf3d6d6fa478b8448f6ae:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmQ4ODQ0NTE1MDIyNDMwOGFiZjA4MDM1OGJkMzAwM2FkNDJmM2U4MjI2MTZjNWYwZGUyZGJkNzM4NDViNGE3ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDg5M2Y0MGUzNzgxZWI4OTZjODJkMDQ2YTA4MDY3YTExZTM1Y2RmMmYxZGZhZjI2ZmVhOTBiOGRiNjY3NjQxMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjczYmYxZGEyNzVhNjk2YmEyYTQxMzNkOGMxMTllNDdkNTYzYWE5MmJmMDFiY2NmODQwODU5MGU5OTFiMjNjNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTRlZThlOWRkYWQyZTg4NGFiZjc3NTQ1MWU1YThjZmE2ZDYwYmExNWJhMjRjYTBmYTE5Y2YzZmZiMDc0YjNhNyJ9"
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java#L291-L295",
+          "version": "repo-lines-v1:sha256:0ea861de9138b4449f3378cdc7dad6c38769b63298064b2f410f343653442707:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWUxZGQxMmJlYTlhNGVkY2JlNDAyOTBlMjY1OTcwNGQ0MWQwNzMyYmZjNWI1NmU0MGJlOWJkNjQyMWVhZGMyOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDg5M2Y0MGUzNzgxZWI4OTZjODJkMDQ2YTA4MDY3YTExZTM1Y2RmMmYxZGZhZjI2ZmVhOTBiOGRiNjY3NjQxMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjczYmYxZGEyNzVhNjk2YmEyYTQxMzNkOGMxMTllNDdkNTYzYWE5MmJmMDFiY2NmODQwODU5MGU5OTFiMjNjNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTRlZThlOWRkYWQyZTg4NGFiZjc3NTQ1MWU1YThjZmE2ZDYwYmExNWJhMjRjYTBmYTE5Y2YzZmZiMDc0YjNhNyJ9"
         },
         {
           "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheReplacementStrategy.java#L113-L124",
@@ -137,7 +141,7 @@
       "statement": "The recommended shared-cache Redis deployment is redis:7.4 run with --appendonly yes and a persisted data volume so the cache survives restarts; Redis has no authentication by default, so when it is reachable beyond a trusted network a password and/or TLS should be enabled and the credentials embedded in REDIS_URL (rediss://user:pass@host:6380).",
       "evidence": [
         {
-          "resource": "repo://README.md#L250-L278",
+          "resource": "repo://README.md#L286-L314",
           "version": "repo-lines-v1:sha256:3092f6cc30ea456791c3c85193fcaba2d2f1903a07adb1b6145472e8c5cc3b5f:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI4OTQ4ZDhjNTNmMjBiOGRkMjgzZmRmZTNjNDg3NzYzYzUxMmFmYzEwYjM0MTZjOTg2NjU3YTk0ZWJkNzFmYTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ4MDIyMzBjODNiOWVkYTcxYTlkMWMxZjI1ZmRjNTllNGE2MTI1MTAzZmRlMmRmMzI4ZGU2OGU4NjY5NGY5YjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdjOWQ3MDdhMmU2YWY2OTRkY2JlM2Y2YzgxYTYxNTcwZmNhZTI3YjM1MDY4M2I4OGUxMmMwMmUyZTU0YTFjYmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE0MWYxYTk4NGFlMjQ0ZDhhNmQyN2RmOWRjZjlkZjIyZTdmZTAzMDc0NzRjNGZjNGNkZjg1ZjViMDI5OTA2YjIifQ"
         }
       ]
@@ -147,7 +151,7 @@
       "statement": "The cache's entire Redis interaction is limited to the operations exposed by the UnifiedRedisClient seam — ping, exists, hget, hset, and close — which both the Jedis-backed RedisAdapter and the REST-backed RestRedisAdapter implement; this is why the REST-Redis server only needs to proxy those few operations and a thin HTTP server suffices.",
       "evidence": [
         {
-          "resource": "repo://README.md#L282-L286",
+          "resource": "repo://README.md#L318-L322",
           "version": "repo-lines-v1:sha256:03780ad155a4ead115862336ff913c5781326aa21c4d57cb42eae031d382bded:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOWQ5NjU4YzQ1OTcwNTM2ZjkxZmIwZDI0MmJmYWU4ZTIwNTkzNDczZGZmMmJjYzIwYjdmMzlkMjY3MGZiNzIwMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODUyYzQ5MGVhNDRkMGQ3YjkwZjhlMzcyNmQxZmM1MDYxNWE5YTc1Njk1YmZhMTc3MDE2MjhjY2EyODE5ZWM3ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTQxZjFhOTg0YWUyNDRkOGE2ZDI3ZGY5ZGNmOWRmMjJlN2ZlMDMwNzQ3NGM0ZmM0Y2RmODVmNWIwMjk5MDZiMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzBkMjVhOTA5N2M2YTQwZWI0MTFjOWMzNmRiNzM1YmI1MmQ2M2Y4ZDk2YzM1NTI4YTRiMWRjMjViMjZlZTYwNCJ9"
         },
         {
@@ -165,7 +169,7 @@
       "statement": "In a layered CACHE_HIERARCHY the backends are constructed in order at the first getCache call, so an unreachable REDIS still aborts cache acquisition even when LOCAL is also configured; pairing a remote backend with LOCAL provides data fallback and offline reproduction, not startup tolerance.",
       "evidence": [
         {
-          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java#L249-L263",
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java#L244-L258",
           "version": "repo-lines-v1:sha256:ca3821f68553eb563453a33624f632d333aa850d3f0b13aaf1ce7715a787b786:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI5YmYyZmQwMTdmOGU2Mjc3ZDgwZGY5YWJjNjgyNjhlZDVlYTcwNGUyMGIxZDFmMTgzMjFjYzU3NDkxNjI1ZTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI0YjUyNTVmM2Q3MGM1M2YxMjU4NTFiZmU3ZTZjOTRhZDBhNzRjMmRhZjRlOWUzZTRiNzhkMmEyYTY2ZTgyODEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFkYjRiMGMzMjU5NjcyNWY4NTVmYmJlN2FkYzc5YzZkYjkyYzYwYWIyNzY3Y2U1NWRkZDRkYzg1MjMyZGQ0YTgifQ"
         },
         {
@@ -264,15 +268,19 @@
     },
     {
       "id": "claim_88e6adb1642f493d9ec7e9be589dd534",
-      "statement": "The dependency stack is property-driven in pom.xml on the io.github.ardoco:parent 2.2.0-SNAPSHOT parent: artifact llm-access 0.2.2-SNAPSHOT, LangChain4j 1.23.0 via its BOM, Testcontainers 2.0.5 via its BOM, org.fuchss:rest-redis 0.1.7, jtokkit 1.1.0, dotenv-java 3.2.0, and ArchUnit 1.5.1 (test scope); dependencies resolve from Maven Central, the Sonatype snapshot repository (central.sonatype.com/repository/maven-snapshots), and the read-only ardocoSnapshots mirror group on gitlab.kit.edu.",
+      "statement": "The dependency stack is property-driven in pom.xml on the io.github.ardoco:parent 2.2.0 parent: artifact llm-access 0.3.2-SNAPSHOT, LangChain4j 1.23.0 via its BOM, Testcontainers 2.0.5 via its BOM, org.fuchss:rest-redis 0.1.7, jtokkit 1.1.0, dotenv-java 3.2.0, and ArchUnit 1.5.1 (test scope); dependencies resolve from Maven Central, the Sonatype snapshot repository (central.sonatype.com/repository/maven-snapshots), and the read-only ardocoSnapshots mirror group on gitlab.kit.edu.",
       "evidence": [
         {
-          "resource": "repo://pom.xml#L130-L156",
-          "version": "repo-lines-v1:sha256:439de9c466a5f03be29d79cf4bcd437df21a86a65e081c1b2af107d2c72e52a8:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBlZDZiMGVlNjQ5Yjc2M2QyZmMxODZjNjM3ZjljZjE1MjgyNGVkYzRlMTk0ZmNmNjgzY2UxODc2MTY2NjhjZWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIyMzljMDNhOTNiM2IzY2NmZWE3N2ZlNjI5Yzk2NGJmNjMwODFmZDAyY2U2MDljYjIxOTUyMzQzYThjNWJhMmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ3YWU1OGU3NzNjMmE1MmNiZWZmZDBjMjg4YjkzZmY1NzEzY2QzZmQ5OTAzYjk0ZGRlYTQ5M2FjNTcyZTBkNWYifQ"
+          "resource": "repo://pom.xml#L129-L157",
+          "version": "repo-lines-v1:sha256:f0ddde8c420cbf53446c1131233a6ce21933cb02dbc2881e82e7925f22698cc4:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU5OTAzYTQzNDVlMTY1NTRmMGYyMzM5ZTQ1ZmRiMmZiZWY0ZmIxMjA4MzBmOTJjMDlhMjJhNjkwMzEzNDQ3ZDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFiZjlkNmFmMmVmOTY1Y2ZiNGI0ZmMwZmU2Mzg3NmMwOTVjYzgzYzljYmZmZTlhMTk5ODgzNDM2OTViMzQ4N2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUyNjUyMzAyMWU5NzlkYzM3MDIxNjljZmI4ZjUwODM5YjFmN2Q4YmRmMmMwMTEyNzAzOTE4NTgxMTIyMDJlYjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRjYTU0NWExODdhNmQxM2FkOTMzNGQzNzBiMzllMzkwOTdhNGRmMDU1MTVlY2ViMjBiOWE3NWVlMDNjMzk3ZDQifQ"
         },
         {
-          "resource": "repo://pom.xml#L5-L37",
-          "version": "repo-lines-v1:sha256:e084126b06020f1c0acd2f98a89524987b3b245899ff6640a9755e2540c799f2:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU0YTQxNGFhNmJhNTA2MjEwNjNmNmM4YTk0NTNkODI4MTA5ODI1Mzc5OWI1ZTBhOWQ2MTZlOWE0NDM4MDhlZTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQwMjM2M2NjNmE3MzM3MDhiMzFkMDc3NTE0Y2FhYzQzODExOWE0MTVhYmQxMzA0ZDQ4ZTViMGQ5ZTFmOTBjZDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQxYzAxMjYwZTg5MmM4NTE5YjZhMmE3ZjY2ODAxZDdlMzAxNTU0OTAxNjhjMGJjZmUzZjEzYTE3ZjQ3MjE5MjcifQ"
+          "resource": "repo://pom.xml#L38-L112",
+          "version": "repo-lines-v1:sha256:62266956148e46fa9838cc44a3add226e4100840b7c80c568ae9eb3e00ee5d07:eyJzZWxlY3RlZExpbmVDb3VudCI6NzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYyMmQ3YTJjMDhlYzVjZjc3YTc0YTA4NGI5YzRlOTA4N2I2YzNkZDlmNDIzNDE0ZTNjNmQ3ZDIzMGI0YmJlYWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU0OTdjYWMwYjY4ODE4ODc0MWM5NzZkM2I2MTg5NTMxYWQ0MmE2MGFhN2Q1MWZjNTJiZTIwYTljYjg0ZTY2NTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjEwODA1ZWNmNjYwMzdhOGZiMzQzNjg2ZDA3ZjYxZjIzYTgwOTM4NmRjOGFjNjE3N2I0NjRmZDcyMTllMjRkMzMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM4MzAyNWZhM2E3Y2NiZjk0ZTNkZmMyYmJiM2QxNzZmZmI5NDQwMzIyZjBhNWM2MmQ3MDE4ZDQxNGVjYjQ3ZWYifQ"
+        },
+        {
+          "resource": "repo://pom.xml#L5-L36",
+          "version": "repo-lines-v1:sha256:595de6eb4aad5bc51da0d5bfd6eb9e46470dea335dc929a5ccc56517858439b9:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU0YTQxNGFhNmJhNTA2MjEwNjNmNmM4YTk0NTNkODI4MTA5ODI1Mzc5OWI1ZTBhOWQ2MTZlOWE0NDM4MDhlZTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQwOGUyODkxOTRjNmZlMTI4YzZmYWRhMzM5ZWFmZjU4YzIyYjk3NmU5MmYxMTgyYTk4NzA4MzZlZWE1NjEyZWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQwMjM2M2NjNmE3MzM3MDhiMzFkMDc3NTE0Y2FhYzQzODExOWE0MTVhYmQxMzA0ZDQ4ZTViMGQ5ZTFmOTBjZDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQzY2RkZWRkMTViMTNjMjI1OTlhN2JjOWI3OTZkMTFlMjg0MWNkY2RiYTAzYThmZWNhOWUzMGYyNzgzZDcxNTQifQ"
         }
       ]
     },
@@ -281,7 +289,7 @@
       "statement": "The REST-Redis server has no built-in authentication or TLS: REST_REDIS_USERNAME/REST_REDIS_PASSWORD are sent as HTTP Basic auth only when set (blank values count as unset), so deployments exposed beyond a trusted network must terminate TLS/Basic auth at a reverse proxy and point REST_REDIS_URI at the proxy. The server is org.fuchss:rest-redis 0.1.7, published as the Docker image ghcr.io/dfuchss/rest-redis, and is configured via server_config.json with redis_host, redis_port, and http_port.",
       "evidence": [
         {
-          "resource": "repo://README.md#L284-L336",
+          "resource": "repo://README.md#L320-L372",
           "version": "repo-lines-v1:sha256:f161d4e0b5bf475e1240932f837b2f7444dd3d97408936ed1557df73b4cef2b4:eyJzZWxlY3RlZExpbmVDb3VudCI6NTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY4NDljN2QwYjUzNzU0NjFhM2I3YzFlZTUwZTYzZmRlYjVkODkxNDUzZTY5MDI4OGM2YjAyYTljZjQxOGViODkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg1ZTQ4NTA4YTg1ZDkwNGQxNjczMWQ4MTI5MWZmOTU4MTQzOWNkZjZhNDgxNGU2ZTJiMDU4MmE3MjgxMDUyZDYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ0MDU5OWI5YTA3NmViYWFhNWNkZDA2NzZlODMyNWUxNDFlYjBiMDc0OTgyMDkwMzdhZmFjYjM4ZDUxMTkyY2MifQ"
         },
         {
@@ -325,10 +333,60 @@
           "version": "repo-lines-v1:sha256:6bf28b8c83debeb6a678fa990999028a99a833ab5260f4b7b51ba3c462412b0e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE2ZmIwOGZkYTFhY2I5NTdiNjExNmJkMzc4MTFhMWZlNDFhMDE2MTFjMDYzMWVkYmY3ODZkNjg4OWEyN2E1NWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
         }
       ]
+    },
+    {
+      "id": "claim_2eb564768690461282dd15f314353318",
+      "statement": "LocalCache instances are shared per cache file across all CacheManager instances in the same JVM: LocalCache.forFile memoizes by normalized path (two managers on one directory hand out the same cache object per file) and rejects the same file with different parameters. The first forFile call registers a JVM shutdown hook that writes the pending entries of every registered local cache on normal JVM exit (a failing cache is logged and does not stop the others), so pending entries survive normal termination — but calling CacheManager.flush() at the end of a run is still recommended, since the hook does not run on abnormal termination and only a flush guarantees complete files while the process is running.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L77-L79",
+          "version": "repo-lines-v1:sha256:fd740a3c21e7393728c644ecbb1d03cc3a31b4e555a8776a9729d32df2a28c48:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2ZmOWRiYzM3NzkxYThiM2NhMmViNWRiNWZkNjM1NDQ0ZGY1YWQwZTgwOGQxMDQ4OTY3ZDFiNjQxZDA5NTgwYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzc5MWIzZDY3NGEwZGQ5NGJlNmIwOTM5MjE4Y2YxNGNiNGQxZTM5ZGRiODQ5NjdmYjNlMGFkOGU2ZmI3NmEzOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzY4ZTFkY2MyOGFlODcwMTQ2NzcyOGQzM2U2Mzg1Yjg1ZDQ2ZmZkYmUzY2NkMDZlZjBkNTdkNGE1ZGRkYmI3YSJ9"
+        },
+        {
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/LocalCache.java#L85-L119",
+          "version": "repo-lines-v1:sha256:23e86ac4961c1d2a6f8398b81c3636b15cb672717b66716e24d73d68e5487d11:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNkMWUxZTI2MGJkYTc3MmZhYTk4MTU1ZDM4MDhmMDk1YzhiZDJhN2U5YTUzNmNiNzdiOWE0N2M3MTQ0NjE2NzgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU3OWFjN2YzMjFiYzQwYjc2NjRmNmEzZjljMzI2ZWNmNDkyMGIxMzBjM2RiNDgwNWZmMmRkZTkyMjBkZTQ3ZGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU2ZGQ0N2MxZTlmNWU5MjlmNjc0ODhmZmE3NTI2NGZjNGJiN2MxYjcyZTQ0N2M3ZmUyOWE0ZDA5Y2Q4N2Y5OWEifQ"
+        },
+        {
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManagerTest.java#L207-L231",
+          "version": "repo-lines-v1:sha256:8b2598c3ca21be4d57c807a27cd35063979d67243280accb09381402ed8e99b6:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjZjA5ZWIwYzU3NDRmYjk3MzMxYjk4ZmYzZmJmMDVhNjAyYmEzZjdmNjdlNWRhNWJlOTA5NTAzM2Y2MjU4MjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJjOGQ2MzNiOTQwZjc2ZjZjYTk0MzM2M2ZlNzkwMjI0Nzc5N2EwZDI2NWMxZGJmNWFjODQxOTczN2I3NGVkZjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU2ZGQ2MzZlZjU1MTY1MjY0MmM5ZDNkM2RiNWFiNTQwYjI0YmUwYWU5MjkyNjE1OGE0ZWFiNWIzZDQ4NDJjMWEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c2dc281d25ba4e6db793b6ad5d05c317",
+      "statement": "Local cache directories written by llm-access 0.2.x use the old naming (<CallerClass>_<params>.json, with / sanitized to --) and are migrated to the 0.3.0 mode-prefixed names with scripts/migrate_cache_0_3_0.py (Python 3 only; run with --dry-run first; old files are moved, never deleted, to a backup dir). Redis entries are not migrated: Bifrost entries written by 0.2.1 keep the provider prefix in their key and are no longer hit.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L205-L227",
+          "version": "repo-lines-v1:sha256:2dde9d66b7fa268380c2ca13bb9cd6ecf9c7e1ddc6df1d35a155bca26d03f28f:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhlMGE4MWNkOWVlMzViM2YyZWM3YzRmNDE5YjRlZmQ0ZjY1NGM5MDI5MTE0ODQ3NGY0ZjAzMWQwYWUzZDI5MzQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQyYThhMTNhYzY5ZjY5ZGJlYTQ4OGExODI5MTNmZmYxNGYwNGE5ZGIwZjk2NjgyN2E5NjhlMjFiMGViZWE0YmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJhNWUyNmZlN2Q4YjI3ZTI3ZmMzZGYyNTMxOWIxYjU0MTcwYzY3MmIyOGZjY2I4YmY4NzcxZTlmZmZhMzE5MGUifQ"
+        },
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L1-L15",
+          "version": "repo-lines-v1:sha256:d93a12e2e1307cda1d2d1287b4033ecf7766ea0c15ac54303f428316851a0ac5:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ2ODJjYmRiNGM4YjA3NTE4YmY0ODZjNTg5OTBmYzM5MTc4M2FhMjBhOTE2YmZiMjdhZDIxMWViMWQ1YzM2NDIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1M2U1YTUyODYxNzJmYjBhNDc3Mjg0M2JhM2VkNjIzMzE2ODdiY2I5OTM5ZWM5YzQ5ZTkwNjZkNGVlNDI3MmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNlODA1MzM0OGJmMDFlNWNjZjAwODhjMGI5NWYyMTEzNTc4NGM3MTU2ZGFiMzFlNzE1OTFhNDY4NmRjOGM4MzIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a8b14e638b9e485581211a4033a7f5e5",
+      "statement": "The generated openwiki/ tree is maintained per the process documented in AGENTS.md: source code and tests are authoritative, retrieval is used just-in-time rather than preloaded, and generated pages are refreshed through the repository's documented maintenance process (including the scheduled openwiki.yml workflow) rather than by hand edits. Operationally, wiki-only changes never trigger builds because verify.yml and bifrost.yml both paths-ignore docs/** and openwiki/**.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/bifrost.yml#L9-L16",
+          "version": "repo-lines-v1:sha256:46a4f7e87453fe43952e3830bfd1cab1e31a7abb23e308fca98242cc23fd0ed0:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTY0NmZmN2Q4ZGEwMDJhNzE1M2FjYWY2ODk4YjhlNjFhZGIxMTRhODAwYjVjOTc1MDQxMGVmNjdmMDE0NTk5NyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTc1ZDhmNjhhYzRlYWM1MDI3MGE2NjRlNjFiNDc2ZDJmODQyN2RlZWE5YWYyNDVkMTJiOGJmNDkxYjY5NmNjZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjhmZjNkZGY0M2YzMjQ3YjJjZGZjMDQ0NjQ4YjI4ODE2OTA1N2ZlYzIzYjE5MjVmYzRiMWMwNTlkNGFjMjE3YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWIxMjg5ZjMzMDM2YTFhYWQwYjY1YTQwNzAzMDA4MmVjMzhkZTQ1MmNiYjIzNGFiYWM5YWQ2ODU1OWZiMzhhNSJ9"
+        },
+        {
+          "resource": "repo://.github/workflows/verify.yml#L9-L16",
+          "version": "repo-lines-v1:sha256:46a4f7e87453fe43952e3830bfd1cab1e31a7abb23e308fca98242cc23fd0ed0:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTY0NmZmN2Q4ZGEwMDJhNzE1M2FjYWY2ODk4YjhlNjFhZGIxMTRhODAwYjVjOTc1MDQxMGVmNjdmMDE0NTk5NyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTc1ZDhmNjhhYzRlYWM1MDI3MGE2NjRlNjFiNDc2ZDJmODQyN2RlZWE5YWYyNDVkMTJiOGJmNDkxYjY5NmNjZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjFjZDQyMTg3ODJmMmE0YjkwOTg2YzkxMjZlZGYwYmMxYTg2ZTU2NTkxMzIzMTlhYzExMzk2ZDU1MGI4OTZiNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWIxMjg5ZjMzMDM2YTFhYWQwYjY1YTQwNzAzMDA4MmVjMzhkZTQ1MmNiYjIzNGFiYWM5YWQ2ODU1OWZiMzhhNSJ9"
+        },
+        {
+          "resource": "repo://AGENTS.md#L1-L16",
+          "version": "repo-lines-v1:sha256:3f65427f27766385406120665601b3866f854937467101977cfcd5ab695bd575:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVmMTgwZjljMTI2OTAzYmNjMzMxYWE5NTQ1NmU0OTQ0NGE3ZDRkMDExZThhMmE4M2Y1ZGM4NzAyMzkxODEyZDAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA5Zjc4NzE0ODkzYWE3Nzk0MmNlYTFjNGEyZTAyMzFkYmI3ZmEyYTQxYTcwYzgxNDYwYTNjNjc1NjJkYTNhYWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
     }
   ],
   "verification": {
     "by": "openwiki/0.9.0",
-    "at": "2026-11-23T17:22:55.858Z"
+    "at": "2026-11-30T18:21:15.831Z"
   }
 }

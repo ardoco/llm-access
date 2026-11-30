@@ -12,7 +12,9 @@ openwiki:
     - src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheParameter.java
     - src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheType.java
     - src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/LargeLanguageModelCacheMode.java
-  symbols: [Cache, Cache.createByType, Cache.convert, Cache.getViaInternalKey, Cache.putViaInternalKey, CacheKey, CacheKey.MAPPER, CacheKey.toJsonKey, CacheKey.localKey, CacheParameter, CacheType, LargeLanguageModelCacheMode]
+    - src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/chat/ChatCacheParameter.java
+    - src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/embedding/EmbeddingCacheParameter.java
+  symbols: [Cache, Cache.createByType, Cache.convert, Cache.getViaInternalKey, Cache.putViaInternalKey, CacheKey, CacheKey.MAPPER, CacheKey.toJsonKey, CacheKey.localKey, CacheParameter, CacheParameter.mode, CacheType, LargeLanguageModelCacheMode, LargeLanguageModelCacheMode.cacheNamePrefix]
   test_paths:
     - src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheTest.java
     - src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheKeySerializationTest.java
@@ -22,12 +24,13 @@ openwiki:
     - Cache.createByType requires a cacheDir for LOCAL and an ObjectMapper for REDIS and REST_REDIS; the EnvironmentProvider is forwarded to the Redis-based backends for their connection settings.
     - CacheKey.toJsonKey serializes all fields except the @JsonIgnore localKey and is the Redis hash key; localKey is a deterministic content UUID used by LocalCache and log output.
     - CacheKey.MAPPER is a tools.jackson JsonMapper (builderWithJackson2Defaults, INDENT_OUTPUT); the @JsonIgnore on localKey comes from com.fasterxml jackson-annotations 2.x — both are direct pom dependencies.
-    - LargeLanguageModelCacheMode separates CHAT from EMBEDDING, so serialized keys of the two domains never collide.
+    - LargeLanguageModelCacheMode separates CHAT from EMBEDDING, so serialized keys of the two domains never collide, and its cacheNamePrefix (Chat/Embedding) starts every cache and file name via CacheParameter.mode().
+    - LocalCache.forFile shares one instance per normalized cache-file path; a different CacheParameter for the same file is rejected.
     - getViaInternalKey and putViaInternalKey are deprecated and reserved for the long-text embedding recovery path and layer conflict resolution.
   validation_commands: ["mvn -q test -Dtest=CacheTest", "mvn -q test -Dtest=CacheKeySerializationTest"]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-11-16T14:46:55.207Z
+    at: 2026-11-30T18:21:15.831Z
 sources:
   - id: openwiki-source-2355f81d7cf522f8dbdaabd4
     resource: repo://pom.xml
@@ -67,7 +70,7 @@ sources:
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheTest.java
   - id: openwiki-source-bf8ab9bc4c233ef5bca4a282
     resource: repo://src/test/resources/cache/test-local-cache-sample.json
-generated: { by: "openwiki/0.9.0", at: "2026-11-16T14:46:55.207Z" }
+generated: { by: "openwiki/0.9.0", at: "2026-11-30T18:21:15.831Z" }
 ---
 
 # Cache Core
@@ -112,8 +115,10 @@ internal-key methods bypass that derivation.
 `CacheManager.buildCacheHierarchy` uses to instantiate every layer (each hierarchy shares one
 `ObjectMapper` and one cache-file path; the Redis-based layers ignore the file path):
 
-- `LOCAL` requires a non-null `cacheDir` → `new LocalCache<>(cacheDir, parameters)`; a missing
-  directory throws `IllegalArgumentException`.
+- `LOCAL` requires a non-null `cacheDir` → `LocalCache.forFile(cacheDir, parameters)`; a missing
+  directory throws `IllegalArgumentException`. `forFile` shares one instance per normalized file
+  path, so asking twice for the same file returns the same cache, and a second request with
+  different parameters throws `IllegalArgumentException`.
 - `REDIS` and `REST_REDIS` require a non-null `mapper` → `RedisCache` / `RestRedisCache`, which
   receive the [Environment](../concepts/environment-provider.md) and read their connection
   settings from it in their constructors (`REDIS_URL` for `RedisCache`; `REST_REDIS_URI`,
@@ -166,12 +171,19 @@ implementations.
 
 - `String parameters()` — a unique string identifying the configuration (model/seed/temperature
   for chat, model name for embedding); it is the file-name component `CacheManager` uses for
-  `LocalCache` files (`<Origin>_<parameters>.json`).
+  `LocalCache` files (`Chat_/Embedding_ <parameters>.json`).
+- `LargeLanguageModelCacheMode mode()` — the mode of the cached operations; its
+  `cacheNamePrefix()` starts the cache/file name.
 - `K createCacheKey(String content)` — combines the configuration with the content into a key.
   This is the single point where caller-facing content strings become cache keys.
 
 `ChatCacheParameter` and `EmbeddingCacheParameter` are the two concrete records — see
 [Cache Keys](cache-keys.md).
+
+`CacheParameter` also exposes `LargeLanguageModelCacheMode mode()`. Its
+`cacheNamePrefix()` (`Chat` or `Embedding`) starts the cache name
+`CacheManager` builds — `Chat_gpt-4o-mini_133742243` or `Embedding_text-embedding-3-small`,
+colons sanitized to `__` and slashes to `--` — so caches of different modes never share a file.
 
 ## CacheType and LargeLanguageModelCacheMode
 
@@ -180,7 +192,9 @@ implementations.
   backend in `Cache.createByType`.
 - `LargeLanguageModelCacheMode` enum: `EMBEDDING`, `CHAT`. It is embedded as a serialized field in
   each `CacheKey`, keeping the two caching domains apart (see the invariant above and
-  [Cache Keys](cache-keys.md)).
+  [Cache Keys](cache-keys.md)). It also carries the `cacheNamePrefix()` (`Chat` / `Embedding`)
+  with which `CacheManager` names the cache and its file, so chat and embedding caches never
+  share a file even in the same directory.
 
 ## Focused tests
 

@@ -1,7 +1,7 @@
 ---
 type: Operations
 title: Testing Strategy
-description: How the llm-access library is tested — hermetic unit tests built on MapEnvironment and @TempDir, Mockito-based layer tests, the Docker-gated Testcontainers REST-Redis integration test plus the live-gated Bifrost smoke test, ArchUnit architecture rules for cache-key completeness and the no-global-environment invariant, LiSSA backward-compatibility guardrails, and the formatting gates.
+description: How the llm-access suite verifies behavior — hermetic unit tests with @TempDir, MapEnvironment, and the auto-detected ClearLocalCachesExtension, CacheManager.setCacheDir/resetDefaultInstance isolation, pinned cache fixtures, the Docker-gated Testcontainers RestRedisTest, the credential-gated BifrostIntegrationTest, ArchUnit rules for cache-key completeness and the no-global-environment invariant, and the mvn verify gate.
 tags: [testing, junit, mockito, testcontainers, archunit, docker, ci, spotless]
 source_paths:
   - .github/workflows/bifrost.yml
@@ -13,9 +13,13 @@ source_paths:
   - src/test/java/edu/kit/kastel/mcse/ardoco/llm/ArchitectureTest.java
   - src/test/java/edu/kit/kastel/mcse/ardoco/llm/BifrostIntegrationTest.java
   - src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheTest.java
+  - src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/ClearLocalCachesExtension.java
   - src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/RestRedisTest.java
+  - src/test/java/edu/kit/kastel/mcse/ardoco/llm/chat/CachingChatModelTest.java
+  - src/test/java/edu/kit/kastel/mcse/ardoco/llm/embedding/EmbeddingRetryTest.java
   - src/test/java/edu/kit/kastel/mcse/ardoco/llm/util/BifrostTest.java
   - src/test/java/edu/kit/kastel/mcse/ardoco/llm/util/NoGlobalEnvironmentTest.java
+  - src/test/resources/junit-platform.properties
 sources:
   - id: openwiki-source-606719b2dc777de859e4519b
     resource: repo://.github/workflows/bifrost.yml
@@ -41,6 +45,14 @@ sources:
     resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheReplacementStrategy.java
   - id: openwiki-source-afc251b7258caad3fb7240df
     resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/chat/ChatCacheParameter.java
+  - id: openwiki-source-1f5a15e9c371ebda0b1a11b5
+    resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/LocalCache.java
+  - id: openwiki-source-85b58b8b1c96d35aae37196c
+    resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/chat/CachingChatModel.java
+  - id: openwiki-source-cc5a2b50d20e43f17b5eed14
+    resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/chat/ChatModelProvider.java
+  - id: openwiki-source-99c1b1a119adf90d8c3c650f
+    resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/embedding/CachedEmbeddingCreator.java
   - id: openwiki-source-486d6dcc76cb591ebe94a40f
     resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/embedding/EmbeddingCreator.java
   - id: openwiki-source-91e90e06abef694a92ea2a06
@@ -61,6 +73,8 @@ sources:
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheTest.java
   - id: openwiki-source-f42e03b15fcff2355b421087
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/chat/ChatCacheKeyTest.java
+  - id: openwiki-source-7e60003d659d42622cedd355
+    resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/ClearLocalCachesExtension.java
   - id: openwiki-source-b6ade7291953ac7833ab5561
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/embedding/EmbeddingCacheKeyTest.java
   - id: openwiki-source-dd7c37f6585613dab5b34613
@@ -81,6 +95,8 @@ sources:
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/embedding/CachedEmbeddingCreatorTest.java
   - id: openwiki-source-65cab9f1c35cb70c3750cd65
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/embedding/EmbeddingConfigurationTest.java
+  - id: openwiki-source-8508eb6fd9c6f6d2c451351a
+    resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/embedding/EmbeddingRetryTest.java
   - id: openwiki-source-f159a5e43c937a689a95c1b6
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/util/BifrostTest.java
   - id: openwiki-source-ae96d7bc45dacf528f83daad
@@ -89,18 +105,26 @@ sources:
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/util/MapEnvironmentTest.java
   - id: openwiki-source-6657b8392fc18b157b18e55c
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/util/NoGlobalEnvironmentTest.java
+  - id: openwiki-source-f5543799815381d6bd451fc1
+    resource: repo://src/test/resources/cache/Chat_gpt-4o-mini_42.json
+  - id: openwiki-source-c1c5c7f01b1d35c50fd69d8e
+    resource: repo://src/test/resources/cache/Embedding_text-embedding-3-small.json
   - id: openwiki-source-bf8ab9bc4c233ef5bca4a282
     resource: repo://src/test/resources/cache/test-local-cache-sample.json
-generated: { by: "openwiki/0.9.0", at: "2026-11-23T17:22:55.858Z" }
+  - id: openwiki-source-901fc35ce3ce8235c4c56b5d
+    resource: repo://src/test/resources/junit-platform.properties
+  - id: openwiki-source-64200d22af4c9349864ef45c
+    resource: repo://src/test/resources/META-INF/services/org.junit.jupiter.api.extension.Extension
+generated: { by: "openwiki/0.9.0", at: "2026-11-30T18:21:15.831Z" }
 verified:
   - by: openwiki/0.9.0
-    at: 2026-11-23T17:22:55.858Z
+    at: 2026-11-30T18:21:15.831Z
 ---
 
 # Testing Strategy
 
 `llm-access` is tested almost entirely **hermetically**: every test except two gated suites runs
-without a server, without model credentials, and without Docker. Configuration is supplied
+without a real server, without model credentials, and without Docker. Configuration is supplied
 through an injected [`MapEnvironment`](../concepts/environment-provider.md), cache directories come
 from JUnit's `@TempDir`, and model calls come from recording or Mockito-stubbed test doubles. Only
 two suites need the outside world, and both gate themselves off when it is unavailable:
@@ -112,18 +136,20 @@ connection contract; that is still no real server.) Two ArchUnit
 suites run as part of the same build: `ArchitectureTest` structurally enforces cache-key
 completeness, and `NoGlobalEnvironmentTest` enforces the library's
 no-global-environment invariant. Backward compatibility with LiSSA's
-on-disk cache format is guarded by a checked-in fixture, a pinned key value, and byte-stable
-key-serialization pins. `mvn verify` is the full gate (the CI wiring itself is covered in
-[Operations and Deployment](../operations/deployment.md)).
+on-disk cache format is guarded by checked-in fixtures, a pinned key value, and byte-stable
+key-serialization pins, and a globally auto-detected JUnit extension keeps the shared
+`LocalCache` registry from leaking state between tests. `mvn verify` is the full gate (the CI
+wiring itself is covered in [Operations and Deployment](../operations/deployment.md)).
 
 ## The boundary map
 
 | Boundary | Test classes | Needs |
 | --- | --- | --- |
 | Cache unit | `CacheTest`, `CacheReplacementStrategyTest`, `CacheManagerTest`, `CacheKeySerializationTest` | `@TempDir`, `MapEnvironment` |
+| Cache key formats | `ChatCacheKeyTest`, `EmbeddingCacheKeyTest` | plain JUnit |
 | Layer synchronization | `HierarchicalCacheTest` | Mockito mocks |
-| Chat | `CachingChatModelTest`, `ChatModelUtilsTest`, `ChatModelProviderTest`, `ChatConfigurationTest`, `LazyChatModelTest` | recording/mocked `ChatModel`, `MapEnvironment` |
-| Embedding | `CachedEmbeddingCreatorTest`, `EmbeddingConfigurationTest` | stub `EmbeddingModel`, `MapEnvironment` |
+| Chat | `CachingChatModelTest`, `ChatModelUtilsTest`, `ChatModelProviderTest`, `ChatConfigurationTest`, `LazyChatModelTest` | recording/scripted/mocked `ChatModel`, `MapEnvironment` |
+| Embedding | `CachedEmbeddingCreatorTest`, `EmbeddingConfigurationTest`, `EmbeddingRetryTest` | stub `EmbeddingModel`, `MapEnvironment` (`EmbeddingRetryTest` adds an in-JVM HTTP stub) |
 | Util | `KeyGeneratorTest`, `MapEnvironmentTest`, `SystemEnvironmentTest`, `FuturesTest`, `BifrostTest` | `@TempDir` (for the `.env` tests), `MapEnvironment` |
 | Architecture | `ArchitectureTest`, `NoGlobalEnvironmentTest` | ArchUnit over main classes |
 | Integration (Docker-gated) | `RestRedisTest` | Docker (Testcontainers) |
@@ -182,18 +208,40 @@ flushes the current default instance **before** nulling it, which persists dirty
 test forgot an explicit `flush()`. After a reset, `getDefaultInstance()` throws
 `IllegalStateException` again until the next `setCacheDir`.
 
-The second isolation style avoids the global instance entirely: `CachedEmbeddingCreatorTest`
-constructs a standalone `new CacheManager(tempCacheDir, environment)` and passes it to the creators
-it exercises, touching no static state at all. That is the same dependency-injection rule the
-[architecture tests](#architecture-rules-noglobalenvironmenttest) enforce for production code.
+The second isolation style avoids the global instance entirely: `CachedEmbeddingCreatorTest` and
+`EmbeddingRetryTest` construct a standalone `new CacheManager(tempCacheDir, environment)` and pass
+it to the creators they exercise, touching no static state at all. That is the same
+dependency-injection rule the [architecture tests](#architecture-rules-noglobalenvironmenttest)
+enforce for production code.
+
+### Test isolation: `ClearLocalCachesExtension` drops the shared `LocalCache` registry
+
+`LocalCache` keeps a process-wide registry (`INSTANCES`) keyed by normalized file path so that one
+cache file is backed by exactly one instance, and it registers a JVM shutdown hook on first use
+that flushes every live instance. In a suite whose cache directories are `@TempDir`s that JUnit
+deletes after each test, that registry is a liability: stale instances would keep serving deleted
+files, and the shutdown hook would try to flush into directories that no longer exist.
+`ClearLocalCachesExtension` closes both holes: it implements `AfterEachCallback` and
+`AfterAllCallback` and calls `LocalCache.clearInstances()` — which drops all registered instances
+**without flushing** — after every test and test class.
+
+It is activated globally rather than per class: [`junit-platform.properties`](../../src/test/resources/junit-platform.properties)
+sets `junit.jupiter.extensions.autodetection.enabled=true`, and
+`src/test/resources/META-INF/services/org.junit.jupiter.api.extension.Extension` registers the
+extension class, so JUnit's autodetection applies it suite-wide without any annotation.
+Persistence tests additionally call `ClearLocalCachesExtension.clearInstances()` **explicitly**
+between `flush()` and re-creating the manager, forcing the next cache for a file to be read fresh
+from disk; `EmbeddingRetryTest` instead declares `@ExtendWith(ClearLocalCachesExtension.class)`
+directly, which is equivalent.
 
 ### Cache unit tests
 
 - **`CacheTest`** exercises `LocalCache` directly over a `@TempDir` file (its `MapEnvironment`
   pins `CACHE_HIERARCHY=LOCAL`, `CACHE_REPLACEMENT_STRATEGY=ERROR`): new entries land in the
-  cache file after `flush()`, a freshly constructed instance reads them back, and arbitrary
-  objects survive a Jackson round-trip. Its fourth test is the LiSSA backward-compatibility case
-  described [below](#backward-compatibility-guardrails).
+  cache file after `flush()`, `LocalCache.flushAll()` writes the pending entries of all shared
+  instances, a freshly constructed instance reads them back, and arbitrary objects survive a
+  Jackson round-trip via its `TestCacheKey`/`TestCacheParameter` helpers. Its fifth test is the
+  LiSSA backward-compatibility case described [below](#backward-compatibility-guardrails).
 - **`CacheReplacementStrategyTest`** builds **two real `LocalCache` instances** (primary and
   secondary, each over its own `@TempDir` file) and pins the conflict semantics of
   [`CacheReplacementStrategy`](../cache/cache-hierarchy.md): `NONE` returns the primary value and
@@ -206,17 +254,23 @@ it exercises, touching no static state at all. That is the same dependency-injec
   from the string-key behavior.
 - **`CacheManagerTest`** pins the manager itself: `getDefaultInstance` throws before a directory is
   set; `getCache` rejects `null` arguments, memoizes by name, and rejects the same name requested
-  with non-equal parameters; file names are sanitized (colons in names become `__`, and forward and
-  backward slashes — as in provider-prefixed model names like `openai/gpt-4o-mini` — become `--`,
-  with no subdirectory ever created and a reloaded manager reading the entries back); `flush()`
-  persists to disk; the explicit constructor validates an empty hierarchy and a non-directory path;
-  invalid `CACHE_HIERARCHY` / `CACHE_REPLACEMENT_STRATEGY` values from the injected environment
-  throw `IllegalArgumentException` while unset variables fall back to the defaults. The
-  `passesEnvironmentToRedisCache` test proves that connection settings come from the **injected**
-  environment: a manager built with `REDIS_URL=redis://127.0.0.1:1` fails at the first `getCache`
-  with a `JedisConnectionException` naming that URL — demonstrating both that no network I/O
-  happens until `getCache` and that the injected value, not any global default, is used. (The same
-  unreachable-port trick appears in `CachedEmbeddingCreatorTest.createUsesInjectedCacheManager`.)
+  with non-equal parameters; cache names are the mode prefix plus `parameters()`, independent of
+  the caller, and a chat and an embedding parameter with the same identifier get separate files;
+  file names are sanitized (colons in names become `__`, and forward and backward slashes — as in
+  provider-prefixed model names like `openai/gpt-4o-mini` — become `--`, with no subdirectory ever
+  created and a reloaded manager reading the entries back); `flush()` persists to disk; the
+  explicit constructor validates an empty hierarchy and a non-directory path; invalid
+  `CACHE_HIERARCHY` / `CACHE_REPLACEMENT_STRATEGY` values from the injected environment throw
+  `IllegalArgumentException` while unset variables fall back to the defaults; two managers on the
+  same directory share one `LocalCache` instance per file and reject conflicting parameters for
+  it; and an end-to-end test copies the migrated-style `Chat_gpt-4o-mini_42.json` /
+  `Embedding_text-embedding-3-small.json` fixtures from `src/test/resources/cache` and reads their
+  entries back through a fresh manager. The `passesEnvironmentToRedisCache` test proves that
+  connection settings come from the **injected** environment: a manager built with
+  `REDIS_URL=redis://127.0.0.1:1` fails at the first `getCache` with a `JedisConnectionException`
+  naming that URL — demonstrating both that no network I/O happens until `getCache` and that the
+  injected value, not any global default, is used. (The same unreachable-port trick appears in
+  `CachedEmbeddingCreatorTest.createUsesInjectedCacheManager`.)
 - **`CacheKeySerializationTest`** pins the exact serialized form of the cache keys, byte for byte
   (see [Backward-compatibility guardrails](#backward-compatibility-guardrails)).
 
@@ -238,7 +292,15 @@ responsibility belongs to `CacheReplacementStrategyTest` (unit-level, real files
   through — and counts invocations. Each overload (string, message list, varargs, `ChatRequest`)
   is asserted to compute once and serve the repeat from cache, and a follow-up test re-creates the
   manager over the same `@TempDir` and asserts the cached response is served with **zero** further
-  delegate calls.
+  delegate calls. The rest of the class pins the tool-call surface with a `ScriptedChatModel`: a
+  tool-call reply is replayed with its tool-call ids, thinking, attributes, and finish reason
+  without another delegate call; different tool sets do not share cache entries while tool order
+  does not change the key; tool-free requests store plain text and still hit a hand-written cache
+  file in the pre-change format byte-identically; and an `AiServices` tool loop runs once and is
+  then served entirely from the reloaded cache. `bifrostSharesCacheWithOpenAi` proves the
+  [Bifrost cache-identity rule](../integrations/bifrost.md) hermetically: an entry written through
+  native `OPENAI` parameters is served to a `BIFROST` `openai/gpt-4o-mini` model whose lazy client
+  never connects.
 - **`ChatModelUtilsTest`** does the same for `cachedRequest` / `nCachedRequest` with a Mockito
   `ChatModel`: `n` distinct model calls on the first n-fold request, cache-only on the second,
   persistence across a manager reload verified with `verifyNoInteractions`, and
@@ -247,8 +309,12 @@ responsibility belongs to `CacheReplacementStrategyTest` (unit-level, real files
   `MapEnvironment` ("so the results do not depend on the developer's `.env` or system
   environment"). `createChatModel` is asserted to return a `LazyChatModel` — the platform client is
   never constructed in tests — and to throw `IllegalStateException` for **every** platform when the
-  required credential is missing. `ChatConfigurationTest` additionally pins the default seed and
-  temperature and the backward-compatible cache file identifier (`gpt-4o_133742243`).
+  required credential is missing, for Bifrost even when only the key or only the URL is set. The
+  provider tests also pin the cache-identity rules: Bifrost `openai/gpt-4o-mini` and native OpenAI
+  `gpt-4o-mini` share equal `cacheParameters()` while `modelName()` keeps the prefix, and Open
+  WebUI names like `meta-llama/x` are not stripped. `ChatConfigurationTest` additionally pins the
+  default seed and temperature and the backward-compatible cache file identifier
+  (`gpt-4o_133742243`).
 - **`LazyChatModelTest`** verifies lazy initialization with a counting supplier (runs only on
   first use, exactly once, with a `NullPointerException` for a `null` supplier) and a reflection
   check that `LazyChatModel` overrides every non-static `ChatModel` method, so the delegation
@@ -261,12 +327,22 @@ responsibility belongs to `CacheReplacementStrategyTest` (unit-level, real files
   environment injected into the constructor is visible inside `createEmbeddingModel`. Beyond the
   recording stub, the class pins `EmbeddingCreator.create`'s per-platform fail-fast over
   `MapEnvironment`-only credentials (OpenAI needs `OPENAI_API_KEY`, Open WebUI its URL and key,
-  Bifrost needs both `BIFROST_API_KEY` and `BIFROST_URL`) and the oversized-input handling for
-  provider-prefixed models: a stub model rejects inputs over 45,000 characters, the creator
-  truncates and retries, and the embedding resolves in exactly two model calls.
+  Bifrost needs both `BIFROST_API_KEY` and `BIFROST_URL`), the oversized-input handling for
+  provider-prefixed models (a stub model rejects inputs over 45,000 characters, the creator
+  truncates and retries, and the embedding resolves in exactly two model calls), and
+  `bifrostCreatorSharesCacheWithOpenAi`: a vector stored under the native model name is served to
+  the Bifrost creator with zero model calls.
   `EmbeddingConfigurationTest` covers the configuration API (including that builders default to a
   fresh `SystemEnvironment` and that `MOCK` needs no model name) plus the mock creator's zero
   vectors — so embedding platform behavior is testable with no Ollama, OpenAI, or ONNX files.
+- **`EmbeddingRetryTest`** is hermetic despite testing network behavior: a
+  `com.sun.net.httpserver.HttpServer` on the loopback speaks the OpenAI embeddings protocol, and
+  the requests go through `BifrostEmbeddingCreator` with `BIFROST_URL` pointing at the stub. It
+  pins the retry and length-fallback policy: a transient 429 or 503 is retried once with the
+  byte-identical request body, a context-length 400 is **not** retried and instead triggers the
+  token-length fallback with a truncated input, a persistent transient error surfaces as
+  `RateLimitException` rather than being misreported as a length problem, and a non-length error
+  on a short input keeps the original error as its cause.
 
 ## Architecture rules: `ArchitectureTest`
 
@@ -281,9 +357,11 @@ which silently returns wrong cached results. Two structural rules enforce comple
    Every concrete `CacheKey` implementation must have a static `of(CacheParameter, String)` method,
    and the rule inspects each such factory's call graph: it must read **every** attribute of its
    `CacheParameter` type — every method except the explicitly exempted ones (`parameters()`,
-   which generates the cache file name and is not used in key creation; `createCacheKey()`, which
-   is the factory that calls `of()`, not the other way round; and `equals`/`hashCode`/`toString`).
-   If an attribute (model name, seed, temperature, mode) is not read by `of()`, it is not part of
+   which generates the cache file name and is not used in key creation; `mode()`, which is fixed
+   per key type — a `ChatCacheKey` is always `CHAT` — and only selects the file-name prefix;
+   `createCacheKey()`, which is the factory that calls `of()`, not the other way round; and
+   `equals`/`hashCode`/`toString`).
+   If an attribute (model name, seed, temperature) is not read by `of()`, it is not part of
    the key, and entries created with different configurations would collide.
 2. **`cacheParametersMustUseAllFieldsInParametersMethod`**
    Every concrete `CacheParameter` implementation must have a `parameters()` method that accesses
@@ -380,11 +458,23 @@ The tests cover the deployed topology end to end:
 therefore gated on environment variables rather than Docker. `@EnabledIfEnvironmentVariable(named = "BIFROST_API_KEY", matches = ".+")`
 and the same for `BIFROST_URL` mean the test is silently skipped everywhere those credentials are
 absent — locally and in the default `mvn verify` run — and executes only where they are exported.
-When enabled it reads credentials from a `SystemEnvironment` and makes two minimal requests:
-`ChatModelProvider.createChatModel().chat("Reply with OK")` (model `openai/gpt-4o-mini`) must
-return a non-blank answer, and `EmbeddingCreator.create(...).calculateEmbedding("hello world")`
-(model `openai/text-embedding-3-small`, over a `@TempDir` `LOCAL`/`ERROR` cache manager) must
-return a non-empty vector.
+When enabled it reads credentials from a `SystemEnvironment` and, over a `@TempDir` `LOCAL`/`ERROR`
+cache manager, runs five tests: a chat smoke test (`openai/gpt-4o-mini`, "Reply with OK", must
+return a non-blank answer), an embedding smoke test (`openai/text-embedding-3-small` must return a
+non-empty vector that lands in `Embedding_text-embedding-3-small.json` — the stripped model name,
+visible proof of the cache-identity rule), two cache-hit tests that seed sentinel values under the
+**native** `OPENAI` identity and assert the Bifrost chat model and embedding creator are answered
+from the reloaded cache without any request, and an `AiServices` tool loop that runs once against
+the gateway and is then replayed in full from the reloaded cache by a delegate that throws
+`AssertionError` if it is ever reached.
+
+The live path is wrapped in a `CountingChatModel` that exists for one reason: it forwards
+`defaultRequestParameters()` and `supportedCapabilities()` to the delegate, because the
+provider-specific defaults must reach `ChatModel.chat`, which merges them into the request (the
+OpenAI transport expects its own parameter type). `CachingChatModel` makes the same forwarding a
+production contract — `defaultRequestParameters()`, `listeners()`, `provider()`, and
+`supportedCapabilities()` all delegate to the wrapped model — so a caching decorator never strips
+provider defaults from the request path.
 
 The [`bifrost.yml`](../../.github/workflows/bifrost.yml) workflow is what supplies those variables
 in CI: it triggers on pushes to `main` and on PRs (with the same `paths-ignore` for `docs/**` and
@@ -402,7 +492,9 @@ The Bifrost credential handling itself is pinned hermetically by `BifrostTest` i
 package: `Bifrost.baseUrl` returns the configured `BIFROST_URL` and throws
 `IllegalStateException` without one, `Bifrost.apiKey` requires `BIFROST_API_KEY`, and
 `Bifrost.headers` wraps the key as the `x-bf-vk` header — all over `MapEnvironment`, no gateway
-needed.
+needed. `BifrostTest` also pins `Bifrost.cacheModelName`: it strips the provider prefix up to the
+first slash (`openai/gpt-4o-mini` → `gpt-4o-mini`), keeps nested names (`openrouter/meta-llama/x`
+→ `meta-llama/x`), leaves unprefixed names unchanged, and rejects a name with an empty remainder.
 
 ## Backward-compatibility guardrails
 
@@ -419,6 +511,12 @@ replication packages, and they originate from LiSSA's caches. Three kinds of tes
   the old entries, and [`Cache.convert`](../cache/cache-core.md) returns a raw string when the
   legacy value is not JSON-encoded. Any change to key derivation or value encoding that breaks
   this test would orphan real users' caches.
+- **`CacheManagerTest.readsMigratedStyleFiles`** extends the same guarantee to the 0.3.x file
+  layout with two more checked-in fixtures, `src/test/resources/cache/Chat_gpt-4o-mini_42.json`
+  and `src/test/resources/cache/Embedding_text-embedding-3-small.json`: a freshly constructed
+  manager over a temp directory containing their copies must read `"world"` for the chat prompt
+  `hello` and the vector `[0.5, -1.0, 2.0]` for the embedding input `hello` — the same
+  content-UUID key derivation, now under the `Chat_`/`Embedding_` file names.
 - **`CacheKeySerializationTest`** pins the Redis side of the format byte-for-byte: the JSON
   produced by `toJsonKey()` for both key types must match exact expected strings, including
   property order (`model`, `seed`, `temperature`, `mode`, `content`), two-space indentation, and
@@ -470,9 +568,9 @@ the long-text embedding recovery. The full story of these format decisions is in
 ```sh
 mvn verify                                                          # full gate; RestRedisTest skips without Docker, BifrostIntegrationTest without credentials
 mvn -q test -Dtest=CacheTest                                        # local cache backend
-mvn -q test -Dtest=CacheManagerTest,HierarchicalCacheTest,CacheReplacementStrategyTest,CacheKeySerializationTest
+mvn -q test -Dtest=CacheManagerTest,HierarchicalCacheTest,CacheReplacementStrategyTest,CacheKeySerializationTest,ChatCacheKeyTest,EmbeddingCacheKeyTest
 mvn -q test -Dtest=ChatModelProviderTest,ChatConfigurationTest,CachingChatModelTest,ChatModelUtilsTest
-mvn -q test -Dtest=CachedEmbeddingCreatorTest,EmbeddingConfigurationTest
+mvn -q test -Dtest=CachedEmbeddingCreatorTest,EmbeddingConfigurationTest,EmbeddingRetryTest
 mvn -q test -Dtest=KeyGeneratorTest,MapEnvironmentTest,SystemEnvironmentTest,FuturesTest,BifrostTest
 mvn -q test -Dtest=ArchitectureTest,NoGlobalEnvironmentTest         # architecture rules
 mvn -q test -Dtest=RestRedisTest                                    # requires Docker
@@ -492,5 +590,7 @@ BIFROST_API_KEY=... BIFROST_URL=... mvn -q test -Dtest=BifrostIntegrationTest   
   tests inject through.
 - [Cached Chat Requests](../chat/cached-chat.md) and [Embeddings](../embeddings/embeddings.md) —
   the behaviors the chat and embedding test doubles exercise.
+- [Bifrost Gateway Integration](../integrations/bifrost.md) — the gateway contract the live test
+  and the hermetic Bifrost tests pin.
 - [Operations and Deployment](../operations/deployment.md) — the CI workflows and the deployed
   topology the integration test mirrors.

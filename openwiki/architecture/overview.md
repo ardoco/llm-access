@@ -20,6 +20,7 @@ openwiki:
     - src/main/java/edu/kit/kastel/mcse/ardoco/llm/util/EnvironmentProvider.java
   symbols: [ChatModelProvider, LlmConfiguration, LazyChatModel, CachingChatModel, EmbeddingCreator, EmbeddingCreator.create, CachedEmbeddingCreator, CacheManager, CacheManager.getDefaultInstance, Cache, ChatCacheParameter, EnvironmentProvider, SystemEnvironment, MapEnvironment, NoGlobalEnvironmentTest]
   test_paths:
+    - src/test/java/edu/kit/kastel/mcse/ardoco/llm/ArchitectureTest.java
     - src/test/java/edu/kit/kastel/mcse/ardoco/llm/util/NoGlobalEnvironmentTest.java
   invariants:
     - Chat and embedding build on the cache subsystem; the cache subsystem reads its settings from an injected EnvironmentProvider; nothing depends on application-specific configuration objects.
@@ -29,7 +30,7 @@ openwiki:
   validation_commands: ["mvn verify"]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-11-16T14:46:55.207Z
+    at: 2026-11-30T18:21:15.831Z
 sources:
   - id: openwiki-source-2355f81d7cf522f8dbdaabd4
     resource: repo://pom.xml
@@ -43,6 +44,10 @@ sources:
     resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/chat/ChatCacheParameter.java
   - id: openwiki-source-277faa567866b847ad915298
     resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/embedding/EmbeddingCacheKey.java
+  - id: openwiki-source-0e1a34dfb56fd22da704bad5
+    resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/embedding/EmbeddingCacheParameter.java
+  - id: openwiki-source-1f5a15e9c371ebda0b1a11b5
+    resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/LocalCache.java
   - id: openwiki-source-3271c6eda3989c506bd0f1f0
     resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/RedisAdapter.java
   - id: openwiki-source-9c0be2a8e438a2a14ff8210b
@@ -57,6 +62,8 @@ sources:
     resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/chat/CachingChatModel.java
   - id: openwiki-source-cc5a2b50d20e43f17b5eed14
     resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/chat/ChatModelProvider.java
+  - id: openwiki-source-0b4677f8f39dc9e8c379789c
+    resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/chat/ChatModelUtils.java
   - id: openwiki-source-ce0c57060f690ee62c7b08e1
     resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/chat/LazyChatModel.java
   - id: openwiki-source-fac3ed967ea0ee2556a0e7eb
@@ -71,20 +78,33 @@ sources:
     resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/embedding/EmbeddingCreator.java
   - id: openwiki-source-759134602950914f8bf8af08
     resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/embedding/MockEmbeddingCreator.java
+  - id: openwiki-source-5f9d0ad23499c0aa6d16c821
+    resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/embedding/OllamaEmbeddingCreator.java
+  - id: openwiki-source-a9b634bfabae5b8a6f5fb15e
+    resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/embedding/OnnxEmbeddingCreator.java
   - id: openwiki-source-bbadcb97ac85a13457f94d29
     resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/embedding/OpenAiEmbeddingCreator.java
+  - id: openwiki-source-4cb1f7f9ff22fa760910f687
+    resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/embedding/OpenWebUiEmbeddingCreator.java
   - id: openwiki-source-74ec3f5f99ed6a20eea5c444
     resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/util/Bifrost.java
+  - id: openwiki-source-f933314cddd3af5c44148dcf
+    resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/util/EnvironmentProvider.java
+  - id: openwiki-source-4feeab6332f6627178c60394
+    resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/ArchitectureTest.java
   - id: openwiki-source-4b6b4f64ed3940f2c842548e
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/chat/ChatModelProviderTest.java
+  - id: openwiki-source-8508eb6fd9c6f6d2c451351a
+    resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/embedding/EmbeddingRetryTest.java
   - id: openwiki-source-6657b8392fc18b157b18e55c
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/util/NoGlobalEnvironmentTest.java
-generated: { by: "openwiki/0.9.0", at: "2026-11-16T14:46:55.207Z" }
+generated: { by: "openwiki/0.9.0", at: "2026-11-30T18:21:15.831Z" }
 ---
 
 # Architecture Overview
 
-`llm-access` (`io.github.ardoco:llm-access`) is a reusable Java 21 library for talking to LLMs and
+`llm-access` (`io.github.ardoco:llm-access`, version `0.3.2-SNAPSHOT`, built on the released
+`io.github.ardoco:parent` `2.2.0`) is a reusable Java 21 library for talking to LLMs and
 embedding models through [LangChain4j](https://docs.langchain4j.dev/), with a pluggable caching
 layer around both. The code is organized into four subsystems whose dependency direction is
 one-way: the **chat** and **embedding** subsystems build on the **cache** subsystem, and the cache
@@ -179,8 +199,8 @@ flowchart TD
     LAZY -- "wrapped by" --> CCM
     FACT -- "returns" --> CEC
 
-    CCM -- "requests cache" --> MGR
-    CEC -- "obtains cache" --> MGR
+    CCM -- "receives cache from" --> MGR
+    CEC -- "obtains cache from" --> MGR
 
     MGR -- "creates" --> LOCAL
     MGR -- "creates" --> RC
@@ -197,8 +217,9 @@ flowchart TD
 ```
 
 *Configuration records carry an `EnvironmentProvider`; providers and creators build the LangChain4j
-models; `CachingChatModel` and `CachedEmbeddingCreator` obtain their `Cache` instances from a
-`CacheManager`, which creates the concrete backends (folding multiple ones into `HierarchicalCache`).
+models. The application obtains the chat `Cache` from a `CacheManager` and passes it into
+`CachingChatModel`, while `CachedEmbeddingCreator` fetches its `Cache` from the `CacheManager` it is
+given; the manager creates the concrete backends (folding multiple ones into `HierarchicalCache`).
 Both Redis backends operate through `UnifiedRedisClient` adapters — `RedisAdapter` over Jedis for
 `RedisCache`, `RestRedisAdapter` over the org.fuchss rest-redis client for `RestRedisCache` — and
 read their connection settings from the manager's environment.*
@@ -210,7 +231,8 @@ The library's entry points are deliberately small:
 - **Chat** — build an `LlmConfiguration` (`of(platform, modelName)` or the builder; defaults
   `DEFAULT_SEED = 133742243`, `DEFAULT_TEMPERATURE = 0.0`), then
   `new ChatModelProvider(config).createChatModel()` for platforms `OPENAI`, `OLLAMA`,
-  `BLABLADOR`, `DEEPSEEK`, `OPENWEBUI`, or `BIFROST`. Wrap the result in
+  `BLABLADOR`, `DEEPSEEK`, `OPENWEBUI`, or `BIFROST`. `createChatModel()` fails fast on missing
+  credentials but constructs the platform client lazily via `LazyChatModel`. Wrap the result in
   `new CachingChatModel(model, cache)` for transparent caching, or use `ChatModelUtils` for
   single (`cachedRequest`) and n-fold (`nCachedRequest`) requests. `provider.cacheParameters()`
   yields the `ChatCacheParameter` used to obtain a matching cache from a `CacheManager`
@@ -222,7 +244,8 @@ The library's entry points are deliberately small:
   `ONNX`, `OPENWEBUI`, `BIFROST`, or `MOCK` (see [Embeddings](../embeddings/embeddings.md)).
 - **Cache** — either `CacheManager.setCacheDir(dir[, environment])` followed by
   `CacheManager.getDefaultInstance()`, or a standalone `new CacheManager(path[, environment])`.
-  `getCache(origin, parameters)` hands out memoized `Cache` instances; `flush()` persists all of
+  `getCache(parameters)` hands out memoized `Cache` instances whose names combine the mode prefix
+  (`Chat`/`Embedding`) with the parameters — never the calling class; `flush()` persists all of
   them (see [Cache Hierarchy and Manager](../cache/cache-hierarchy.md) and
   [Cache Core](../cache/cache-core.md)). The package-private `resetDefaultInstance()` exists purely
   for test isolation (it flushes and clears the default instance so tests start clean); library
@@ -236,28 +259,37 @@ The library's entry points are deliberately small:
 
 Caching is the intended way to use this library, and it works because cache identity includes
 everything that makes a model answer deterministic. A chat cache key carries the model name, the
-seed, the temperature, the `CHAT` mode, and the request content; the cache file name is
-`<Origin>_<model>_<seed>[_<temperature>].json`. With a fixed seed and temperature, identical
-requests therefore map to the same entry and are served from cache instead of being re-sent to the
-model — cutting API cost and latency and making runs reproducible. Embedding keys pin seed and
-temperature to −1 (embeddings are deterministic) and use the `EMBEDDING` mode, so chat and
-embedding entries never collide and different models, seeds, and temperatures stay apart
-automatically (see [Cache Keys](../cache/cache-keys.md)).
+seed, the temperature, the `CHAT` mode, and the request content; the chat cache file is
+`Chat_<model>_<seed>[_<temperature>].json`, with the temperature component omitted when it is
+`0.0`. With a fixed seed and temperature, identical requests therefore map to the same entry and
+are served from cache instead of being re-sent to the model — cutting API cost and latency and
+making runs reproducible. Embedding keys pin seed and temperature to −1 (embeddings are
+deterministic) and use the `EMBEDDING` mode, so chat and embedding entries never collide and
+different models, seeds, and temperatures stay apart automatically
+(see [Cache Keys](../cache/cache-keys.md)).
 
 Two mechanics make this practical:
 
 - `CachingChatModel` funnels every `ChatModel` overload through `doChat`, returns stored responses
   on a hit without contacting the delegate, and flushes immediately after each newly computed
-  response so file-backed caches persist incrementally.
+  response so file-backed caches persist incrementally. Requests with tool specifications are
+  keyed by the messages plus the tool specifications sorted by name, and the cached
+  `CachedAiMessage` replays the tool calls with their ids so a tool loop can be resumed from the
+  cache (see [Cached Chat Requests](../chat/cached-chat.md)).
 - `CachedEmbeddingCreator` caches each embedding under a content-derived key, parallelizes batches
-  (per-platform thread counts; OpenAI and Bifrost use 40), and recovers from over-long inputs by
-  jtokkit-driven truncation to `MAX_TOKEN_LENGTH` (8000), cached under a separate `_fixed_` key.
+  (per-platform thread counts; OpenAI and Bifrost use 40, Ollama, ONNX, and Open WebUI use 1), and
+  recovers from over-long inputs by jtokkit-driven truncation to `MAX_TOKEN_LENGTH` (8000), cached
+  under a separate `_fixed_` key.
 
 The `LOCAL` backend is what makes the results portable: its files are self-contained, and their
 naming (temperature omitted when `0.0`) and embedding key formats are kept backward-compatible with
-LiSSA's existing caches. A cache directory therefore doubles as an offline **replication
-package** — layer `LOCAL` underneath `REDIS`/`REST_REDIS` while experimenting, flush at the end,
-ship the directory, and replicators re-run with `CACHE_HIERARCHY=LOCAL` and no model access
+LiSSA's existing caches. Local caches are shared per file, not per manager: `LocalCache.forFile`
+hands the same instance to every caller of the same normalized file path, whatever `CacheManager`
+asked for it, and a JVM shutdown hook writes the pending entries of all local caches (an explicit
+`flush()` at the end of a run is still recommended). A cache directory therefore doubles as an
+offline **replication package** — layer `LOCAL` underneath `REDIS`/`REST_REDIS` while
+experimenting, flush at the end, ship the directory, and replicators re-run with
+`CACHE_HIERARCHY=LOCAL` and no model access
 (see [Operations and Deployment](../operations/deployment.md)).
 
 ## The no-global-environment invariant
@@ -283,10 +315,22 @@ any cache setup. Creating an environment-less `LlmConfiguration`, `EmbeddingConf
 `SystemEnvironment` instance per object (system variables plus `.env`), never to a shared static
 one (see [Environment and Configuration](../concepts/environment-provider.md)).
 
+## Cache-identity completeness, also enforced by ArchUnit
+
+The no-global-environment rules are not the only ArchUnit guard. `ArchitectureTest` enforces the
+completeness of cache identity structurally: every `CacheKey` implementation must have a static
+`of(CacheParameter, String)` factory that reads every attribute of its `CacheParameter`, and every
+`CacheParameter` implementation must have a `parameters()` method that accesses all of its fields.
+Both rules exist because a configuration attribute missing from the key or from the cache file
+name would make different model configurations share cache entries or cache files — silently
+returning wrong cached results — so the completeness that the reproducibility guarantee relies on
+cannot regress unnoticed (see [Cache Keys](../cache/cache-keys.md) and
+[Testing Strategy](../testing/strategy.md)).
+
 ## Toolchain
 
-- **Build**: Java 21 on the `io.github.ardoco:parent` `2.2.0-SNAPSHOT` parent POM; the artifact is
-  `io.github.ardoco:llm-access` (`0.2.2-SNAPSHOT`). CI runs `mvn verify` via the shared ardoco
+- **Build**: Java 21 on the released `io.github.ardoco:parent` `2.2.0` parent POM; the artifact is
+  `io.github.ardoco:llm-access` (`0.3.2-SNAPSHOT`). CI runs `mvn verify` via the shared ardoco
   workflow; `mvn spotless:apply` gates formatting.
 - **Model access**: LangChain4j `1.23.0` imported as a BOM — `langchain4j-core`, `langchain4j`,
   `langchain4j-embeddings`, `langchain4j-ollama`, and `langchain4j-open-ai` (used for OpenAI,
