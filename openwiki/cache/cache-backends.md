@@ -26,7 +26,7 @@ openwiki:
   validation_commands: ["mvn -q test -Dtest=CacheTest", "mvn -q test -Dtest=RestRedisTest"]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-11-16T14:46:55.207Z
+    at: 2026-11-30T18:21:15.831Z
 sources:
   - id: openwiki-source-824a85d7be154153c14cda51
     resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/Cache.java
@@ -50,9 +50,13 @@ sources:
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManagerTest.java
   - id: openwiki-source-80764162ff1e0089fe344077
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheTest.java
+  - id: openwiki-source-7e60003d659d42622cedd355
+    resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/ClearLocalCachesExtension.java
   - id: openwiki-source-77fcb76d829af13337d04708
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/RestRedisTest.java
-generated: { by: "openwiki/0.9.0", at: "2026-11-16T14:46:55.207Z" }
+  - id: openwiki-source-64200d22af4c9349864ef45c
+    resource: repo://src/test/resources/META-INF/services/org.junit.jupiter.api.extension.Extension
+generated: { by: "openwiki/0.9.0", at: "2026-11-30T18:21:15.831Z" }
 ---
 
 # Cache Backends
@@ -85,10 +89,12 @@ caching has exactly one storage implementation (`RedisCache`) that is generic ov
 `LocalCache<K>` (package-private) is a file-backed `Map<String, String>` persisted as JSON. All
 mutating and reading methods are `synchronized`, so one instance can be shared across threads.
 
-- **File:** `<cacheDir>/<name>.json`. `CacheManager` composes the name as `<Origin>_<parameters>`
-  (colons replaced by `__`, and forward/backward slashes by `--` so the file always lands directly
-  in the cache directory); `ChatCacheParameter` joins model name and seed and omits temperature
-  when it is `0.0`, keeping file names backward compatible with LiSSA's existing caches.
+- **File:** `<cacheDir>/<name>.json`. `CacheManager` composes the name from the mode's name
+  prefix (`Chat`/`Embedding`), an underscore, and `parameters()`; colons are replaced by `__` and
+  forward/backward slashes by `--` so the file always lands directly in the cache directory (e.g.,
+  `Chat_openai--gpt-4o-mini_1.json`); `ChatCacheParameter` joins model name and seed and omits
+  temperature when it is `0.0`, keeping file names backward compatible with LiSSA's existing
+  caches.
 - **Within a file:** content is mapped to values via the key's `localKey()` — a deterministic UUID
   derived from the cached content (see [Cache Keys](cache-keys.md)) — so identical content always
   maps to the same entry.
@@ -101,6 +107,16 @@ mutating and reading methods are `synchronized`, so one instance can be shared a
 - **Auto-flush:** the dirty counter increments only when a `put` stores a new or different value;
   once it exceeds `MAX_DIRTY = 50`, `write()` runs automatically. `flush()` is an explicit
   `write()`.
+- **Instance sharing:** `LocalCache.forFile` — the factory every caller goes through, including
+  `Cache.createByType` for `LOCAL` — keys a static `INSTANCES` map by the normalized absolute
+  file path and registers a JVM shutdown hook on first use. All callers asking for the same file
+  share one instance (this is what makes `CacheManager` memoization and multi-manager setups on
+  one directory work); asking for the same path with unequal parameters throws
+  `IllegalArgumentException`. On JVM shutdown, a dedicated thread (`llm-access-cache-flush`)
+  flushes every live instance; a failing cache is logged and does not stop the others. Tests drop
+  the registry with `LocalCache.clearInstances()` — the auto-detected JUnit extension
+  `ClearLocalCachesExtension` applies this after every test and class so the hook cannot flush
+  into deleted temporary directories.
 
 Because the files are self-contained, the cache directory is the replication artifact — see
 [Operations and Deployment](../operations/deployment.md).
@@ -159,8 +175,12 @@ All storage behavior (hash key, `data`/`timestamp` fields, no-op `flush`) is inh
 `Cache.createByType` (see [Cache Core](cache-core.md)) requires a `cacheDir` for `LOCAL` and an
 `ObjectMapper` for `REDIS` and `REST_REDIS` (throwing `IllegalArgumentException` otherwise) and
 forwards the [Environment](../concepts/environment-provider.md) to the Redis-based backends so
-they can read their connection settings. `CacheManager` hands every layer of one hierarchy the
-same cache-file path and one shared `ObjectMapper`; the Redis-based layers use the mapper but
+they can read their connection settings. `LOCAL` routes through `LocalCache.forFile`, so the
+instance-sharing rules above apply to every layer built by `CacheManager` as well.
+`CacheManager` hands every layer of one hierarchy the same cache-file path (composed from the
+mode's name prefix — `Chat_`/`Embedding_` — plus `parameters()`, sanitized with colons to `__`
+and slashes to `--`, verified by the `Chat_openai--gpt-4o-mini_1.json` assertion in
+`CacheManagerTest`) and one shared `ObjectMapper`; the Redis-based layers use the mapper but
 ignore the file path, while `LocalCache` ignores the mapper and serializes with its own static
 Jackson mapper.
 
@@ -179,9 +199,10 @@ Jackson mapper.
 ## Focused tests
 
 - `CacheTest` — local backend persistence: new entries land in the cache file after `flush`, a
-  fresh instance reads them back, objects survive a Jackson round-trip, and legacy cache files
-  stay readable (see [Cache Core](cache-core.md) and [Testing Strategy](../testing/strategy.md)).
-  Run with `mvn -q test -Dtest=CacheTest`.
+  fresh instance reads them back, `flushAll` writes the pending entries of every local cache,
+  objects survive a Jackson round-trip, and legacy cache files stay readable (see [Cache
+  Core](cache-core.md) and [Testing Strategy](../testing/strategy.md)). Run with
+  `mvn -q test -Dtest=CacheTest`.
 - `RestRedisTest` — Docker-gated (`@Testcontainers(disabledWithoutDocker = true)`) integration
   test: a Testcontainers `redis:latest` container plus an in-process `rest-redis` `Server` on a
   free port (configured via a generated `server_config.json`), with connection settings injected

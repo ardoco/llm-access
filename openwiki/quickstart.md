@@ -2,14 +2,14 @@
 type: Overview
 title: ARDoCo LLM Access — Quickstart
 description: Entry point to the OpenWiki knowledge base for the llm-access library; one-paragraph system summary, the wiki map over the final page hierarchy, and a task-routing table that maps change areas to pages, source entry points, key symbols, focused tests, and minimal validation commands.
-tags: [quickstart, overview, routing, caching]
+tags: [quickstart, overview, routing, caching, bifrost]
 openwiki:
   roles: [architecture, repository]
-  source_paths: [.github/workflows/bifrost.yml, .github/workflows/verify.yml, AGENTS.md, README.md, pom.xml, renovate.json, sample.env, src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java, src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManagerTest.java]
+  source_paths: [.github/workflows/bifrost.yml, .github/workflows/verify.yml, AGENTS.md, README.md, pom.xml, renovate.json, sample.env, scripts/migrate_cache_0_3_0.py, src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java, src/main/java/edu/kit/kastel/mcse/ardoco/llm/util/Bifrost.java, src/test/java/edu/kit/kastel/mcse/ardoco/llm/BifrostIntegrationTest.java, src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManagerTest.java, src/test/java/edu/kit/kastel/mcse/ardoco/llm/util/NoGlobalEnvironmentTest.java]
   validation_commands: ["mvn verify"]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-11-23T17:22:55.858Z
+    at: 2026-11-30T18:21:15.831Z
 sources:
   - id: openwiki-source-606719b2dc777de859e4519b
     resource: repo://.github/workflows/bifrost.yml
@@ -39,12 +39,12 @@ sources:
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheTest.java
   - id: openwiki-source-77fcb76d829af13337d04708
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/RestRedisTest.java
-generated: { by: "openwiki/0.9.0", at: "2026-11-23T17:22:55.858Z" }
+generated: { by: "openwiki/0.9.0", at: "2026-11-30T18:21:15.831Z" }
 ---
 
 # ARDoCo LLM Access
 
-`llm-access` (`io.github.ardoco:llm-access`, artifact version `0.2.2-SNAPSHOT`, see `pom.xml`) is a small, reusable Java 21 library for
+`llm-access` (`io.github.ardoco:llm-access`, artifact version `0.3.2-SNAPSHOT`, see `pom.xml`) is a small, reusable Java 21 library for
 accessing Large Language Models (LLMs) and embedding models through
 [LangChain4j](https://docs.langchain4j.dev/) (imported as the LangChain4j **1.23.0 BOM**), extracted from
 the [LiSSA](https://github.com/ardoco/lissa) project so LiSSA, [ardoco](https://github.com/ardoco),
@@ -55,14 +55,18 @@ in-memory `MapEnvironment`) — there is **no global environment**. Caching is c
 meant to be used: a `CacheManager` hands out `Cache` instances backed by local files, Redis, or REST-Redis,
 layered according to `CACHE_HIERARCHY`; with a fixed `seed` and `temperature`, identical requests are served
 from the cache instead of being re-sent to the model, which makes runs reproducible and keeps API cost and
-latency down. The on-disk format is compatible with LiSSA's existing caches. See
-[Architecture Overview](architecture/overview.md) and [Cache Core](cache/cache-core.md).
+latency down. The supported platforms include the [Bifrost](integrations/bifrost.md) LLM gateway
+(OpenAI-compatible, provider-prefixed model names whose provider prefix is stripped for a platform-neutral
+cache identity shared with native OpenAI). The on-disk format is compatible with LiSSA's existing caches,
+and the 0.3.0 file-naming change comes with a migration script for pre-0.3.0 cache directories
+([Cache Migration](operations/cache-migration.md)). See [Architecture Overview](architecture/overview.md)
+and [Cache Core](cache/cache-core.md).
 
 ## Toolchain at a glance
 
-- **Artifact & JVM:** `io.github.ardoco:llm-access` `0.2.2-SNAPSHOT` under the `io.github.ardoco:parent`
-  `2.2.0-SNAPSHOT`; Java 21 (`README.md` "Requirements"; the CI workflows derive the JDK major version from
-  the POM rather than pinning it).
+- **Artifact & JVM:** `io.github.ardoco:llm-access` `0.3.2-SNAPSHOT` under the released
+  `io.github.ardoco:parent` `2.2.0`; Java 21 (`README.md` "Requirements"; the CI workflows derive the JDK
+  major version from the POM rather than pinning it).
 - **Model access:** LangChain4j **1.23.0** via the `langchain4j-bom` import — `langchain4j`,
   `langchain4j-core`, `langchain4j-embeddings`, `langchain4j-ollama`, and `langchain4j-open-ai`.
 - **JSON:** Jackson 3 core (`tools.jackson.core:jackson-core` / `jackson-databind`, built with
@@ -87,8 +91,10 @@ latency down. The on-disk format is compatible with LiSSA's existing caches. See
 | [Cache Hierarchy and Manager](cache/cache-hierarchy.md) | `CacheManager`, `HierarchicalCache`, `CacheReplacementStrategy`, write-through and backfill semantics |
 | [Cache Backends](cache/cache-backends.md) | `LocalCache`, `RedisCache`, `RestRedisCache`, and the `UnifiedRedisClient` seam |
 | [Environment and Configuration](concepts/environment-provider.md) | The `EnvironmentProvider` seam (`SystemEnvironment`, `MapEnvironment`), which variables each subsystem reads, and the no-global-environment invariant |
+| [Bifrost Gateway Integration](integrations/bifrost.md) | The cross-cutting Bifrost helper (`BIFROST_API_KEY`/`BIFROST_URL`, the `x-bf-vk` header), provider-prefixed model names, `cacheModelName` prefix stripping for the shared cache identity, the chat and embedding creators, and the credential-gated live test with its CI workflow |
+| [Cache Migration (0.2.x → 0.3.0)](operations/cache-migration.md) | The `scripts/migrate_cache_0_3_0.py` migration: recognition and skip rules, UUID-key filtering, merging with conflict reporting, provider-prefix stripping, the dry-run report, and backup-dir safety |
 | [Operations and Deployment](operations/deployment.md) | Deploying LOCAL, Redis, and REST-Redis, the replication-package workflow, the fail-fast connection contract, the CI/release pipelines, and dependency upkeep via Renovate |
-| [Testing Strategy](testing/strategy.md) | Hermetic unit tests, Mockito layer tests, the Docker-gated `RestRedisTest`, ArchUnit architecture rules, backward-compatibility fixtures, and the formatting gates |
+| [Testing Strategy](testing/strategy.md) | Hermetic unit tests, Mockito layer tests, the Docker-gated `RestRedisTest`, the credential-gated `BifrostIntegrationTest`, ArchUnit architecture rules, backward-compatibility fixtures, and the formatting gates |
 
 ## Task routing table
 
@@ -101,10 +107,12 @@ repository paths.
 | Add or change a chat platform | [Chat Models](chat/chat-models.md) | `chat/ChatModelProvider.java`, `chat/ChatModelPlatform.java`, `chat/LlmConfiguration.java` | `ChatModelProvider.createChatModel`, `ChatModelPlatform`, `LazyChatModel` | `ChatModelProviderTest`, `ChatConfigurationTest`, `LazyChatModelTest` | `mvn -q test -Dtest=ChatModelProviderTest,ChatConfigurationTest,LazyChatModelTest` |
 | Change cached chat behavior | [Cached Chat Requests](chat/cached-chat.md) | `chat/CachingChatModel.java`, `chat/ChatModelUtils.java` | `CachingChatModel.doChat`, `ChatModelUtils.cachedRequest`, `ChatModelUtils.nCachedRequest` | `CachingChatModelTest`, `ChatModelUtilsTest` | `mvn -q test -Dtest=CachingChatModelTest,ChatModelUtilsTest` |
 | Add or change an embedding platform | [Embeddings](embeddings/embeddings.md) | `embedding/EmbeddingCreator.java`, `embedding/CachedEmbeddingCreator.java`, `embedding/*EmbeddingCreator.java` | `EmbeddingCreator.create`, `CachedEmbeddingCreator.calculateEmbeddings` | `CachedEmbeddingCreatorTest`, `EmbeddingConfigurationTest` | `mvn -q test -Dtest=CachedEmbeddingCreatorTest,EmbeddingConfigurationTest` |
+| Change or extend the Bifrost gateway integration | [Bifrost Gateway Integration](integrations/bifrost.md) | `util/Bifrost.java`, `chat/ChatModelProvider.java` (BIFROST branch), `embedding/BifrostEmbeddingCreator.java`, `.github/workflows/bifrost.yml` | `Bifrost.baseUrl`, `Bifrost.apiKey`, `Bifrost.headers`, `Bifrost.cacheModelName`, `BIFROST_API_KEY`/`BIFROST_URL` | `BifrostTest`, `BifrostIntegrationTest` (needs a live gateway) | `mvn -q test -Dtest=BifrostTest`; live: `BIFROST_API_KEY=… BIFROST_URL=… mvn -q test -Dtest=BifrostIntegrationTest` |
 | Change cache abstraction / key rules | [Cache Core](cache/cache-core.md), [Cache Keys](cache/cache-keys.md) | `cache/Cache.java`, `cache/CacheKey.java`, `cache/CacheParameter.java`, `cache/chat/*`, `cache/embedding/*` | `Cache.createByType`, `Cache.convert`, `CacheKey.toJsonKey`, `CacheKey.localKey`, `ChatCacheParameter` | `CacheTest`, `ChatCacheKeyTest`, `EmbeddingCacheKeyTest`, `CacheKeySerializationTest`, `ArchitectureTest` | `mvn -q test -Dtest=CacheTest,ChatCacheKeyTest,EmbeddingCacheKeyTest,CacheKeySerializationTest,ArchitectureTest` |
 | Change layering / conflict strategy | [Cache Hierarchy and Manager](cache/cache-hierarchy.md) | `cache/CacheManager.java`, `cache/HierarchicalCache.java`, `cache/CacheReplacementStrategy.java` | `CacheManager.getCache`, `HierarchicalCache`, `CacheReplacementStrategy` | `CacheManagerTest`, `HierarchicalCacheTest`, `CacheReplacementStrategyTest` | `mvn -q test -Dtest=CacheManagerTest,HierarchicalCacheTest,CacheReplacementStrategyTest` |
 | Add or change a cache backend | [Cache Backends](cache/cache-backends.md) | `cache/LocalCache.java`, `cache/RedisCache.java`, `cache/RestRedisCache.java`, `cache/UnifiedRedisClient.java` | `LocalCache`, `RedisCache`, `RestRedisCache`, `UnifiedRedisClient`, `RedisAdapter`, `RestRedisAdapter` | `CacheTest`, `RestRedisTest` | `mvn -q test -Dtest=CacheTest` (REST-Redis needs Docker) |
 | Change env/credential handling | [Environment and Configuration](concepts/environment-provider.md) | `util/EnvironmentProvider.java`, `util/SystemEnvironment.java`, `util/MapEnvironment.java` | `EnvironmentProvider`, `SystemEnvironment`, `MapEnvironment`, `Bifrost`, `KeyGenerator.generateKey`, `Futures.getLogged` | `SystemEnvironmentTest`, `MapEnvironmentTest`, `KeyGeneratorTest`, `FuturesTest`, `BifrostTest`, `NoGlobalEnvironmentTest` | `mvn -q test -Dtest=SystemEnvironmentTest,MapEnvironmentTest,KeyGeneratorTest,FuturesTest,BifrostTest,NoGlobalEnvironmentTest` |
+| Migrate a pre-0.3.0 local cache directory | [Cache Migration (0.2.x → 0.3.0)](operations/cache-migration.md) | `scripts/migrate_cache_0_3_0.py` | `NAME_RE`, `KEY_RE`, `--strip-provider-prefix`, `--backup-dir`, `--dry-run` | — | `python3 scripts/migrate_cache_0_3_0.py <cache-dir> --dry-run` |
 | Deployment / CI / release | [Operations and Deployment](operations/deployment.md) | `README.md`, `.github/workflows/*`, `renovate.json`, `pom.xml`, `sample.env` | `CACHE_HIERARCHY`, `CACHE_REPLACEMENT_STRATEGY`, `REDIS_URL`, `REST_REDIS_URI`, `central-publishing-maven-plugin` | `BifrostIntegrationTest` | `BIFROST_API_KEY=… BIFROST_URL=… mvn -q test -Dtest=BifrostIntegrationTest` (needs a live gateway); `mvn verify` otherwise |
 | Test approach / build gates | [Testing Strategy](testing/strategy.md) | `src/test/java/**`, `.github/workflows/verify.yml`, `formatter.xml`, `spotless.importorder` | `MapEnvironment`, `@TempDir`, `@Testcontainers(disabledWithoutDocker = true)`, `CacheManager.resetDefaultInstance` | — | `mvn verify` |
 
@@ -137,4 +145,4 @@ so suites stay order-independent.
 
 ## Backlog
 
-None. The final page set covers all subsystems, operations, and testing.
+None. The final page set covers all subsystems, operations, integrations, and testing.

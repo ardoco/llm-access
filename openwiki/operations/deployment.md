@@ -12,13 +12,16 @@ openwiki:
     - .github/workflows/format.yml
     - .github/workflows/openwiki.yml
     - .github/workflows/verify.yml
+    - AGENTS.md
     - README.md
     - pom.xml
     - renovate.json
     - sample.env
     - src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java
+    - src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/LocalCache.java
     - src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/RedisCache.java
     - src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/RestRedisCache.java
+    - src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManagerTest.java
     - src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/RestRedisTest.java
   symbols: [CacheManager, CacheManager.setCacheDir, CacheManager.getDefaultInstance, CacheManager.flush, RedisCache, RestRedisCache, UnifiedRedisClient, CacheType, central-publishing-maven-plugin, flatten-maven-plugin]
   invariants:
@@ -28,7 +31,7 @@ openwiki:
   validation_commands: ["mvn verify", "mvn -q test -Dtest=RestRedisTest"]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-11-23T17:22:55.858Z
+    at: 2026-11-30T18:21:15.831Z
 sources:
   - id: openwiki-source-606719b2dc777de859e4519b
     resource: repo://.github/workflows/bifrost.yml
@@ -40,12 +43,16 @@ sources:
     resource: repo://.github/workflows/openwiki.yml
   - id: openwiki-source-4320a40cc58d6de85374b359
     resource: repo://.github/workflows/verify.yml
+  - id: openwiki-source-8037e2358a2c4f9b2c722a11
+    resource: repo://AGENTS.md
   - id: openwiki-source-2355f81d7cf522f8dbdaabd4
     resource: repo://pom.xml
   - id: openwiki-source-23775c3de52f3ab95a13cb8b
     resource: repo://README.md
   - id: openwiki-source-cc2828785988d51226a4241e
     resource: repo://renovate.json
+  - id: openwiki-source-5ccf2ec6bb6b16ecda9238be
+    resource: repo://scripts/migrate_cache_0_3_0.py
   - id: openwiki-source-4fd2e823addcf84d995a9216
     resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java
   - id: openwiki-source-9a928fd3a5261773953a3859
@@ -66,7 +73,7 @@ sources:
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManagerTest.java
   - id: openwiki-source-77fcb76d829af13337d04708
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/RestRedisTest.java
-generated: { by: "openwiki/0.9.0", at: "2026-11-23T17:22:55.858Z" }
+generated: { by: "openwiki/0.9.0", at: "2026-11-30T18:21:15.831Z" }
 ---
 
 # Operations and Deployment
@@ -130,13 +137,22 @@ connect — a manager configured for `REDIS` performs no network I/O until that 
 ## LOCAL
 
 Nothing to deploy: `CACHE_HIERARCHY=LOCAL` writes self-contained JSON files into the directory
-passed to `CacheManager.setCacheDir(...)`, one file per caller and model configuration. Because
-the files are self-contained, this directory is the format used for **replication packages**
-(see below).
+passed to `CacheManager.setCacheDir(...)`, one file per model configuration (mode, model, seed,
+temperature) — the file name is independent of the calling class and platform, so every caller
+sharing a configuration shares the file. Because the files are self-contained, this directory is
+the format used for **replication packages** (see below).
 
 Note the persistence timing: the local layer keeps entries in memory and persists atomically on
-`flush()`, auto-flushing only once more than 50 modifications have been made. Always end a run
-with an explicit `CacheManager.flush()` before relying on the directory's contents.
+`flush()`, auto-flushing only once more than 50 modifications have been made. Two runtime details
+round this off: a JVM shutdown hook writes the pending entries of every local cache on normal
+exit, and local caches for the same file are shared across `CacheManager` instances in the same
+JVM (two managers pointing at one directory hand out the same cache object per file). An explicit
+`CacheManager.flush()` at the end of a run is still the recommended contract — the hook does not
+run on abnormal termination, and only a flush guarantees complete files while the process is
+still running.
+
+Cache directories written by llm-access 0.2.x use the old file naming and need a one-time
+migration (`scripts/migrate_cache_0_3_0.py`); see [Cache Migration](cache-migration.md).
 
 ## Deploying Redis
 
@@ -330,8 +346,8 @@ re-run.
   end, including the hierarchical conflict strategies (see
   [Testing Strategy](../testing/strategy.md)). Run it alone with
   `mvn -q test -Dtest=RestRedisTest` (Docker required).
-- **Coordinates:** the artifact is `io.github.ardoco:llm-access` (currently `0.2.2-SNAPSHOT`),
-  built with Java 21 on the `io.github.ardoco:parent` `2.2.0-SNAPSHOT` parent POM.
+- **Coordinates:** the artifact is `io.github.ardoco:llm-access` (currently `0.3.2-SNAPSHOT`),
+  built with Java 21 on the `io.github.ardoco:parent` `2.2.0` parent POM.
 - **Dependencies:** versions are property-driven in `pom.xml` — LangChain4j `1.23.0` via its
   BOM, Testcontainers `2.0.5` via its BOM, `org.fuchss:rest-redis` `0.1.7`, `jtokkit` `1.1.0`,
   `dotenv-java` `3.2.0`, and ArchUnit `1.5.1` (test scope). Dependencies resolve from three
@@ -381,12 +397,25 @@ would otherwise hide the `-beta` releases, and this rule disables it for the emb
 so it can be kept at its `-beta` release in lockstep with the LangChain4j BOM version (`1.23.0`)
 pinned in `pom.xml`.
 
+## Wiki upkeep
+
+[`AGENTS.md`](../../AGENTS.md) documents how this `openwiki/` tree is maintained: the pages and
+their evidence index are generated artifacts of the weekly `openwiki.yml` run (plus manual runs),
+and the documented maintenance process — not hand edits — is the way they are refreshed after
+source changes. Operationally this means wiki-only changes are free with respect to CI (both
+`paths-ignore` guards), but source changes can invalidate generated pages and should be paired
+with an OpenWiki update when architecture or configuration behavior moved.
+
 ## Where to read next
 
 - [Cache Hierarchy and Manager](../cache/cache-hierarchy.md) — layering, conflict strategies,
   and the manager lifecycle behind `CACHE_HIERARCHY`.
 - [Cache Backends](../cache/cache-backends.md) — storage layout and the `UnifiedRedisClient`
   transport seam.
+- [Cache Migration](cache-migration.md) — the one-time 0.2.x → 0.3.0 migration of local cache
+  directories.
+- [Bifrost Gateway Integration](../integrations/bifrost.md) — the gateway behind
+  `BifrostIntegrationTest` and its credential-gated CI job.
 - [Environment and Configuration](../concepts/environment-provider.md) — how
   `SystemEnvironment`/`MapEnvironment` supply every variable above.
 - [Testing Strategy](../testing/strategy.md) — hermetic tests and the Docker-gated integration

@@ -5,7 +5,7 @@ description: The EnvironmentProvider seam — SystemEnvironment (system variable
 tags: [environment, configuration, credentials, dotenv, dependency-injection, secrets]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-11-16T14:46:55.207Z
+    at: 2026-11-30T18:21:15.831Z
 sources:
   - id: openwiki-source-23775c3de52f3ab95a13cb8b
     resource: repo://README.md
@@ -51,6 +51,8 @@ sources:
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/chat/ChatConfigurationTest.java
   - id: openwiki-source-4b6b4f64ed3940f2c842548e
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/chat/ChatModelProviderTest.java
+  - id: openwiki-source-4a135d2165a0a7ee830a83c2
+    resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/embedding/CachedEmbeddingCreatorTest.java
   - id: openwiki-source-65cab9f1c35cb70c3750cd65
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/embedding/EmbeddingConfigurationTest.java
   - id: openwiki-source-f159a5e43c937a689a95c1b6

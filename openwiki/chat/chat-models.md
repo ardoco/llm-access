@@ -1,12 +1,14 @@
 ---
 type: Architecture
 title: Chat Models
-description: How ChatModelProvider turns an LlmConfiguration into lazily-initialized LangChain4j ChatModel instances for OpenAI, Ollama, Blablador, DeepSeek, Open WebUI, and Bifrost — the configuration record, the platform enum, LazyChatModel's deferred client construction, per-platform credentials, and the bridge into the cache subsystem.
-tags: [chat, models, configuration, lazy-initialization]
+description: How ChatModelProvider turns an LlmConfiguration into lazily-initialized LangChain4j ChatModel instances for OpenAI, Ollama, Blablador, DeepSeek, Open WebUI, and Bifrost — the configuration record, the platform enum, LazyChatModel's deferred client construction, per-platform credentials, and cacheParameters() as the bridge into the cache subsystem, with Bifrost models caching under the prefix-stripped name so entries are shared with the native platforms.
+tags: [chat, models, configuration, lazy-initialization, caching]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-11-16T14:46:55.207Z
+    at: 2026-11-30T18:21:15.831Z
 sources:
+  - id: openwiki-source-23775c3de52f3ab95a13cb8b
+    resource: repo://README.md
   - id: openwiki-source-afc251b7258caad3fb7240df
     resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/chat/ChatCacheParameter.java
   - id: openwiki-source-e0116d0d601bac6012661fb8
@@ -33,7 +35,7 @@ sources:
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/chat/LazyChatModelTest.java
   - id: openwiki-source-f159a5e43c937a689a95c1b6
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/util/BifrostTest.java
-generated: { by: "openwiki/0.9.0", at: "2026-11-16T14:46:55.207Z" }
+generated: { by: "openwiki/0.9.0", at: "2026-11-30T18:21:15.831Z" }
 ---
 
 # Chat Models
@@ -135,10 +137,11 @@ the embedding subsystem:
 - The client is the OpenAI-compatible `OpenAiChatModel` at `BIFROST_URL` with the configured
   provider-prefixed model name, `temperature`, `seed`, and a 10-minute timeout.
 - `Bifrost` is not chat-specific: `BifrostEmbeddingCreator` builds its embedding model from the
-  same two variables and the same bearer-token-plus-`x-bf-vk` pattern (see
-  [Embeddings](../embeddings/embeddings.md)). A live `BifrostIntegrationTest` exercises one chat
-  request and one embedding request against a real gateway and is skipped unless both variables
-  are set.
+  same two variables and the same bearer-token-plus-`x-bf-vk` pattern, and it also caches under
+  the prefix-stripped model name (see [Embeddings](../embeddings/embeddings.md) and
+  [Cache identity: cacheParameters()](#cache-identity-cacheparameters)). A live
+  `BifrostIntegrationTest` exercises one chat request and one embedding request against a real
+  gateway and is skipped unless both variables are set.
 
 ### Eager validation, lazy construction
 
@@ -233,17 +236,32 @@ construction until the first cache miss in the `CachingChatModel` composition
 
 ```java
 public ChatCacheParameter cacheParameters() {
-    return new ChatCacheParameter(modelName, seed, temperature);
+    String cacheModelName = platform == ChatModelPlatform.BIFROST ? Bifrost.cacheModelName(modelName) : modelName;
+    return new ChatCacheParameter(cacheModelName, seed, temperature);
 }
 ```
 
-The model name, seed, and temperature become the chat cache identity. `ChatCacheParameter`
-implements `CacheParameter<ChatCacheKey>`; its `createCacheKey(content)` derives a
-[ChatCacheKey](../cache/cache-keys.md) from these parameters plus the request content, and its
-`parameters()` identifier joins model name and seed, appending the temperature only when it differs
-from `0.0` — so the default configuration yields backward-compatible identifiers like
+The model name, seed, and temperature become the chat cache identity — **except that for `BIFROST`
+the provider prefix of the model name is not part of it**. `Bifrost.cacheModelName(modelName)`
+removes everything up to and including the first `/` (`openai/gpt-4o-mini` → `gpt-4o-mini`), leaves
+a name without `/` unchanged, and throws `IllegalArgumentException` when nothing remains after the
+prefix (`openai/`). Every other platform's model name is used as-is — an `OPENWEBUI` model name
+such as `meta-llama/x` is not stripped.
+
+The prefix stripping is what lets Bifrost models share cache entries with the native platforms: a
+`BIFROST` provider configured with `openai/gpt-4o-mini` has `cacheParameters()` equal to an
+`OPENAI` provider configured with `gpt-4o-mini` (given the same seed and temperature), while
+`modelName()` and the requests to the gateway keep the prefixed name. The embedding subsystem uses
+the same helper, so Bifrost embeddings cache under the stripped name too. Note the corollary:
+gateway providers that expose the same unprefixed name (`openai/gpt-4o` and `azure/gpt-4o`) share
+one cache identity.
+
+`ChatCacheParameter` implements `CacheParameter<ChatCacheKey>`; its `createCacheKey(content)`
+derives a [ChatCacheKey](../cache/cache-keys.md) from these parameters plus the request content,
+and its `parameters()` identifier joins model name and seed, appending the temperature only when it
+differs from `0.0` — so the default configuration yields backward-compatible identifiers like
 `gpt-4o_133742243`. Callers obtain the matching cache with
-`cacheManager.getCache(provider, provider.cacheParameters())`
+`cacheManager.getCache(provider.cacheParameters())`
 (see [Cache Hierarchy and Manager](../cache/cache-hierarchy.md)).
 
 ## Failure semantics
@@ -269,6 +287,9 @@ environment can reappear (see [Environment and Configuration](../concepts/enviro
 ## Focused tests
 
 - `ChatModelProviderTest` — `exposesSettings` (getters plus `cacheParameters()` equality),
+  `bifrostCacheParametersIgnoreProviderPrefix` (a `BIFROST` provider with `openai/gpt-4o-mini` has
+  `cacheParameters()` equal to an `OPENAI` provider with `gpt-4o-mini`, while `modelName()` keeps
+  the prefix), `openWebUiCacheParametersKeepName` (an `OPENWEBUI` model name is not stripped),
   `buildsOpenAiModel` (asserts the result is a `LazyChatModel`), `buildsBifrostModel` (a key + URL
   environment yields a `LazyChatModel` for platform `BIFROST`), `bifrostRequiresKeyAndUrl` (key
   without URL and URL without key each throw `IllegalStateException`), `missingCredentialsThrow`
@@ -282,9 +303,15 @@ environment can reappear (see [Environment and Configuration](../concepts/enviro
   two calls), `nullSupplier` (constructor null check), and `overridesAllChatModelMethods`
   (reflection over `ChatModel`).
 - `BifrostTest` — `BIFROST_URL` is returned when set and required otherwise, `BIFROST_API_KEY` is
-  required, and `Bifrost.headers("k")` produces exactly `Map.of("x-bf-vk", "k")`.
+  required, `Bifrost.headers("k")` produces exactly `Map.of("x-bf-vk", "k")`, and the
+  `cacheModelName` unit tests (prefix stripped up to the first `/`, nested names keep the part
+  after the first `/`, names without `/` unchanged, `openai/` rejected).
 - `BifrostIntegrationTest` — live smoke test against a real gateway (one chat request, one
-  embedding request), skipped unless both `BIFROST_API_KEY` and `BIFROST_URL` are set.
+  embedding request, one `AiServices` tool loop replayed from the reloaded cache), skipped unless
+  both `BIFROST_API_KEY` and `BIFROST_URL` are set. `chatHitsNativeCacheEntry` seeds a sentinel
+  answer under the native `OPENAI` `gpt-4o-mini` cache identity and asserts that the `BIFROST`
+  `openai/gpt-4o-mini` provider is answered from that cache without contacting any model, proving
+  the shared identity end to end.
 - `NoGlobalEnvironmentTest` — ArchUnit rules keeping environments injected rather than static.
 
 ## Adding a chat platform
@@ -295,7 +322,10 @@ environment can reappear (see [Environment and Configuration](../concepts/enviro
    wrapping the LangChain4j builder with `modelName`, `temperature`, and `seed`. A gateway with
    settings shared across subsystems gets a helper class like `Bifrost` instead of inline variable
    names.
-3. Extend the tests: `missingCredentialsThrow` iterates every enum value, so the new platform must
-   require at least one environment variable for the suite to stay green; add branch-specific
-   coverage following `buildsOpenAiModel` and `buildsBifrostModel`, and extend
-   `ChatConfigurationTest` if the platform needs parsing or metadata coverage.
+3. Decide the cache identity: `cacheParameters()` uses the model name as-is for every platform
+   except the `BIFROST` special case, so a new platform whose model names should share cache
+   entries with an existing one needs explicit stripping there (and must not collide accidentally
+   with an existing platform's names). Extend the tests: `missingCredentialsThrow` iterates every
+   enum value, so the new platform must require at least one environment variable for the suite to
+   stay green; add branch-specific coverage following `buildsOpenAiModel` and `buildsBifrostModel`,
+   and extend `ChatConfigurationTest` if the platform needs parsing or metadata coverage.

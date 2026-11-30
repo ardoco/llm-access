@@ -1,11 +1,11 @@
 ---
 type: Architecture
 title: Embeddings
-description: The EmbeddingCreator factory and platform creators (OpenAI, Ollama, ONNX, Open WebUI, Bifrost, Mock), EmbeddingConfiguration, and CachedEmbeddingCreator's caching, parallel execution, and long-text recovery.
-tags: [embedding, cache, parallelism, architecture]
+description: The EmbeddingCreator factory and platform creators (OpenAI, Ollama, ONNX, Open WebUI, Bifrost, Mock), EmbeddingConfiguration, and CachedEmbeddingCreator — thread-pool parallelization, caching, transient-error retry policy, and binary-search token-length recovery with fixed cache keys.
+tags: [embedding, cache, parallelism, architecture, retry]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-11-16T14:46:55.207Z
+    at: 2026-11-30T18:21:15.831Z
 sources:
   - id: openwiki-source-824a85d7be154153c14cda51
     resource: repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/Cache.java
@@ -43,9 +43,11 @@ sources:
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/embedding/CachedEmbeddingCreatorTest.java
   - id: openwiki-source-65cab9f1c35cb70c3750cd65
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/embedding/EmbeddingConfigurationTest.java
+  - id: openwiki-source-8508eb6fd9c6f6d2c451351a
+    resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/embedding/EmbeddingRetryTest.java
   - id: openwiki-source-6657b8392fc18b157b18e55c
     resource: repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/util/NoGlobalEnvironmentTest.java
-generated: { by: "openwiki/0.9.0", at: "2026-11-16T14:46:55.207Z" }
+generated: { by: "openwiki/0.9.0", at: "2026-11-30T18:21:15.831Z" }
 ---
 
 # Embeddings
@@ -54,7 +56,7 @@ The embedding subsystem turns text into `float[]` vectors for similarity matchin
 code builds an `EmbeddingConfiguration`, hands it to the static factory `EmbeddingCreator.create`,
 and calls `calculateEmbedding` or `calculateEmbeddings` on the returned creator. Every real
 platform routes through `CachedEmbeddingCreator`, which caches each computed vector in a
-`Cache<EmbeddingCacheKey>` obtained from the [CacheManager](../cache/cache-core.md) it was
+`Cache<EmbeddingCacheKey>` obtained from the [CacheManager](../cache/cache-hierarchy.md) it was
 constructed with; only the `MOCK` platform skips caching entirely. The key types behind that cache
 are covered in [Cache Keys](../cache/cache-keys.md), credentials and host URLs come from the
 [EnvironmentProvider](../concepts/environment-provider.md) carried by the configuration, and the
@@ -118,7 +120,7 @@ any global state and otherwise delegates to the two-argument factory with
 `getDefaultInstance()`, so the rest of the library cannot bypass dependency injection. The overload
 throws `IllegalStateException` when a caching platform is configured and the default instance has
 not been set up via `CacheManager.setCacheDir` (see
-[Cache Hierarchy and Manager](../cache/cache-core.md)); with `MOCK`, no cache directory is
+[Cache Hierarchy and Manager](../cache/cache-hierarchy.md)); with `MOCK`, no cache directory is
 needed.
 
 ## Platform creators
@@ -130,14 +132,19 @@ protected `environment()` accessor:
 - **OpenAI** (`OpenAiEmbeddingCreator`) — the only cloud-parallel creator: it passes
   `THREADS = 40` to the base constructor. It requires `OPENAI_API_KEY` (via `getenvNonNull`, so a
   missing key fails fast with `IllegalStateException`), sends `OPENAI_ORGANIZATION_ID` only when
-  it is set, and builds the LangChain4j `OpenAiEmbeddingModel` with `maxRetries(0)` so failures
-  surface immediately instead of being retried inside the client. The default model is
-  `text-embedding-ada-002`.
+  it is set, and builds the LangChain4j `OpenAiEmbeddingModel` with the client's **default retry
+  behavior** — deliberately not disabled, because the base class would otherwise treat a transient
+  failure (429, 5xx, timeout) as a token-length problem instead of letting the client retry it
+  (see [Retry policy](#retry-policy-transient-errors-are-not-length-problems)). The default model
+  is `text-embedding-ada-002`.
 - **Bifrost** (`BifrostEmbeddingCreator`) — also 40 threads. It talks to the Bifrost LLM gateway,
   which exposes an OpenAI-compatible API: `Bifrost.baseUrl`/`Bifrost.apiKey` read
   `BIFROST_URL` and `BIFROST_API_KEY` (both required via `getenvNonNull`), the virtual key is sent
-  as the bearer token **and** in the `x-bf-vk` custom header, and the OpenAI client builder gets a
-  five-minute timeout. Model names are provider-prefixed, e.g. `openai/text-embedding-3-small`.
+  as the bearer token **and** in the `x-bf-vk` custom header, the OpenAI client builder gets a
+  five-minute timeout, and retries are explicitly disabled with `maxRetries(0)` because the gateway
+  itself handles rate limiting. Model names are provider-prefixed, e.g.
+  `openai/text-embedding-3-small`, and the creator caches under the prefix-stripped name
+  (`Bifrost.cacheModelName`), so entries are shared with the OpenAI creator.
 - **Ollama** (`OllamaEmbeddingCreator`) — single-threaded. It requires `OLLAMA_EMBEDDING_HOST` and,
   when both `OLLAMA_EMBEDDING_USER` and `OLLAMA_EMBEDDING_PASSWORD` are set and non-empty, sends a
   `Basic` `Authorization` header. The request timeout is five minutes. The default model is
@@ -157,19 +164,27 @@ protected `environment()` accessor:
 ## CachedEmbeddingCreator
 
 `CachedEmbeddingCreator` is an abstract, package-private template-method base: the dispatch in
-`calculateEmbeddings` is `final`, so subclasses supply only model construction. Its constructor
-runs in a deliberate order:
+`calculateEmbeddings` is `final`, so subclasses supply only model construction. Two protected
+constructors exist:
+
+- `CachedEmbeddingCreator(model, threads, environment, cacheManager, params...)` — the common case,
+  where the requested model name is also the cache identity.
+- `CachedEmbeddingCreator(model, cacheModelName, threads, environment, cacheManager, params...)` —
+  the variant used by `BifrostEmbeddingCreator`, whose cache identity (file name and Redis key)
+  differs from the requested (provider-prefixed) model name.
+
+Both run in a deliberate order:
 
 1. The `EnvironmentProvider` is validated and assigned **first**, because `createEmbeddingModel`
    (called below) is overridden by subclasses and reads the environment during the super
    constructor call.
-2. The `CacheManager` is validated, an `EmbeddingCacheParameter(model)` is built, and the
-   embedding cache is obtained from the injected manager via `getCache(this, parameter)`. The
-   manager derives the cache name from the concrete creator class and the model name
-   (`<SimpleName>_<modelName>`), so each creator/model pair persists in its own cache file inside
-   the manager's directory. The embedding key type deliberately carries **no seed or temperature**
-   — embeddings are deterministic, so the bare model name identifies the cache (see
-   [Cache Keys](../cache/cache-keys.md)).
+2. The `CacheManager` is validated, an `EmbeddingCacheParameter(cacheModelName)` is built, and the
+   embedding cache is obtained from the injected manager via `cacheManager.getCache(parameter)`.
+   The manager derives the cache name from the parameter alone — the mode prefix `Embedding` plus
+   the model name — so it **does not depend on the calling class**, and each model persists in its
+   own `Embedding_<modelName>.json` file inside the manager's directory. The embedding key type
+   deliberately carries **no seed or temperature** — embeddings are deterministic, so the bare
+   model name identifies the cache (see [Cache Keys](../cache/cache-keys.md)).
 3. The primary `EmbeddingModel` is built eagerly through the abstract `createEmbeddingModel` and
    must be non-null.
 4. The thread count is clamped to at least 1.
@@ -194,11 +209,11 @@ reaches the method through the constructor arguments and `params`.
   the results regardless of completion order.
 
 Per content, `calculateFinalEmbedding` first asks the cache (`cache.get(content, float[].class)`);
-a hit returns the stored vector without a model call. On a miss it calls
-`embeddingModel.embed(content).content().vector()`, stores the vector under the content key, and
-returns it. Any exception during embedding is logged (the log line references
-`KeyGenerator.generateKey(content)`, the same UUID the file cache stores the entry under) and
-handed to the long-text fallback below.
+a hit returns the stored vector without a model call. On a miss it logs the content UUID
+(`KeyGenerator.generateKey(content)`, the same identifier the file cache stores the entry under),
+calls `embeddingModel.embed(content).content().vector()`, stores the vector under the content key,
+and returns it. Exceptions during embedding are **classified** before any recovery is attempted —
+see the retry policy below — and only non-transient failures reach the long-text fallback.
 
 ```mermaid
 flowchart TD
@@ -213,7 +228,9 @@ flowchart TD
     HIT -- "yes" --> CACHED["return the cached vector"]
     HIT -- "no" --> EMBED["model.embed(content)"]
     EMBED -- "success" --> PUT["cache the vector and return it"]
-    EMBED -- "exception" --> FIX["tryToFixWithLength"]
+    EMBED -- "exception" --> RETRI{"RetriableException, e.g. rate limit, server error, timeout?"}
+    RETRI -- "yes" --> THROWR["rethrow, the token-length fallback must not hide transient errors"]
+    RETRI -- "no" --> FIX["tryToFixWithLength"]
     FIX --> FIXEDHIT{"fixed cache key holds a vector?"}
     FIXEDHIT -- "yes" --> CACHED
     FIXEDHIT -- "no" --> KNOWN{"jtokkit knows the model, provider prefix stripped if needed?"}
@@ -224,14 +241,41 @@ flowchart TD
 ```
 
 *Execution path through `CachedEmbeddingCreator`: empty-input short-circuit, sequential versus
-parallel splitting, cache lookup, and the long-text recovery fallback.*
+parallel splitting, cache lookup, transient-error rethrow, and the long-text recovery fallback.*
+
+### Retry policy: transient errors are not length problems
+
+Before the recovery path runs, `calculateFinalEmbedding` dispatches on the exception type
+(#36): a `dev.langchain4j.exception.RetriableException` that survived the client's own retries —
+rate limits, server errors, timeouts — is logged as a *transient* error and **rethrown unchanged**.
+The input is not the problem in that case, so running the token-length fallback would only hide
+the real cause behind a misleading `IllegalArgumentException` (or worse, a truncated embedding for
+a text that never needed one). Every other exception is treated as a possible input-length failure
+and handed to `tryToFixWithLength`, with the original exception passed along so it can be attached
+as the cause when the fallback concludes the length was not the problem.
+
+The two gateway personalities implement the other half of the policy in their clients:
+
+- **OpenAI** keeps the LangChain4j default retry behavior, so a transient error is retried inside
+  the client first; only if the retries are exhausted does the `RetriableException` reach the base
+  class — and then it is still not misattributed to the input length.
+- **Bifrost** disables client retries with `maxRetries(0)`: the gateway performs its own rate
+  limiting, so a `RetriableException` surfacing from it is final for this call and must fail the
+  request rather than be retried or misattributed locally.
+
+`EmbeddingRetryTest` pins the policy against a local HTTP stub that speaks the OpenAI embeddings
+protocol (through the Bifrost creator): a transient 429 or 503 followed by a success yields the
+embedding with the failed request repeated byte-identically; a persistent 429 propagates as the
+original `RateLimitException` cause rather than a length-fallback error; a real context-length 400
+is **not** retried but does trigger the truncation fallback; and a non-length error on a short
+input surfaces the original exception as the cause of the resulting `IllegalArgumentException`.
 
 ### Long-text recovery
 
-When an embed call fails, the fallback `tryToFixWithLength` assumes the content exceeded the
-model's token limit. `MAX_TOKEN_LENGTH = 8000` is deliberately conservative — the source comment
-notes that 8192 is the ada limit — so a prefix truncated at this threshold still embeds
-successfully on the real models. The recovery proceeds as follows:
+When a non-transient embed call fails, the fallback `tryToFixWithLength` assumes the content
+exceeded the model's token limit. `MAX_TOKEN_LENGTH = 8000` is deliberately conservative — the
+source comment notes that 8192 is the ada limit — so a prefix truncated at this threshold still
+embeds successfully on the real models. The recovery proceeds as follows:
 
 1. **Fixed-key lookup.** The candidate key is the original content key's `localKey` (a
    `KeyGenerator` UUID) suffixed with `_fixed_8000`, built through the deprecated
@@ -244,8 +288,8 @@ successfully on the real models. The recovery proceeds as follows:
    `openai/text-embedding-3-small`) are retried after the last `/`; if even the stripped name has
    no known encoding, or the full content counts **fewer** than `MAX_TOKEN_LENGTH` tokens, the
    original failure was not a length problem and the method throws `IllegalArgumentException`
-   ("Don't know how to handle previous exception") — the caller sees the recovery failure, not a
-   silently wrong embedding.
+   ("Don't know how to handle previous exception") with the original exception attached as the
+   cause — the caller sees the recovery failure, not a silently wrong embedding.
 3. **Binary-search truncation.** Otherwise a binary search over character offsets advances to the
    first prefix that reaches `MAX_TOKEN_LENGTH` tokens. That boundary prefix is embedded, and the
    resulting vector is stored under the fixed key so repeat requests for the same long text are
@@ -259,8 +303,8 @@ receives a vector, so the untruncated text can never be answered with the wrong 
 `Futures.getLogged` resolves a worker future: `InterruptedException` is logged, the interrupt flag
 is restored, and an `IllegalStateException` is thrown; any other failure is logged and rethrown as
 `IllegalStateException`. This is what converts a failed worker (for example an exhausted recovery
-in `tryToFixWithLength`) into a hard failure of the whole `calculateEmbeddings` call instead of a
-silently missing vector.
+in `tryToFixWithLength` or a rethrown transient error on the parallel path) into a hard failure of
+the whole `calculateEmbeddings` call instead of a silently missing vector.
 
 ## Focused tests
 
@@ -270,8 +314,8 @@ silently missing vector.
 - `cachesEmbeddings` — the second call for the same content hits the cache (one model call total).
 - `preservesOrder` — results match the input order.
 - `emptyInput` — empty input produces no model call.
-- `persistsAcrossReload` — after `flush`, a freshly constructed `CacheManager` serves the value
-  from disk with zero model calls.
+- `persistsAcrossReload` — after `cacheManager.flush()`, a freshly constructed `CacheManager`
+  serves the value from disk with zero model calls.
 - `parallelPathForwardsParameters` — the parallel path builds per-thread models that all receive
   the forwarded `params`.
 - `injectedEnvironmentIsUsedDuringConstruction` — `createEmbeddingModel` observes the environment
@@ -284,16 +328,23 @@ silently missing vector.
 - `truncatesOversizedInputForPrefixedModel` — an oversized input for a provider-prefixed model
   (`openai/text-embedding-3-small`) fails once, is truncated via the recovery path, and succeeds on
   the second (shorter) input.
-- `usesInjectedCacheManager` / `createUsesInjectedCacheManager` — the cache file lands in the
-  injected manager's directory, and a manager configured for an unreachable Redis propagates the
-  backend failure out of `create`.
+- `bifrostCreatorSharesCacheWithOpenAi` — a vector written through an `EmbeddingCacheParameter`
+  named `text-embedding-3-small` is served to a `BifrostEmbeddingCreator` for
+  `openai/text-embedding-3-small` without any model call: the prefix-stripped cache identity makes
+  the entries interchangeable.
+- `usesInjectedCacheManager` / `createUsesInjectedCacheManager` — the cache file
+  (`Embedding_<model>.json`) lands in the injected manager's directory, and a manager configured
+  for an unreachable Redis propagates the backend failure out of `create`.
+
+`EmbeddingRetryTest` (see [Retry policy](#retry-policy-transient-errors-are-not-length-problems))
+covers the transient/retry/fallback classification through an HTTP stub.
 
 `EmbeddingConfigurationTest` covers `of`/`onnx`/builder construction, the non-blank model name
 requirement (with the MOCK exception), the `SystemEnvironment` default, case-insensitive
 `fromString` (including `BIFROST`), the mock creator's zero vectors, and the `NullPointerException`
 when an ONNX configuration lacks its file paths. Run them with
-`mvn -q test -Dtest=CachedEmbeddingCreatorTest,EmbeddingConfigurationTest`; the environment and
-cache-manager injection rules are enforced by the ArchUnit tests described in
+`mvn -q test -Dtest=CachedEmbeddingCreatorTest,EmbeddingRetryTest,EmbeddingConfigurationTest`; the
+environment and cache-manager injection rules are enforced by the ArchUnit tests described in
 [Testing Strategy](../testing/strategy.md).
 
 ## Adding an embedding platform
@@ -302,12 +353,17 @@ cache-manager injection rules are enforced by the ArchUnit tests described in
 2. Create a subclass of `CachedEmbeddingCreator` (or of `EmbeddingCreator` for a non-caching one)
    in the same package — the caching base class is package-private — implementing
    `createEmbeddingModel`. Pass the thread count, the `EnvironmentProvider`, and the `CacheManager`
-   through to the super constructor, and hand extra builder inputs (such as file paths) over as
-   `params`. Remember that `createEmbeddingModel` executes inside the super constructor, before
+   through to the super constructor (use the two-name variant when the cache identity should
+   differ from the requested model name), and hand extra builder inputs (such as file paths) over
+   as `params`. Remember that `createEmbeddingModel` executes inside the super constructor, before
    subclass fields exist.
 3. Add a `case` to `EmbeddingCreator.create` and read credentials from the injected environment.
-4. Extend `EmbeddingConfigurationTest` and `CachedEmbeddingCreatorTest` (the latter's
-   `RecordingEmbeddingCreator` shows the stub-model pattern).
+4. Decide the retry posture deliberately: keep the client's default retries (OpenAI) or disable
+   them with `maxRetries(0)` behind a gateway that retries itself (Bifrost); the base class never
+   feeds a `RetriableException` into the token-length fallback.
+5. Extend `EmbeddingConfigurationTest` and `CachedEmbeddingCreatorTest` (the latter's
+   `RecordingEmbeddingCreator` shows the stub-model pattern); for retry behavior, follow the
+   HTTP-stub pattern of `EmbeddingRetryTest`.
 
 The embedding subsystem sits next to the chat subsystem in the layering described in
 [Architecture Overview](../architecture/overview.md): creators depend on the cache package and on

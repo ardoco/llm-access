@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:be1cdfddd241cfc0ec25d62d3cbd972c421c66a258462eba6ca198acbfd6996a",
+  "pageVersion": "sha256:35501575937a3ebd52640ca3ae24d28ab46bf26f1470d8e25e137d57a2bb8837",
   "claims": [
     {
       "id": "claim_8bd620070ac149ba83c31f8f4c2fc102",
@@ -11,16 +11,16 @@
           "version": "repo-lines-v1:sha256:7eef49f8a8635c1e7318b739e647b237d054bda4585dcb76437399cb86ddb5aa:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmNjc0ZDIzZDg0MTljMTI0OGRhMDM3ZjQ4MTZiZmI3MmJmMWM1ZTA3YTNiZjYwMGZiZDZlMjA4MWQxMjA1NjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVhMzA4NTMxNDFjYzkyMmQ1NTA4NmJkZjA3MmFjNjA3NzBmZWMzOWRmMjlkMGQ3MWU1OGI2OWZmNjlkNGM0MzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFkYzBhY2IzYmNiNTNlOTM5MjUzZTY4NjY4ZGU5MWQzNTkwNjVmYTNiMTYzNTBmNTUzMGJjNmI1MmJkYmRhMTMifQ"
         },
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/BifrostIntegrationTest.java#L27-L36",
-          "version": "repo-lines-v1:sha256:bba7a7151c41f49bfde192239294b2030ec552c4e7f7e33ff47385f03e6e7bf4:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhZjIyY2YwNzMyNTkyYzI0NzE0MWNiZTYxZWZhMTEwMTI2MTJmNWEzMTIyYjlhZjliYmFmNTJmNTcyNGQxOTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFjN2FhYTE0MjUyZGVkNjE1NzUzMGRkMjhlMjU3NGY5ZmFhNDYyYzQ3Y2NjMWQyYWI4Y2NkYTIzYWU3YjhjMjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ4YjFiMDVhMzYxNzRhMjk3NzhmMjA4MDE4ODBiMDYxOTQ2M2U0M2MxOGE3M2M1NjNkZjhlNTI2NTgzMjAwMGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE0NTMzYTIyYjMxYWY1YjY1ZmIwNzEwYTc4NzY2NjIzNjJhZjQ0M2JmYjAwNTQ5YmRhNTBhZjI3MGIxMTI5ZTQifQ"
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/BifrostIntegrationTest.java#L45-L55",
+          "version": "repo-lines-v1:sha256:3930021b3f0b52ed43ca65fd2903bf1060be236a5f23e2f73c3515f42e2b9ec6:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVjODI5NGUzY2NhNWUxOWZjYzE1OTFjMzE0NTUzY2NhYTJlZmZhOGJiOTBhNmY3MmJlNDVjMDQ5ZjI2MzcxZDgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYzY2Q3ZWRlM2Q0MGJkYWI3NWY5YjRkY2M3NWY0OGM0ODkyYmZjYjg0Nzk4MmU1ZTU1Y2I5MjljOGFmOGY1NzMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg2ZjFhYzhjZjdkNmJkZGI1YmUzMGJjMGQyNDExNTYzMGQwM2E5YTc4YTdiMmI4MGFhOThjZDgyOWM3NDgxYzUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE0NTMzYTIyYjMxYWY1YjY1ZmIwNzEwYTc4NzY2NjIzNjJhZjQ0M2JmYjAwNTQ5YmRhNTBhZjI3MGIxMTI5ZTQifQ"
         },
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManagerTest.java#L167-L177",
-          "version": "repo-lines-v1:sha256:d070bc19ab1f08ebbe69017252fda66aca760a0859632ff7dd126875b4302d94:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY2NGVhNWM1ZGE4MjZkZDAwM2EzNjE5NGFjYTk0ZWYzMDdkMDgzOTNmMDZiMDU2YTU3YTJhMTE0Mjk5MGIxOGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0Y2UwZjczM2NmOWYyMzk5OWZlMmQ1MTQ2YmIwYzRiZTkwODU5ZDNhYjQ0MGE5MjFjMjNjODBmM2JjZjJkMDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc2MDUxMjAzZmU1ZTRkZmIzNTg0OGQyOTAyNzc0YjRiYTI1MDc3ZjQ1OWNlZDA4Mzg2YWJlODg2ZDg5ZjM0YjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY3NmZhYmVjNGRlZTNlYmNkOGNkZjZiYjgxZDYzNjk1N2Y0MjgxMDIyNmMxMDk0OWExMzMwNmNjZWUxNmYyYmYifQ"
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManagerTest.java#L233-L243",
+          "version": "repo-lines-v1:sha256:eadaa83ac134e04f483f547465ff4b56847552106eb1569bebcc028a2e7a5f15:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhMzYzOTUyY2FlYTM0MmJjZjBkN2E4MTJmM2U4NmRiMDJjYmJmY2RlNjljM2Y3YjZhYjI2YjA1MjIxNDExNTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU4ZWFmM2UxZGIyODRmNmE2ZmQ0ZTA2NmFlMmZiNjU0YWU2OGZkZmNmM2U3ZTRkY2E0YzJkZDIxNGE0OWI5ZDAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU5MmJhMTU0M2E5MzMzZTk4NTEzNTk5MWYwY2U1NmFlODZiYzFkNzA4NzA2MmFmMzNiYTMzMzMzNGIyMGRhNTcifQ"
         },
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/chat/ChatModelProviderTest.java#L17-L27",
-          "version": "repo-lines-v1:sha256:465d5ec2a387f59ba95e8e653b95908bcc362265d9cd96f1aec5cd95cc8a9983:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY5YmNkM2M1ZDNiODk1MGI0YjI3NDk0MGI1OWNlOTE5OTUwMDZlNDNjYjA2NDYwZTgxNmFhMGEzOTM5ODQxODEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM3MzZmMmQ0NDA4N2Q0YTVkYjNiY2JkYzAwYTdlOGU3OTBhNjlhYzY2YzMzYjY4MDdkYTg1MDgwODRlYmI4NTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc5NmY0YzNkOTZkNDBkNTgzMWFlNmE3NWI4MmJjNDI3Njk5ODYwM2Q3M2UyOWYyNzQzZDkyOWFmNDFlYWY4M2YifQ"
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/embedding/CachedEmbeddingCreatorTest.java#L235-L249",
+          "version": "repo-lines-v1:sha256:6f0f2d91ff42910fd700db26ae2add517b87b9db240d5acc54c410a5057a4cd5:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYzYjJjY2FlZGM1OTdlNjFjZjY2MTRiZGJmZTkzNmRiMTg2YzI4MzkzZjM4MmJjZDZiYzdlMDJiNDNkNDI0ZTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM5Y2JiYzY1NDY5ZGIxY2EyODQyZWZkOTdkZjdlZTJjZTZjYzE1NzE0ODJkMDFhMThiNzkwYTEwYzdjNTEwZjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU4ZWFmM2UxZGIyODRmNmE2ZmQ0ZTA2NmFlMmZiNjU0YWU2OGZkZmNmM2U3ZTRkY2E0YzJkZDIxNGE0OWI5ZDAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjExNjU2ZjIzZWM0NzRiNmU5OWEyZjMwNDhjNmZmMzljYTdlMzk1NmYzN2FlOTdhYmY5ZTA5NzZiM2JiNDdhNTIifQ"
         }
       ]
     },
@@ -40,11 +40,15 @@
     },
     {
       "id": "claim_b38df274980a452c9094ae9cdc4525a2",
-      "statement": "CacheTest exercises LocalCache directly over a @TempDir file with a MapEnvironment pinning CACHE_HIERARCHY=LOCAL and CACHE_REPLACEMENT_STRATEGY=ERROR: new entries land in the cache file after flush(), a freshly constructed instance reads them back, and objects survive a Jackson round-trip via its TestCacheKey/TestCacheParameter helpers.",
+      "statement": "CacheTest exercises LocalCache directly over a @TempDir file with a MapEnvironment pinning CACHE_HIERARCHY=LOCAL and CACHE_REPLACEMENT_STRATEGY=ERROR: new entries land in the cache file after flush(), LocalCache.flushAll() writes the pending entries of all shared instances, a freshly constructed instance reads them back, and objects survive a Jackson round-trip via its TestCacheKey/TestCacheParameter helpers.",
       "evidence": [
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheTest.java#L28-L166",
-          "version": "repo-lines-v1:sha256:1015f187cbe39be691216dcdf1e408ea0ff8fb599fb82688f0b81f4c39ededc3:eyJzZWxlY3RlZExpbmVDb3VudCI6MTM5LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI2NWZjZWNjODQ2MmFhMzA1Yzg1NjI1ODdhZDUwMGQ5ZmY1YTFkOWNkMWQ4MDc0YjIyNzVjNjUzYjE2YTkzNzRjIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI0ODkzZjQwZTM3ODFlYjg5NmM4MmQwNDZhMDgwNjdhMTFlMzVjZGYyZjFkZmFmMjZmZWE5MGI4ZGI2Njc2NDEzIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIyYzcxNWJmMTAyZmZmOTExYzg2YmUzY2MyYTExMTZmMzU2ODM4MDFhZWRlMWIwODg4ZmViMzE5NThjNDRiZGE2IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MSwiZm9sbG93aW5nQ29udGV4dEhhc2giOiI0MTJjYTM0NWNjZjc1YmY5YzA4MDZiY2U2OTViZThkZTgwOGI3OTk4NDI1MWE3YTU0ZDIwMmNmNjEwMWRkNDUxIn0"
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/LocalCache.java#L109-L127",
+          "version": "repo-lines-v1:sha256:6601fc791d4c9262409737d9a85eec452303bc80e104370466ecaf88d3140f3c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM4YTQ1YzZkZWU2OWM3MzM2NjBjNTZkMzU3YTI2NzJlMzEyMDg0YjVmZTQ5MTc5OWViOWJmNTQ4ZjFmYWVhM2IiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVlMmI5ZTIxZmRjODZmYzJjMmVlNDQ3MjE4NWQ2NzY0NjdiZGQxY2JmMmUyNGI0ZGM2NDRhYjFhYmIzMzI1NDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImEwZDQ1ZmQwOTE5MTc4Y2E2NDZkNmZkYWY0NGY1OGQwN2JlM2RmMWQxNzU5YThmNGI4NzJiZmE2Zjk2YTNkNDQifQ"
+        },
+        {
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheTest.java#L28-L110",
+          "version": "repo-lines-v1:sha256:4283bb9a4666e81262cd4766ee7147f7622b9e6c045511d5cea89153707961c7:eyJzZWxlY3RlZExpbmVDb3VudCI6ODMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY1ZmNlY2M4NDYyYWEzMDVjODU2MjU4N2FkNTAwZDlmZjVhMWQ5Y2QxZDgwNzRiMjI3NWM2NTNiMTZhOTM3NGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBmNmNlNTgyOWY3NjhlZWM4NDhlZDBmYjc3OGM5M2U3Mzg0NWI0Yzc5MDhlOTEzYzdmZWFiMWI1NjU2MDU2YTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJjNzE1YmYxMDJmZmY5MTFjODZiZTNjYzJhMTExNmYzNTY4MzgwMWFlZGUxYjA4ODhmZWIzMTk1OGM0NGJkYTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE5YTA5ZGE2OWFkMjNlMzM1NzdiNDJlMTZlZjMxYTU5ZDE2Y2Q1MmFmNWUwYTQ1OGQ5NzVlOWE4YzU4YTQwY2IifQ"
         }
       ]
     },
@@ -53,11 +57,11 @@
       "statement": "Test isolation of the process-global CacheManager default instance relies on the static synchronized pair setCacheDir (which atomically installs a fresh manager so cache memoization starts empty) and resetDefaultInstance (package-private, which flushes the current default instance before nulling it); CacheManagerTest and CacheTest pair @BeforeEach setCacheDir with @AfterEach resetDefaultInstance, and the synchronization serializes installs against resets across the shared JVM.",
       "evidence": [
         {
-          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java#L302-L313",
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java#L297-L308",
           "version": "repo-lines-v1:sha256:db968c5f8b67d29ddfca26da8a63700f16bea3485a020a641d19a64b20953352:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM5Y2JiYzY1NDY5ZGIxY2EyODQyZWZkOTdkZjdlZTJjZTZjYzE1NzE0ODJkMDFhMThiNzkwYTEwYzdjNTEwZjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk5OWJkZWZlZWFjYTYzNDBlMDI5MGRjODZlODg5Yzg5ZDVlMTg5YWE1YmE0NGI1ODViM2I3MDczNGY0YTYyZDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEifQ"
         },
         {
-          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java#L67-L82",
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java#L69-L84",
           "version": "repo-lines-v1:sha256:d297a8ba1033cedeec4a8d72aac6c8f7be00a73a48a7bd53947c64df7f2ba656:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRlOWUwMDNkYzNhOWE1M2I2MjIwMmQ1MzEzYjNhY2VlZWYwZTMxYWNmODEyMGE2YzYxNTQxMWI4OGY0ODQ4NjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc2NDFmNTg2OGRkNzg2NTI0OGYwYzc1OWY3NGJkYWM0Y2U4MTA1MDQ1NTA1NzAzOTUyYjYzNjVlY2ViNGMxNTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU0YTczN2MyZjIxNzUwMDVlZTFmZmYyYjZhNmE0ZTlkY2I0MWQyNTg5ZDEzNjdkY2ZkMzdkMzgyNDk2NGEyYzUifQ"
         },
         {
@@ -79,30 +83,42 @@
           "version": "repo-lines-v1:sha256:de6124c0086037978c157d81c00d5a52784136ebaf0e6c806937336463118d57:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIwYjdkOThmZGYwNjVhMTNjZGE2NDA3ODc2MzI5NmQ3MzAyZWMzYjY1NDEyN2U0MGM2OTBlYzNmMzI1NTU1MWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM0YWZjOWE0MmMzNzRmYTQ1NzgxMGQ5OTUyOTI2NzQyMmI1YTU5NzY4M2ViNWZhN2ViY2Y1YWFkM2Q1YzcwZDIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM5NWMxNzliNWZlNWY0NTU5OGM3ZDA0NGU3ZjJlNTA2NzU3NWI2YWE0N2MxYTMxNTA3NjZlOWI2NGY5YWM1NDcifQ"
         },
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheReplacementStrategyTest.java#L129-L180",
-          "version": "repo-lines-v1:sha256:2dc9ade1b7cacd336124c9e5d9708ed64d978639630629be4af562d3eae49b7b:eyJzZWxlY3RlZExpbmVDb3VudCI6NTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQwMTNmNjQ3MWFlNDYwMGM4NTY2NjE2OWYyYmE5YjIxNzE0YWUyNDk2NzEwZDkzODVmMzc0MmU3N2U2ZDRkMmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNhN2JiZDUwMzM5MzNkYzAzZWY1OWFmMjlmMjM3NDY2OGQxMDNmYzc4ODY2MDA5YWRmMmFhNTlhYWIxOGE4MGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFmODRkZTNhOGZiMmJlYjY1NzYxYTFhZWFhMWM0Y2NiZTM2Y2IwNGQ1ZDY2NDkzOTI5MzU4OGMxOTc1NzBhYmIifQ"
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheReplacementStrategy.java#L31-L79",
+          "version": "repo-lines-v1:sha256:bcb56d7bb2bff316e9a7018297ef87fca73d705874bfbd39aab2dd29665d6caa:eyJzZWxlY3RlZExpbmVDb3VudCI6NDksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlkNzQ4OTVmN2VmM2UzOGI2MTkxYTY1ZDNhYTIxYjA0Yzg2NTc5ODIxZGM1NWUwYTEzM2QzYzBjZjdmZWVlMmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM2NmY5MDZlZGY1ZWZhNzk4Yzg4NzkzZjIxMGVkYTEyZjc4NDUxMGZlMzFkZGExZWFhNWE2ODU5N2FjNGQ3MGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAwMGYyYzYzYTZmM2JjYjM3ZjY2NzcxNjA2YWJjNWZjMWRlNmEwODkyM2I5NzdjZTVjNjVkNjU1YzQzODU0NWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJiM2M0ZTIxMTM1N2ExODIwYjExYmU5YTdmNjQ5M2RmZGNlNzQyYWEzNzk1YmQ5M2UyZThjNzMxMGFhYWUxMDQifQ"
         },
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheReplacementStrategyTest.java#L22-L48",
-          "version": "repo-lines-v1:sha256:c3e1cbf65c15e07dce0dfb84b73092314b088e709c8812645d4f237559c22521:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIyNjI4ODQyMGNhMDU1Y2VkZmViMmJiOWM1NWNlNGU4NjcyZDQ3ZDVjNmJiNjJhMTZjZTZlMmM4MzVjY2U4MTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMzNTJlYzlmMmQ3ZmEwNWY4YTdjNzc3OWJkNTJhNzNmMWQ5YzIzNGVkOGJiMjgyMDgyM2JmMzFjY2U0YjEyNzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI3YTNiNzBkYjhhY2RkZWYxMjRmMjk3MmZiZGI3ZmM4NjNkZGQxMDkxMDNkNDQzYjBiNTBkYWUzNzhhNTFkMmEifQ"
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheReplacementStrategyTest.java#L257-L308",
+          "version": "repo-lines-v1:sha256:9cba55f48d579f36b1f51980f2423774850ea6539a3ce195bc2806664d8cf4b1:eyJzZWxlY3RlZExpbmVDb3VudCI6NTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjZjA5ZWIwYzU3NDRmYjk3MzMxYjk4ZmYzZmJmMDVhNjAyYmEzZjdmNjdlNWRhNWJlOTA5NTAzM2Y2MjU4MjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNjOTMyNWE5ZWE1NWQ1NDg3MDUzYjJlYWE4OWE2YmZkOTA1MjQ4NDg2ZDUyODE4OTNhMmU3ZGEzY2VkNzYzODgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJlNWY4MGEyYjk4ZGJlODFkYjU1N2FkMWYzNWJhNjE3MWE4ZTg1MTY5NDZlZmFiZjg4NmI2NTk0Nzk4NTMyNTIifQ"
         },
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheReplacementStrategyTest.java#L255-L308",
-          "version": "repo-lines-v1:sha256:9b944b66be1f4c95964c9a32e2bd78848d170063891529a71fedc87945689f62:eyJzZWxlY3RlZExpbmVDb3VudCI6NTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJiYTE2MzNiZGY4ODJjNGE3NDI2YTdkMGU3YjFmM2UxMWNmN2RkZjFlYWIyMmQwYzJiYTQxMDhkNWU1MTBiMjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZlNTFhMzg1ODU4NjAwMzM5MDEwNTQ1ZDJlNzkzNDE2MTIyMTEwZGM5ODg1NjZmMDlhZjJiZTAzODBhNGZkNTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJlNWY4MGEyYjk4ZGJlODFkYjU1N2FkMWYzNWJhNjE3MWE4ZTg1MTY5NDZlZmFiZjg4NmI2NTk0Nzk4NTMyNTIifQ"
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheReplacementStrategyTest.java#L37-L249",
+          "version": "repo-lines-v1:sha256:85713e9f1f67f0e6c226e0d04cd9b743f5f615ae32a05871db7035fabfd7daf8:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEzLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwMDE1YTcyN2RhY2Y1OTkwOTI2NTMwN2E1ZGIwZWM1YjhhY2YxNWFlOWFhNzE3ZTk3OTIzY2MzOGM0NTY3NDQ3IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI1ZThkMGFhODJjZGQ1NDM3MTVmZWYzMmQzZGE5NzJiZDA1MDI1ZGMxZWU5MDI1NTNjZDkwYjZjMzczNjlhZmIxIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI5ZjZlODg2NjkyM2UyM2YwNWQyMThiYzI1NTg5MmViMGZmZTg4Yjg3MjE3NjllNGE5YmFmNzlkYWYzYTcwZWIzIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIyZDA5YTU3OTAyZGNhNGZmNzBjMDU4MDNmNGU0ODY0YzZjNWQ0ODQzZmEwYThhYTZkZjQ4NTdhODk0ZDlhMjI0In0"
         }
       ]
     },
     {
       "id": "claim_2b90779d0db24efda16d9b1b57289eb1",
-      "statement": "CacheManagerTest pins the manager lifecycle and configuration: getDefaultInstance throws IllegalStateException before a directory is set; getCache rejects null arguments, memoizes by name, and rejects the same name with non-equal parameters; colons are sanitized to double underscores and forward/backward slashes to double hyphens in file names (with no subdirectory created and a reloaded manager reading the entries back); the explicit constructor rejects an empty hierarchy and a non-directory path; invalid CACHE_HIERARCHY or CACHE_REPLACEMENT_STRATEGY values throw IllegalArgumentException while unset variables fall back to defaults; flush persists entries to disk; and passesEnvironmentToRedisCache proves connection settings come from the injected environment by expecting a JedisConnectionException naming redis://127.0.0.1:1 at the first getCache.",
+      "statement": "CacheManagerTest pins the manager lifecycle and configuration: getDefaultInstance throws IllegalStateException before a directory is set; getCache rejects null arguments, memoizes by name, and rejects the same name with non-equal parameters; cache names are the mode prefix plus parameters() independent of the caller, with chat and embedding caches on separate files even for identical identifiers; colons are sanitized to double underscores and forward/backward slashes to double hyphens in file names (with no subdirectory created and a reloaded manager reading the entries back); the explicit constructor rejects an empty hierarchy and a non-directory path; invalid CACHE_HIERARCHY or CACHE_REPLACEMENT_STRATEGY values throw IllegalArgumentException while unset variables fall back to defaults; flush persists entries to disk; two managers on the same directory share one LocalCache instance per file and reject conflicting parameters for it; and passesEnvironmentToRedisCache proves connection settings come from the injected environment by expecting a JedisConnectionException naming redis://127.0.0.1:1 at the first getCache.",
       "evidence": [
         {
-          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java#L188-L233",
-          "version": "repo-lines-v1:sha256:7ba40384cc2f15406d0ff2e23713a646a8e93a0cf35d445390c6f59b0cbf0282:eyJzZWxlY3RlZExpbmVDb3VudCI6NDYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNjNTg2ZmYxMDI5MGFmYzRhZTQ3YmQxYzk4NTNjOTEwNmQ0ZjFlNjg0YzExZDdiNWYwNGRjYTY5NmJjNzgyNjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE5NTI5N2E5OWE1MzMwODAzYWI2ZTRiYWM2NDhiMmM1MzJjNjI1M2Y3ODI1NmVjZTU0MzdmMjNiZWQ5NGNjN2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUxNTk3MTk3MWMxMzU4NjAzZmQyNmE0MjMzZjM0NmUzMGYxM2E1MDIzOGI0ZmMzODhmOWJkNjVjNWMxMTYyNGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVlMmI5ZTIxZmRjODZmYzJjMmVlNDQ3MjE4NWQ2NzY0NjdiZGQxY2JmMmUyNGI0ZGM2NDRhYjFhYmIzMzI1NDcifQ"
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java#L190-L232",
+          "version": "repo-lines-v1:sha256:052fc1f86fadca04fba5ec7264cfc62610edc4bfe1adc81cea5d825cce53ddd2:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNjNTg2ZmYxMDI5MGFmYzRhZTQ3YmQxYzk4NTNjOTEwNmQ0ZjFlNjg0YzExZDdiNWYwNGRjYTY5NmJjNzgyNjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNjODU5ZTNkOGQ4OGEyZTVhMDQxMjdhMDllNjkxZTkyOWJiMzkwYzk4YmQxZGNhOGVkNjBkZjY1ZjUyNzM4ZDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUxNTk3MTk3MWMxMzU4NjAzZmQyNmE0MjMzZjM0NmUzMGYxM2E1MDIzOGI0ZmMzODhmOWJkNjVjNWMxMTYyNGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE3NmViNTgzMTZmNmM4YjM5ZWU4OWE1YmFkYmNhZTc1YTEzNzMxMmM5NzBiYzNkYTFmNzgxM2VjNmQzNjY1OTkifQ"
         },
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManagerTest.java#L50-L177",
-          "version": "repo-lines-v1:sha256:9ed07e4310a9d2db1d22f5507d035cedf5abb279ca96726f6dfbfe6860b9be48:eyJzZWxlY3RlZExpbmVDb3VudCI6MTI4LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI0Y2YwOWViMGM1NzQ0ZmI5NzMzMWI5OGZmM2ZiZjA1YTYwMmJhM2Y3ZjY3ZTVkYTViZTkwOTUwMzNmNjI1ODI1IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIzNGNlMGY3MzNjZjlmMjM5OTlmZTJkNTE0NmJiMGM0YmU5MDg1OWQzYWI0NDBhOTIxYzIzYzgwZjNiY2YyZDA3IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJkZGI3YmZmODE3NzFkODczNTc1M2E1NjYzYjEyZGVlMWIzNjNiODFlYWEzMGY4MzM4NmYxZDRmNDRjZjgxOTE5IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJmNzZmYWJlYzRkZWUzZWJjZDhjZGY2YmI4MWQ2MzY5NTdmNDI4MTAyMjZjMTA5NDlhMTMzMDZjY2VlMTZmMmJmIn0"
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManagerTest.java#L129-L171",
+          "version": "repo-lines-v1:sha256:a07cec1526538c47fa7c7938afd378c8ea99e980bcc4e1cf21927225435efdb3:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUxMGU1YzY0YzgwODgzZDFlZThmZjI4MmM4MzNjMDRkODcyYmEwMGE5NDFhNTgwYzMxZWQ4ZjE1NDRlODcwOWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjZjA5ZWIwYzU3NDRmYjk3MzMxYjk4ZmYzZmJmMDVhNjAyYmEzZjdmNjdlNWRhNWJlOTA5NTAzM2Y2MjU4MjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU4ZWFmM2UxZGIyODRmNmE2ZmQ0ZTA2NmFlMmZiNjU0YWU2OGZkZmNmM2U3ZTRkY2E0YzJkZDIxNGE0OWI5ZDAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVhZGQ1OWYwMThlMGE0MTU5NzMzODBlYTlkM2ZlMjA2OGZjN2U3Y2Y2MjAzZDMzYzA2ZTYwYzY0NGM2Y2Q1M2QifQ"
+        },
+        {
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManagerTest.java#L186-L243",
+          "version": "repo-lines-v1:sha256:9c73eb29c55e0a40c97c2a6714c80a40dd74b1b1e2b4e830f82fb8e95be5ee30:eyJzZWxlY3RlZExpbmVDb3VudCI6NTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ3ZTFkYzViNGEzYjc0ZTFlYjdmYWFlYzRhYzA2OTlmOTIwMGY1YjAyYzQ3OTk1YjE4NTAxZWFkZWFiMzkwZjkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUzYzkzMDU3ZTE2MmYxM2UzMzdkOGE5MjU5MGI3ZThkNzdkNGU5MWQyYjg1YTc1ZmJiZWI0Zjc0NTU3MjAyNzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU5MmJhMTU0M2E5MzMzZTk4NTEzNTk5MWYwY2U1NmFlODZiYzFkNzA4NzA2MmFmMzNiYTMzMzMzNGIyMGRhNTcifQ"
+        },
+        {
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManagerTest.java#L41-L55",
+          "version": "repo-lines-v1:sha256:dc7a3cc2a1fc56fce842e3cc6509c9c9654593322fae284dc4ae6a7bb556f5f6:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI3OTUzYTQxMzYxMjNmYTJkZTU5Y2I4MTNiNzMyMzg5MDkxNDgxNDU3YzhjYTAxOTg3YjhkZjZkMTRmNDAwZDUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhiOTg0MjRjMWMxODJkOWZiZTliNjNjMjA1OGY1ZTkyZThkOWMzZjQxNjFkY2JkOTZiYjY5NjRkYjU3YTZlZjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZkMmMxODJhZTAwMDQ3YWY1ZTY1YzI3N2Y1OGZlZDhlMGNlODYzMjQ0OWRhMzJiY2IwZjkxNjVlODQ3MzNhYTYifQ"
+        },
+        {
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManagerTest.java#L58-L115",
+          "version": "repo-lines-v1:sha256:311549881719a72d960ef2d41940b3e4535e5be28bf16cb34e9be1774f452d29:eyJzZWxlY3RlZExpbmVDb3VudCI6NTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxMjNjNmFhZTk2OTZiOTdmNzI4ODE4NDIyY2RjNDI1YmIwNTE1MTZiMjlhZTMwNTc0MGMzZjBkZTkzM2NiYTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjZjA5ZWIwYzU3NDRmYjk3MzMxYjk4ZmYzZmJmMDVhNjAyYmEzZjdmNjdlNWRhNWJlOTA5NTAzM2Y2MjU4MjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU4ZWFmM2UxZGIyODRmNmE2ZmQ0ZTA2NmFlMmZiNjU0YWU2OGZkZmNmM2U3ZTRkY2E0YzJkZDIxNGE0OWI5ZDAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ2NGU3NjU3MGMxMTQ0Yzc0MTc1ZjdjNzRkMWUxOWM1N2NhMzRhY2MyNzM5MDMyYTMyYTk2YjVlYWI2MWRlYWYifQ"
         }
       ]
     },
@@ -121,16 +137,16 @@
       "statement": "Chat tests run offline: CachingChatModelTest drives CachingChatModel with a RecordingChatModel implementing only ChatModel.doChat to assert each overload computes once and repeats are served from cache with zero further delegate calls after a manager reload; ChatModelUtilsTest does the same for cachedRequest/nCachedRequest with a Mockito ChatModel (n model calls on the first n-fold request, verifyNoInteractions after reload, IllegalArgumentException for non-positive counts); and LazyChatModelTest uses a counting supplier plus a reflection check that LazyChatModel overrides every non-static ChatModel method.",
       "evidence": [
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/chat/CachingChatModelTest.java#L31-L141",
-          "version": "repo-lines-v1:sha256:a327d8a01de3e9442f9675ab83ddb36b152e8c43a0b33db9d2e9a2e0b53be377:eyJzZWxlY3RlZExpbmVDb3VudCI6MTExLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJlYWYyMmNmMDczMjU5MmMyNDcxNDFjYmU2MWVmYTExMDEyNjEyZjVhMzEyMmI5YWY5YmJhZjUyZjU3MjRkMTk0IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI0MTJjYTM0NWNjZjc1YmY5YzA4MDZiY2U2OTViZThkZTgwOGI3OTk4NDI1MWE3YTU0ZDIwMmNmNjEwMWRkNDUxIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJiODc3OTc3MmFlNzlhZTc5NjMyMTc5ZDlkNTIyNjk0ZDJhY2IyMjNhYTkwMGM5ODIzZjI2ZmViNTVmZTJkYmFmIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MCwiZm9sbG93aW5nQ29udGV4dEhhc2giOiJlM2IwYzQ0Mjk4ZmMxYzE0OWFmYmY0Yzg5OTZmYjkyNDI3YWU0MWU0NjQ5YjkzNGNhNDk1OTkxYjc4NTJiODU1In0"
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/chat/CachingChatModelTest.java#L52-L141",
+          "version": "repo-lines-v1:sha256:c2c6ed61bd732f338169c1f4df7ce9c2238482f9e6a048d2f175cb5fd97ec732:eyJzZWxlY3RlZExpbmVDb3VudCI6OTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVjZTc5YmFjZTBjMzNjM2NhODZhNzc4YTkzN2FkMTBkZDE2MzUyNmQ2YTM4OGQwYTEyMmE1MDU3MmUyNTcwNDgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhhOTE1ZDIyYWRmNmRiMjNkMzkyYjY4ZGYwMGJmNjNlMjUyNjU3MTVhNTZkMmQxM2U0N2ZmYWYzYzA4YjU0NGUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUxNjc0YWMwMzliMTQyZDYyNzE1YmJkMGNhZDU3YmZmMTEyODdjZTI2MzZmYjM4MzAzM2RmOThhODVlMmQzZWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg4ODI4YjM4NWE5MDk4NWUyNDQ3MzAzNGRkNTkyNTdiZTQ3NGY3ZjViNWQwMTNlNTM1OWNhOWQ0MmNkZTY5ZDMifQ"
         },
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/chat/ChatModelUtilsTest.java#L26-L99",
-          "version": "repo-lines-v1:sha256:c6e8c8e8a9d48708b62cd88088649c62bd7e5819b00bac063fcddba4f58d4bde:eyJzZWxlY3RlZExpbmVDb3VudCI6NzQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhZjIyY2YwNzMyNTkyYzI0NzE0MWNiZTYxZWZhMTEwMTI2MTJmNWEzMTIyYjlhZjliYmFmNTJmNTcyNGQxOTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI4Nzc5NzcyYWU3OWFlNzk2MzIxNzlkOWQ1MjI2OTRkMmFjYjIyM2FhOTAwYzk4MjNmMjZmZWI1NWZlMmRiYWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/chat/ChatModelUtilsTest.java#L30-L99",
+          "version": "repo-lines-v1:sha256:765358c6c511c5d924e9fb2986918b612f7c2639e0ab447b3d124261dfed36db:eyJzZWxlY3RlZExpbmVDb3VudCI6NzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhjOGVmYWM2NzE3MWY4Mjk4MmM3MDhlNWI5N2QyNmEyYzQ5ZTY4MDQxZTk2NGRjYjU1MTVkMTUwYWIwMTk0M2EiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVhODVhZjY0Y2Y4ZDlkNTExN2QyODE1ZTg4ZGQ5ZmU0NzVkODYwZmRlMGRmYjhkM2Y0MWJhYTYxYTIwZGU1NDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
         },
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/chat/LazyChatModelTest.java#L20-L72",
-          "version": "repo-lines-v1:sha256:5ab634616eeb873b447ac80edc2f0c1539b68004e2afd6464c677b182e7d319e:eyJzZWxlY3RlZExpbmVDb3VudCI6NTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhZjIyY2YwNzMyNTkyYzI0NzE0MWNiZTYxZWZhMTEwMTI2MTJmNWEzMTIyYjlhZjliYmFmNTJmNTcyNGQxOTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYwOTA1NzAzZTZlYTUyMTg4MWE5NjdhOWZiOGEyNTdjZDE5ZTEzMDU3MzljYThiZDA4ZDQwZThhNzE2NTIwYTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/chat/LazyChatModelTest.java#L24-L72",
+          "version": "repo-lines-v1:sha256:0dd15249f0d568db722bcc66990dc386f8ca41e018810309b966d697be983d36:eyJzZWxlY3RlZExpbmVDb3VudCI6NDksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM5NTQ0MzY5YjBhM2U3MjgwMDgxZGY0NjhjNzBiYTU4ODQ2MDM3YjAxMzQyYWM5MzQwYjFiN2ZjOWY4YmY2YzkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA1YTdkODA2OGI1NWZiODlhODBmOThmOTdmYjk4YmZjMmFlNzY1ZTdhYTE5ZDcwOTYwZjdiMjcyZDY1OGNiOTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
         }
       ]
     },
@@ -139,12 +155,12 @@
       "statement": "ChatModelProviderTest and ChatConfigurationTest inject all credentials through MapEnvironment so results never depend on the developer's .env or system environment: createChatModel returns a LazyChatModel (the platform client is never constructed in tests) and throws IllegalStateException for every platform when the required credential is missing, including Bifrost requiring both BIFROST_API_KEY and BIFROST_URL; ChatConfigurationTest also pins the default seed and temperature and the temperature-omitting cache file identifier gpt-4o_133742243.",
       "evidence": [
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/chat/ChatConfigurationTest.java#L17-L95",
-          "version": "repo-lines-v1:sha256:452e456b6fc3b6ee58dd6c8d7aed948b19ac0a4f54c87fe7b97072a7ab4ff408:eyJzZWxlY3RlZExpbmVDb3VudCI6NzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhZjIyY2YwNzMyNTkyYzI0NzE0MWNiZTYxZWZhMTEwMTI2MTJmNWEzMTIyYjlhZjliYmFmNTJmNTcyNGQxOTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ4YjFiMDVhMzYxNzRhMjk3NzhmMjA4MDE4ODBiMDYxOTQ2M2U0M2MxOGE3M2M1NjNkZjhlNTI2NTgzMjAwMGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/chat/ChatConfigurationTest.java#L23-L95",
+          "version": "repo-lines-v1:sha256:8062c8d2ee5f5c58a7b66ad2574f92bb12f8ca33a004ed126588a35536824f06:eyJzZWxlY3RlZExpbmVDb3VudCI6NzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA0YjQzNTNmYzYxYmM5MGJjMDljMTAzYjMxNGQ5ZDVkNzZjOGE5YWVjMmVjODg4MDcyZjA2ZDgyYjU2ZDRhNmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkwM2M2ZTJmYzRjMWQ5NGQxYTUwNjQzZWY2ZWZkYjQ3NGQyYWZmMjE3Yjg2MzJmZDQxNTlmNDAzNDBkNGQxOGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
         },
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/chat/ChatModelProviderTest.java#L17-L94",
-          "version": "repo-lines-v1:sha256:810f856d328d0b0fbd28d4ca0321f09bfba509d2f12c7e0f47cf2525419f3cc9:eyJzZWxlY3RlZExpbmVDb3VudCI6NzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM3MzZmMmQ0NDA4N2Q0YTVkYjNiY2JkYzAwYTdlOGU3OTBhNjlhYzY2YzMzYjY4MDdkYTg1MDgwODRlYmI4NTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/chat/ChatModelProviderTest.java#L25-L112",
+          "version": "repo-lines-v1:sha256:dcc5935c624ab8f4f1654180a2d3813823b4c130ad42e7967d145dfff9d98d4d:eyJzZWxlY3RlZExpbmVDb3VudCI6ODgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNmNGQ5YWRhN2ExZTUwYTJlMWNhNTUxYWZhMzc3N2RiNzA3NWMyNTY4ZDljOWQxMzI5ZGZmNzNkYmQwOGYxNGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBmYjc0MmEwZWUzZGNmNDAwMGVhMzA2MzQ1NWRlOThhNjczNmQ4MGU3NGVkNjFiNzFhOWE1NDM0ZTdjYTFkNzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
         }
       ]
     },
@@ -153,16 +169,16 @@
       "statement": "CachedEmbeddingCreatorTest drives a recording CachedEmbeddingCreator subclass whose EmbeddingModel is a Mockito stub counting embed calls and returning a deterministic first-character vector, verifying single-computation caching, input-order preservation, the empty-input short-circuit, persistence across a cache reload, the parallel path's per-thread model construction with forwarded parameters, and that the constructor-injected environment is visible inside createEmbeddingModel; EmbeddingConfigurationTest covers the configuration API including the fresh SystemEnvironment builder default and the MOCK platform needing no model name.",
       "evidence": [
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/embedding/CachedEmbeddingCreatorTest.java#L234-L260",
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/embedding/CachedEmbeddingCreatorTest.java#L254-L280",
           "version": "repo-lines-v1:sha256:c5c7d720479c336c5aebacc3795d4198e0b435914fe0768063e85f4e0cb22ab8:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmNDFhMzZlMmZmOTk3NmJiMzJkMjExYWYxODc5MzMwZWM5NjI2ZTRmNDY2MzBjMzVlMDRiMjFkZTkxMjM5ZTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZiMmY2N2FlNTA5OGU2NjA2NDBhNjA5Mzc0MTk1MjU5NjNhY2EzNDExMDk0MzgwMDliZmE5NzFhNzIyYmY3OTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
         },
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/embedding/CachedEmbeddingCreatorTest.java#L53-L124",
-          "version": "repo-lines-v1:sha256:b802c7c26c15fff68a3f8c4749456cf1bf529dc1c73bf069c3b319d59a620192:eyJzZWxlY3RlZExpbmVDb3VudCI6NzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjZjA5ZWIwYzU3NDRmYjk3MzMxYjk4ZmYzZmJmMDVhNjAyYmEzZjdmNjdlNWRhNWJlOTA5NTAzM2Y2MjU4MjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjZjA5ZWIwYzU3NDRmYjk3MzMxYjk4ZmYzZmJmMDVhNjAyYmEzZjdmNjdlNWRhNWJlOTA5NTAzM2Y2MjU4MjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc4MWYyMmY3ZGJhYmJmMWRjYTliNTMyYTYyYjA0ZWUxNzFkMjEwNjBkMmQ3Nzc4ODg5ZTNkMTJkZDU3ZWNiNDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhlMTgzZTJhOWJhYzE0MGQ1NjUwZGE1ZDgxNWZlYjhmMzBjZTY1ODg5ZmQxMWIyNTE3NTJjOWUzMTA2MTA2NmYifQ"
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/embedding/CachedEmbeddingCreatorTest.java#L38-L124",
+          "version": "repo-lines-v1:sha256:02df235262b11384caa1a79f518331d01255a19d012e82320d586c17c7085382:eyJzZWxlY3RlZExpbmVDb3VudCI6ODcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEzNzA3MmYzZDU4NmMyYjMxNWNmNDdlNGY5NjdkMDY2YjVmMDYwMTk5MzYxNDc4YzBkYzBmNTdiZmFjMzgyOTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZlOWNkNWIxNGMxYWJiYTg5ZWRjNGY3MTA5ZDQxNzYwNTFkYzNiMThmNGVhZWI3YTYwZTVmOWRlY2Q4NjdjMmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUxNjc0YWMwMzliMTQyZDYyNzE1YmJkMGNhZDU3YmZmMTEyODdjZTI2MzZmYjM4MzAzM2RmOThhODVlMmQzZWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU4ZWFmM2UxZGIyODRmNmE2ZmQ0ZTA2NmFlMmZiNjU0YWU2OGZkZmNmM2U3ZTRkY2E0YzJkZDIxNGE0OWI5ZDAifQ"
         },
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/embedding/EmbeddingConfigurationTest.java#L21-L90",
-          "version": "repo-lines-v1:sha256:850d71c0e7d6b04388e3172e1fd7a95f50156fa4020106bcc8186cdc464a278c:eyJzZWxlY3RlZExpbmVDb3VudCI6NzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhZjIyY2YwNzMyNTkyYzI0NzE0MWNiZTYxZWZhMTEwMTI2MTJmNWEzMTIyYjlhZjliYmFmNTJmNTcyNGQxOTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM3MDFiNThlNDdkYzQ3NWVjNjZjNTk2OGFhOGZhYjJmYWQ0OWIxM2QxZGNiNmY3NTY5ZTNmNzljZTc1MjhhOTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ4YjFiMDVhMzYxNzRhMjk3NzhmMjA4MDE4ODBiMDYxOTQ2M2U0M2MxOGE3M2M1NjNkZjhlNTI2NTgzMjAwMGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM3OTRkMDJhODEyMTk0NGQxNzZkMjY1ZTliYjljYzU5ZjZhYjg5MGJjYWRmOGFlZmRlYmRiYmI0ZjJlYTg0NDQifQ"
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/embedding/EmbeddingConfigurationTest.java#L26-L92",
+          "version": "repo-lines-v1:sha256:7dc416c19912f1f57a5c94e045b4990da12eb45f8ffde43e8a4bdfd0b04e69dc:eyJzZWxlY3RlZExpbmVDb3VudCI6NjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFiMzFjMTQ4MWExM2Q4NDY2NzBiMDYyNzNkYTMxNDExMGMyMmQ0YTdjYjYzZDk0YWQwZWRjZDc5MDZlM2YwZjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjllMzA2MTY3MzVmZmEzMWYxN2NjZTA1NTlmMmE5YzIyZjMwMGRkNDM1YzYyMzk0NDg1N2Y1MmQyN2M2OGM1NTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
         }
       ]
     },
@@ -193,8 +209,12 @@
       "statement": "RestRedisTest covers the deployed topology end to end, including all three CacheReplacementStrategy behaviors over a real local + REST-Redis HierarchicalCache pair: the connection via Cache.createByType(CacheType.REST_REDIS, ...), set/get with null for missing keys, NONE returning the primary local value and leaving the Redis value unchanged, OVERWRITE overwriting the Redis value after flush(), ERROR throwing an IllegalStateException whose message contains 'Cache inconsistency', and backfill of a Redis-only value into the local layer on flush().",
       "evidence": [
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/RestRedisTest.java#L99-L229",
-          "version": "repo-lines-v1:sha256:f3a6ad9f2efd08eb118bd4b133c61b35c972fd452c473ccf37c4eea34e87f835:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMxLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI0ODkzZjQwZTM3ODFlYjg5NmM4MmQwNDZhMDgwNjdhMTFlMzVjZGYyZjFkZmFmMjZmZWE5MGI4ZGI2Njc2NDEzIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJlNmIwNDQ5MTQ2OTcyMmU4MzYzYTk0ZTQwNDQ1MzhlMDEzYTJhMjE3ZTM2YjFlNTY4YmE2MGFjYjdiNGM4ZjJlIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJiNTg4OGM3NDBkMjQxYTQ2ZTgzZGFkY2U2ZjQyYWUzMDc1NTBkY2IxZWI5NDJjNTY4MzNiMjg1NDkyN2FlYmQ1IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJjODFjM2FiNWIzOThjN2QxZWYyYTA5ODgxMTMxMTM3MmJkN2VkZTdkMzdlZDQwNTc1MGNlYWEwZTc1MjZhNmU3In0"
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/RestRedisTest.java#L104-L221",
+          "version": "repo-lines-v1:sha256:3cba254d14fd16a2712a448a4bb181d692832791a04e89d5b203d666fa984a16:eyJzZWxlY3RlZExpbmVDb3VudCI6MTE4LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI0Y2YwOWViMGM1NzQ0ZmI5NzMzMWI5OGZmM2ZiZjA1YTYwMmJhM2Y3ZjY3ZTVkYTViZTkwOTUwMzNmNjI1ODI1IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJjMzljMTk1MDMyZWE5ODk5ZWJjODU3YTkwNjA2YjRjNzc0MmRiYzE0NzkyNDE3ZWVlMjMzMDgzMDVjOTkzNWE4IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIwZTNmZDQ4MDhjMGU3ZTU4ZjE3YTBiN2NlMDc5MThmMWM2YTQ2NTQ2OTU0NTEwZmZkM2I4MjY3YWNjZmNkY2FkIn0"
+        },
+        {
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/RestRedisTest.java#L97-L99",
+          "version": "repo-lines-v1:sha256:e91ee86bef3bacaee83695450aa1e40abae3e2cc8eb0bb7c84b4b2d47f361aea:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzlmMDg0OGM3NzY4ODJkZjEzZjk3MTBhMzI5ODQyMzc5NTI2YWEzNjcwZDNhNjAyMTU4ZTY1NDNjMmUyOTQ0NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDg5M2Y0MGUzNzgxZWI4OTZjODJkMDQ2YTA4MDY3YTExZTM1Y2RmMmYxZGZhZjI2ZmVhOTBiOGRiNjY3NjQxMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzkzZGNkMTFlNjI0OGIzYjg4YTRhYWM5ZTg2ZGY5MjBkYmI2YTlhNTdlNWRhMDczOTNjYjA2NGIwNzM5NTRlNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDJhOTIxNWI1ZmI0ZGFkOWE1NWRlMzAyMTZmZWZmMDY3M2VhYWIzNTg5YTU4MmNjMDY3YmYxMTc0ZmQxMmEyOCJ9"
         }
       ]
     },
@@ -235,7 +255,7 @@
           "version": "repo-lines-v1:sha256:2600ab1f63d087a34fd075c48730300f30c7694a7061986003097041695fa5b3:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMyY2Q1N2EzZjMwNTAxOWQ4ZWEwNjc1MDZhMmM5Y2U2ZGM2ZTQ0NmI4OWRlYTdhMTI1MjUwM2Y1ODlmOWQ1YzkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU5MGE4MzY4YzIwZTRiMzk5ZDBlNmExZjE4Y2E0YzQyNDJiMTI3MmI5ZjZiNmVhM2Y5MmVkZjQ2YWQ0NTFkMjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQxNWZmZTE3ZjAyNTA0ZTQxZTM0NTk2MDZhYzg2NTk5ZThiNmM3MzJjNTQ0ZGEzNTdjMGQyZWQxYjNmNjQ2ZGMifQ"
         },
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheTest.java#L88-L103",
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheTest.java#L100-L115",
           "version": "repo-lines-v1:sha256:24e9bddc742ff3dd28c79db48f4566e86fb670988b65bc8a72a259ef2c89e7ef:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjZjA5ZWIwYzU3NDRmYjk3MzMxYjk4ZmYzZmJmMDVhNjAyYmEzZjdmNjdlNWRhNWJlOTA5NTAzM2Y2MjU4MjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjczMzMwNzA2MDgzOTViOThkYjZiNDBlYmI5MGY4Y2Q5OTYyNzhjMzU1NDRiYTRlOTY4NmViN2M1NTJkNTNhOGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRiZTA1YTU1MjdmZDU3ZGY1NGQ2YzJiZTNiYjRmZGE1NTM3ZDc0ZjZkYjY5NmM1NTg2N2EyZjc2MjZhNWM0ZGYifQ"
         },
         {
@@ -263,15 +283,15 @@
       "statement": "The backward-compatible cache file identifier is pinned in the key tests: ChatCacheKeyTest asserts ChatCacheParameter.parameters() omits the temperature component when it is 0.0 (gpt-4o_42) and includes it otherwise (gpt-4o_42_0.5), and EmbeddingCacheKeyTest.ofRawCustomLocalKey guards that the deprecated EmbeddingCacheKey.ofRaw preserves a custom local key used by the long-text embedding recovery path.",
       "evidence": [
         {
-          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/chat/ChatCacheParameter.java#L16-L24",
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/chat/ChatCacheParameter.java#L17-L25",
           "version": "repo-lines-v1:sha256:ea5a2153a0bc2ed543813198b0df08678d8bd0e2de519c3cbec9fad209787867:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWRjMmIzMTFhYmU4NzU3MmU4YTdjYzBkOTk2YTY1ODQ0MDc2ZTUyMzJkMjFiN2E4NTQ3NWY5YjQwNTViNzQ5MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDg5M2Y0MGUzNzgxZWI4OTZjODJkMDQ2YTA4MDY3YTExZTM1Y2RmMmYxZGZhZjI2ZmVhOTBiOGRiNjY3NjQxMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjRlNjYzY2QzYWY4NDczYjYwZDI0ODllZGU0MDIwMTE5YTEzYjcxNzM5MWMyZDlhY2NmY2E5YTRmNjRiMTRjMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGEwMTI0ZDg2OTkyMWYyNDgzYzY3N2FjNmM0NjYxNjY5NjRkMWUwNDM2MDhlOWYxYTUxN2JkZDE4ZTRjMjg3MCJ9"
         },
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/chat/ChatCacheKeyTest.java#L17-L29",
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/chat/ChatCacheKeyTest.java#L26-L38",
           "version": "repo-lines-v1:sha256:354d071702a9f6743108d85db44565a21f7cb609b4fd03498dc9bf16970e2184:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1MmJkOTJlN2YzYzlmMDQ1NzhiZjcxOWI0Mjg1ZDI3Zjk4ZmJjOGMwYmU1YTgwMTQxOGM1ZDE2YjE1NGU4MjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY5YWI5NDA5MDBkOTQxYjYwYzI3ZjY3MjcxMjgxMjE5NTY4YmNhZDNjMDk0NGQ0NGE5MGIyZjgyNGNmN2ZmNWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjExMmM5OTFmMGM2YjBiMWYyN2IwNDc3ZDZkN2EyMmQ0NTMyOGU4OWM4ZjQ1ZTFmNWFhNzQxY2M5MmY4NjZhNDkifQ"
         },
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/embedding/EmbeddingCacheKeyTest.java#L43-L49",
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/embedding/EmbeddingCacheKeyTest.java#L46-L52",
           "version": "repo-lines-v1:sha256:9e209a8eb3c1faae704740c2b3ddd2fe17a40d75a0855e23d4f4f227025bf2f5:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGNmMDllYjBjNTc0NGZiOTczMzFiOThmZjNmYmYwNWE2MDJiYTNmN2Y2N2U1ZGE1YmU5MDk1MDMzZjYyNTgyNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDg5M2Y0MGUzNzgxZWI4OTZjODJkMDQ2YTA4MDY3YTExZTM1Y2RmMmYxZGZhZjI2ZmVhOTBiOGRiNjY3NjQxMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWJhNDJlOTllYTk3ZGJmNDU5MDA1MTFmNDU5NzdiMDkyYmY1YTE1ZDU3MjVmMDc5OGRlNzZkYjcwNjk0NTdlYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTkxYWJiNTYwM2NkNGM5NzY4ZWYzNDU0NmU4MGQ0NGIyNTAxOTJiYWIxMDFiMjcyNTczOWY3YWU0OTVkMjU3MiJ9"
         }
       ]
@@ -281,7 +301,7 @@
       "statement": "mvn verify is the documented full build-and-test gate; the Testcontainers-based RestRedisTest skips automatically when no Docker environment is available, so the gate runs on machines without Docker.",
       "evidence": [
         {
-          "resource": "repo://README.md#L385-L392",
+          "resource": "repo://README.md#L421-L428",
           "version": "repo-lines-v1:sha256:3a3db606e10a986cf77dbe62a5b039e6b5589bc32390d9f66dbc1917c85a3db7:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmI0MDk3OTg3YzEzYTM0NDVhMjk1YjMzMmY1Yzg0ZWM1OTYxNzQ0NDhjYTczMmJhYTYxMDg5NTYwZTQ0ZDU1NyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmJkZmI1ZjFiZGMzOTRjZjFjYmM2OGE0NmY1YTFmOGUyZDBkNTk2YmY0ZmY4YTg5ODZhMWYwMDg5ZmQ5Y2UwOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmVmNGVjOTZhZjczMGMxYWExMzFjNmIwNGFkYzFjMjVjNjBhZjcxMjIzNzNlN2I3ZDIyMjYwMzYxMjg4NjdkZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDMwNDU1OGQ4YzMzZThjYWNlNTQxMDAwM2EwZjMxMTdkODQyMmE3ZDBhOWQ2OGFkZDY0OTBmMGM4ZWVkMWNhZiJ9"
         },
         {
@@ -320,15 +340,15 @@
     },
     {
       "id": "claim_7ee5907ecbc94535a336165cf1781cfe",
-      "statement": "ArchitectureTest is an ArchUnit suite over all non-test classes under edu.kit.kastel.mcse.ardoco.llm that enforces cache-key completeness structurally: cacheKeysMustHaveOfMethodWithCacheParameter requires every concrete CacheKey implementation to declare a static of(CacheParameter, String) factory that reads every CacheParameter attribute except the exempted parameters(), createCacheKey(), equals, hashCode, and toString methods (an unread attribute would make differently-configured entries collide on the same key), and cacheParametersMustUseAllFieldsInParametersMethod requires every concrete CacheParameter's parameters() — the method that determines the cache file name — to access every non-static field directly or through a record accessor; a violation fails the build with a message naming the class and the missed attribute.",
+      "statement": "ArchitectureTest is an ArchUnit suite over all non-test classes under edu.kit.kastel.mcse.ardoco.llm that enforces cache-key completeness structurally: cacheKeysMustHaveOfMethodWithCacheParameter requires every concrete CacheKey implementation to declare a static of(CacheParameter, String) factory that reads every CacheParameter attribute except the exempted parameters(), mode(), createCacheKey(), equals, hashCode, and toString methods (an unread attribute would make differently-configured entries collide on the same key), and cacheParametersMustUseAllFieldsInParametersMethod requires every concrete CacheParameter's parameters() — the method that determines the cache file name — to access every non-static field directly or through a record accessor; a violation fails the build with a message naming the class and the missed attribute.",
       "evidence": [
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/ArchitectureTest.java#L16-L96",
-          "version": "repo-lines-v1:sha256:915ceb47318a522609ef6338ea166a8920fa27cc19208eb6b26b0efa31f0ed55:eyJzZWxlY3RlZExpbmVDb3VudCI6ODEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA5NGRiOGZjZDUzODQzMzk0NjI5NWYwNjU2MjExMjkyYWUwOGI4YjRiN2IwNzQwOWE3NmE4YTYyYWNmOGQ1ODMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY5NzBlNGUwNzk1MmFlYWU2NzFmOGYyODRjZDFhMzBhNTM1YjM1MDU5OTRmOTVmNjA0ZTYyZDQ4NWNiNjZjMDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYxM2IyZjFmMDA4YTNhODUxMTk1Mjk1Nzc5NjgzMjQxNGYwNDljMTQxYTc2M2E2NWFhMDBhZDY5ZDg0MGRhNmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU5YmI1OTljYzY3MTI5MDlmODRlNTA3ZWQ3MzY2MDZkZGFmNmQ5M2QwM2IyNTI2ZTBiZTNlNTY0ZDNmYTU5ZDMifQ"
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/ArchitectureTest.java#L22-L96",
+          "version": "repo-lines-v1:sha256:957914a7d582c968db7a1bb2a10d2fa0630142d450c5e65c2d2e440a7c1efa5e:eyJzZWxlY3RlZExpbmVDb3VudCI6NzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhZjIyY2YwNzMyNTkyYzI0NzE0MWNiZTYxZWZhMTEwMTI2MTJmNWEzMTIyYjlhZjliYmFmNTJmNTcyNGQxOTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1MDhiYjU0NTE0MWJmMWYxNzFkNDRlMjgwOTk2YmNmMGRkYmRhNzE3ZTk4NGU4YWEzOWMwMWNmNTNiMzZhYzMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZlNmQ5NThhNWI5ODRkYjIwNGIxZjgyNzJmMzI0MjYyZTE3MzE5MmNkMmExM2UyYjE4MDczMTE0NzRhNjBhMGMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAwNWIyNjc4NDU0MDIyMGUyYTIwZTc5Nzk4NmEzMGZhOThlOWNhNmJlZTY2YTYyNGRlODRiNDE4NzQ5MmU5NDYifQ"
         },
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/ArchitectureTest.java#L98-L137",
-          "version": "repo-lines-v1:sha256:6bd79e91be691ccd6f497560dc75740b255938d2ac0aafae366fdd1c5578fd63:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJiNTcyNWNhZmJiYzIwZmUyMmI3MTlmYmFkMDE2YmU0ZGRlMWRkZDY0MTM0NjNjYWE1ZmE0MTQ0OGU5NGZkNzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAwNWIyNjc4NDU0MDIyMGUyYTIwZTc5Nzk4NmEzMGZhOThlOWNhNmJlZTY2YTYyNGRlODRiNDE4NzQ5MmU5NDYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/ArchitectureTest.java#L98-L139",
+          "version": "repo-lines-v1:sha256:3a19473875a00218e046bc83447b53fabc6ed6fe8043abd888382cc27ec184bb:eyJzZWxlY3RlZExpbmVDb3VudCI6NDIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY5NzBlNGUwNzk1MmFlYWU2NzFmOGYyODRjZDFhMzBhNTM1YjM1MDU5OTRmOTVmNjA0ZTYyZDQ4NWNiNjZjMDgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYxODU0MmFlN2U1NmEwNTQ5OWIxOWMzOGJlMGUyZmZhMGEzOWI4ZDc3NmY5MjA1ZTkxOTg0ZjM1ZmRmMjAzYjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
         }
       ]
     },
@@ -344,7 +364,7 @@
     },
     {
       "id": "claim_e25b3ef07a1c49869d9996b9033eaa54",
-      "statement": "BifrostIntegrationTest is the suite's live-gated test: @EnabledIfEnvironmentVariable(named = \"BIFROST_API_KEY\", matches = \".+\") and the same for BIFROST_URL skip it wherever those credentials are absent (including plain mvn verify); enabled, it reads credentials from a SystemEnvironment and smoke-tests a real Bifrost gateway with one chat request (openai/gpt-4o-mini must return a non-blank answer) and one embedding request (openai/text-embedding-3-small over a @TempDir LOCAL/ERROR cache manager must return a non-empty vector); the bifrost.yml workflow supplies both values from repository secrets on pushes to main and PRs (with paths-ignore for docs/** and openwiki/** plus workflow_dispatch), gates its only job with if github.event.pull_request.head.repo.fork != true && github.actor != 'dependabot[bot]', and runs mvn -U -B -Dtest=BifrostIntegrationTest -Dsurefire.failIfNoSpecifiedTests=false test.",
+      "statement": "BifrostIntegrationTest is the suite's live-gated test: @EnabledIfEnvironmentVariable(named = \"BIFROST_API_KEY\", matches = \".+\") and the same for BIFROST_URL skip it wherever those credentials are absent (including plain mvn verify); enabled, it reads credentials from a SystemEnvironment and, over a @TempDir LOCAL/ERROR cache manager, runs five tests — a chat smoke test (openai/gpt-4o-mini must return a non-blank answer), an embedding smoke test (openai/text-embedding-3-small must return a non-empty vector that lands in Embedding_text-embedding-3-small.json), two sentinel cache-hit tests proving Bifrost chat and embedding are answered from entries cached under the native OPENAI identity without any request, and an AiServices tool loop replayed in full from the reloaded cache by a delegate that throws AssertionError if reached; the bifrost.yml workflow supplies both credential values from repository secrets on pushes to main and PRs (with paths-ignore for docs/** and openwiki/** plus workflow_dispatch), gates its only job with if github.event.pull_request.head.repo.fork != true && github.actor != 'dependabot[bot]', and runs mvn -U -B -Dtest=BifrostIntegrationTest -Dsurefire.failIfNoSpecifiedTests=false test.",
       "evidence": [
         {
           "resource": "repo://.github/workflows/bifrost.yml#L24-L28",
@@ -355,22 +375,22 @@
           "version": "repo-lines-v1:sha256:e8a4a7dba4a2d9dd863cede5c021e136214be64bc401910aaeb7906163f53f08:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5NmRjNDgxNDlmNWE4M2QxZWQ2ZGJiMzliYmM3ZTJiOTAyYWEzZDM0ZDZiZDVhZTRiMjkxYjY4ZGYwY2E3OWEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNmMmZhNzNmMDcwNDg5ZDk3MjRhMDI5ZGZiNTAyYWEwODg1MDdkMDg1NzliYmJjYzk0ZWQ5MzVjMWEwNTMzMTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjoyLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVkYTA2YTEwYTRjMWRkN2E0Yzg2MTU4Yzc2Y2M4Y2E3NDBlNTk3Y2I1ODMzZjVkMGIzMjQzMTU1ZmE2MjY3YWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdlMjc0MjI0ZTk4Mjg4MWQ5ODFiOGFkZGZkZGM5ODgwYjJmMWQwNzgwMzE1ZDcwZDVkNTE5MWM3NWY5NWE1YjIifQ"
         },
         {
-          "resource": "repo://.github/workflows/bifrost.yml#L59-L63",
-          "version": "repo-lines-v1:sha256:f6ff7ca7fbb599ea9f9e3b69db079bc715ed87bbba9c257ee9d28b25126555c4:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTU3ZmUxYzgyNTI2OTVjZDljNjA2OWM3NGZmNDQ3OTZkZGYwZTU1NThkMDdhYjUxZDI0ODIwOWIxMWZlZmRlOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMGYyNzFhOTNkZjA3NDMyMDk3Y2ZjYTk1ODUxMDgwYjg3YjRmMmM0YWZlMGY0ZmYyYTFkZDA1NjlhOThmOWQwOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODMwMDk0ZTZiN2YyMGQwNDFmNjE2NTYwNDE4MWQzOTc3OWFiZWYzNGNhMjEzZDc0ZjFjZDc1ZTNlYTRkNDg4YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+          "resource": "repo://.github/workflows/bifrost.yml#L60-L63",
+          "version": "repo-lines-v1:sha256:2ba6ea3f92042f7812c820a0037ba603ce6c11f9dc8f3ea5942160a208f1401b:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmRkODBiN2YxOGZlODE1NDk3M2IxMmRmZTcxOWUwY2M5Yzc3ZjcwMDFkM2ZiMGQ5MDBmZWUxMjlhNDJjMTAzYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMGYyNzFhOTNkZjA3NDMyMDk3Y2ZjYTk1ODUxMDgwYjg3YjRmMmM0YWZlMGY0ZmYyYTFkZDA1NjlhOThmOWQwOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzAyOTEwZWZkY2NiMGIwOWZiMmMzZDc3NjU4ZDI4ZDgwNDJiMTlhYTRmY2E1MGVlY2NlZGViMWQyNTE3MTJlNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
         },
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/BifrostIntegrationTest.java#L27-L66",
-          "version": "repo-lines-v1:sha256:0434ad296289d575c63cbe92a7876b3f27429f2f5b08238aaf78467c84c3d98d:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhZjIyY2YwNzMyNTkyYzI0NzE0MWNiZTYxZWZhMTEwMTI2MTJmNWEzMTIyYjlhZjliYmFmNTJmNTcyNGQxOTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ4YjFiMDVhMzYxNzRhMjk3NzhmMjA4MDE4ODBiMDYxOTQ2M2U0M2MxOGE3M2M1NjNkZjhlNTI2NTgzMjAwMGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/BifrostIntegrationTest.java#L45-L216",
+          "version": "repo-lines-v1:sha256:ba9feee37d850a135f7bd85ce57b314f86d326d2dee65c6b6524d6f098c0b443:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcyLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJlYzgyOTRlM2NjYTVlMTlmY2MxNTkxYzMxNDU1M2NjYWEyZWZmYThiYjkwYTZmNzJiZTQ1YzA0OWYyNjM3MWQ4IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI0MTJjYTM0NWNjZjc1YmY5YzA4MDZiY2U2OTViZThkZTgwOGI3OTk4NDI1MWE3YTU0ZDIwMmNmNjEwMWRkNDUxIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI4NmYxYWM4Y2Y3ZDZiZGRiNWJlMzBiYzBkMjQxMTU2MzBkMDNhOWE3OGE3YjJiODBhYTk4Y2Q4MjljNzQ4MWM1IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MCwiZm9sbG93aW5nQ29udGV4dEhhc2giOiJlM2IwYzQ0Mjk4ZmMxYzE0OWFmYmY0Yzg5OTZmYjkyNDI3YWU0MWU0NjQ5YjkzNGNhNDk1OTkxYjc4NTJiODU1In0"
         }
       ]
     },
     {
       "id": "claim_b7e4b301ed7341689bc8e41e5b123f76",
-      "statement": "BifrostTest pins the Bifrost credential seam hermetically over MapEnvironment, with no gateway: Bifrost.baseUrl returns the configured BIFROST_URL and throws IllegalStateException without one, Bifrost.apiKey requires BIFROST_API_KEY, and Bifrost.headers wraps the key as the x-bf-vk header.",
+      "statement": "BifrostTest pins the Bifrost credential seam hermetically over MapEnvironment, with no gateway: Bifrost.baseUrl returns the configured BIFROST_URL and throws IllegalStateException without one, Bifrost.apiKey requires BIFROST_API_KEY, and Bifrost.headers wraps the key as the x-bf-vk header; it also pins Bifrost.cacheModelName, which strips the provider prefix up to the first slash (openai/gpt-4o-mini → gpt-4o-mini), keeps nested names (openrouter/meta-llama/x → meta-llama/x), leaves unprefixed names unchanged, and rejects a name with an empty remainder.",
       "evidence": [
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/util/BifrostTest.java#L17-L42",
-          "version": "repo-lines-v1:sha256:f87306b249a46f217c97fd8264afff91fb5820f53c54c697bf0471d9993f6ada:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkzYjU1ZGE5MTBmMzRiMTQ0OWY2NGMxMDFjYzk4ZTk0MThkYjNlOWVmM2ZmODQ5NTJmMTYwZjg2YzYzODA1ZjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/util/BifrostTest.java#L18-L68",
+          "version": "repo-lines-v1:sha256:5afbd15c143854ed4ee232cd3a79f89c8cc938dfc10c3d704010c0df3c9f413e:eyJzZWxlY3RlZExpbmVDb3VudCI6NTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcxODQwMDMwNDY1NjRkMTIwMGQxYjFlZDgwNTU4NjBkODU5MmZlNzZmMmU2OTdhYzY5OWE4MmI3NTkzODE3Y2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUxNjc0YWMwMzliMTQyZDYyNzE1YmJkMGNhZDU3YmZmMTEyODdjZTI2MzZmYjM4MzAzM2RmOThhODVlMmQzZWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
         }
       ]
     },
@@ -379,7 +399,7 @@
       "statement": "Beyond the recording stub, CachedEmbeddingCreatorTest pins EmbeddingCreator.create's per-platform credential fail-fast against MapEnvironment-only environments — OpenAI requires OPENAI_API_KEY, Open WebUI its URL and key, and Bifrost requires both BIFROST_API_KEY and BIFROST_URL, each incomplete configuration throwing IllegalStateException while the complete one yields the platform creator — and the oversized-input handling for provider-prefixed models: a stub model rejecting inputs longer than 45,000 characters is answered by truncation and retry, resolving the embedding in exactly two model calls.",
       "evidence": [
         {
-          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/embedding/CachedEmbeddingCreatorTest.java#L126-L204",
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/embedding/CachedEmbeddingCreatorTest.java#L129-L207",
           "version": "repo-lines-v1:sha256:7e769f259183df867875f62f44c67449c623ecd8a19102bd4e7f92de65b7eb36:eyJzZWxlY3RlZExpbmVDb3VudCI6NzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJmMTc2MzE0Yzk3NmFhZWE2NTBlNTdjMmVmZTEzNGQ0MmE4MTY0NWI2MTZlMjgzNzUyN2ZhNzk3NDA5ODVkM2EiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjZjA5ZWIwYzU3NDRmYjk3MzMxYjk4ZmYzZmJmMDVhNjAyYmEzZjdmNjdlNWRhNWJlOTA5NTAzM2Y2MjU4MjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ4YzAzZjE0ZjMyYTQ3ZWFiZGZmMjc3OTcxMDliZDA4ZTdkYzY4NTg3YzQwYTkzMTBiYzI0ZjE2OTIzZjEwNzMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNhMWY2MThiNTY1ZDY5NGMwNmY4YjI4MWZlNWZjODhjNjllZDI0MmQ1Y2YzYjJjZGNjYWVlNjYxZjUzNjg3ZGUifQ"
         }
       ]
@@ -397,10 +417,120 @@
           "version": "repo-file-v1:sha256:6bf28b8c83debeb6a678fa990999028a99a833ab5260f4b7b51ba3c462412b0e"
         }
       ]
+    },
+    {
+      "id": "claim_52f91922b3d54a1ea0ecd870d28d11fc",
+      "statement": "LocalCache keeps a process-wide registry (INSTANCES) keyed by normalized file path so one cache file is backed by exactly one instance, and registers a JVM shutdown hook on first use that flushes every live instance; ClearLocalCachesExtension implements AfterEachCallback and AfterAllCallback to call LocalCache.clearInstances() — dropping all registered instances without flushing — after every test and test class, so stale instances cannot serve deleted @TempDir files and the shutdown hook cannot flush into removed directories. It is activated suite-wide by JUnit extension autodetection: junit-platform.properties sets junit.jupiter.extensions.autodetection.enabled=true and the service loader file META-INF/services/org.junit.jupiter.api.extension.Extension registers the class; persistence tests additionally call ClearLocalCachesExtension.clearInstances() explicitly between flush() and re-creating the manager to force reads from disk.",
+      "evidence": [
+        {
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/LocalCache.java#L87-L127",
+          "version": "repo-lines-v1:sha256:084d562f7d60881f7448695e4ba8b4a664cddb09b334e85304574768881f12dd:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg5MzMyYTBmZDZmNzEwNmIwNjljYTE5NTA5MGVhNjE0NmU3NmZlMmJhNjE0OTA3Zjg4OGQzOWU2YjFjYjU1NGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdlNWJiZTUxNTI1NTNiODAzMGU4ZDc1NzgzOTRmYTJiNDQzZmZhMmZjNzM3NzllNTBjZjNiZGNiNDVlNmMwZjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImEwZDQ1ZmQwOTE5MTc4Y2E2NDZkNmZkYWY0NGY1OGQwN2JlM2RmMWQxNzU5YThmNGI4NzJiZmE2Zjk2YTNkNDQifQ"
+        },
+        {
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/ClearLocalCachesExtension.java#L10-L28",
+          "version": "repo-lines-v1:sha256:b28e301730a189e20588adedd6ff375b92e620cc28417bafce3273ae0847e921:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM0M2I2MDQ3MTIyMTVkZGNhMTI4OGU4ZmQ3MTFmMjc5Y2U0NjRmOWY3ODNiMmZlNzg5ZDgyODZhMjdkOTMzOGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVhODc3YTY4OWQ4NjI4ZTVkZGU0OWE0NDlkZGEyZWFkOTgwZDdhNDAxNmM5ZmJjNjQ2MTdlMjMzZDlmMzRhYTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEifQ"
+        },
+        {
+          "resource": "repo://src/test/resources/META-INF/services/org.junit.jupiter.api.extension.Extension#L1-L1",
+          "version": "repo-lines-v1:sha256:71e33915a408100da6b935fec3bb8c7e3e8afbfff33b23b7ce8f5860da691163:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzFlMzM5MTVhNDA4MTAwZGE2YjkzNWZlYzNiYjhjN2UzZThhZmJmZmYzM2IyM2I3Y2U4ZjU4NjBkYTY5MTE2MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzFlMzM5MTVhNDA4MTAwZGE2YjkzNWZlYzNiYjhjN2UzZThhZmJmZmYzM2IyM2I3Y2U4ZjU4NjBkYTY5MTE2MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://src/test/resources/junit-platform.properties#L1-L1",
+          "version": "repo-lines-v1:sha256:fed9d00b0973a7a0427415f51244b1e68bcd26b1059d6d7d9063b838553162e9:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmVkOWQwMGIwOTczYTdhMDQyNzQxNWY1MTI0NGIxZTY4YmNkMjZiMTA1OWQ2ZDdkOTA2M2I4Mzg1NTMxNjJlOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmVkOWQwMGIwOTczYTdhMDQyNzQxNWY1MTI0NGIxZTY4YmNkMjZiMTA1OWQ2ZDdkOTA2M2I4Mzg1NTMxNjJlOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_ef433ceaed0a43a8838a5f1982556d45",
+      "statement": "CacheManagerTest.readsMigratedStyleFiles pins backward compatibility of the 0.3.x cache-file layout with two checked-in fixtures: copying src/test/resources/cache/Chat_gpt-4o-mini_42.json and Embedding_text-embedding-3-small.json (single-line JSON mapping KeyGenerator content UUIDs to serialized values) into a temp directory and constructing a fresh CacheManager must yield \"world\" for the chat prompt hello and the vector [0.5, -1.0, 2.0] for the embedding input hello under the same Chat_/Embedding_ file names.",
+      "evidence": [
+        {
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManagerTest.java#L116-L128",
+          "version": "repo-lines-v1:sha256:ff2c1d45e53c2934b504e7c3a9dbe26006fa1cc59274198957e3db8171e74b84:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYyZDBjODYyNmNhZGYxYTZmNDU0MDUxNmY0NGQ3YmM4NTg0ZDVjNjliZTU1MjRiZjA3ZmEyNzExNzUxMTAzNDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjZjA5ZWIwYzU3NDRmYjk3MzMxYjk4ZmYzZmJmMDVhNjAyYmEzZjdmNjdlNWRhNWJlOTA5NTAzM2Y2MjU4MjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU4ZWFmM2UxZGIyODRmNmE2ZmQ0ZTA2NmFlMmZiNjU0YWU2OGZkZmNmM2U3ZTRkY2E0YzJkZDIxNGE0OWI5ZDAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE4YWMyMmY3YmMyMzBhNTBlOWQwNDk4NDFiNzY5ZTM5NDc5MTI5Yjc2NTdmNmE4YjU4YzA2MDgzZWI4Zjc1M2MifQ"
+        },
+        {
+          "resource": "repo://src/test/resources/cache/Chat_gpt-4o-mini_42.json",
+          "version": "repo-file-v1:sha256:dd6ce5bca84c59a7694d0f92624c105448654e91122c2623970d33c37a3689ca"
+        },
+        {
+          "resource": "repo://src/test/resources/cache/Embedding_text-embedding-3-small.json",
+          "version": "repo-file-v1:sha256:46fbe3a0b0d8507b9251d17e8b9c4cbce6860c1b6c7dbe6a3236f080cf5ba806"
+        }
+      ]
+    },
+    {
+      "id": "claim_8a40affdf84f42ec9e65767303ad9227",
+      "statement": "EmbeddingRetryTest is hermetic despite testing network behavior: an in-JVM com.sun.net.httpserver.HttpServer on the loopback speaks the OpenAI embeddings protocol and is addressed through BifrostEmbeddingCreator with BIFROST_URL pointing at the stub. It pins the retry and length-fallback policy — a transient 429 or 503 is retried once with the byte-identical request body, a context-length 400 is not retried and instead triggers the token-length fallback with a truncated input, a persistent transient error surfaces as RateLimitException rather than a length problem, and a non-length error on a short input keeps the original error as its cause — matching CachedEmbeddingCreator's rethrow of RetriableException instead of misattributing it to input length.",
+      "evidence": [
+        {
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/embedding/CachedEmbeddingCreator.java#L191-L219",
+          "version": "repo-lines-v1:sha256:45e44f216c55350f003b85c167ba096b11e1519c7d0f82f93a5d93de813baa54:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM3MzJjNTgwNDk5NmMwNDE2Yzk3ZWE0YmE0NWE2YTA1MDZiM2ViNjFmMzkzNDc5ZTFiMDgwOGNmYTY5ZjUzMjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM5Y2JiYzY1NDY5ZGIxY2EyODQyZWZkOTdkZjdlZTJjZTZjYzE1NzE0ODJkMDFhMThiNzkwYTEwYzdjNTEwZjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJmYmJhODE3M2NkYzRkZjA4NzUwMDQ3YTIyYzg3MWMzZGRjMDNmN2VjNzE1MDRmODZjMmM3MzNhNzM2ZTU0YmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFiYTE5MTU4ZWIxM2IxMjY4MDVkOGQ0YWMwOTFmNzkyMzQ0YTcwNmEwOTMxZWE0NjBjNWRlMGY4NWVlZjJmNzEifQ"
+        },
+        {
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/embedding/EmbeddingRetryTest.java#L36-L166",
+          "version": "repo-lines-v1:sha256:e0065fa13b6e66fda52e2317a3e9a115f386854140907f472d0cf6483133d370:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMxLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI5NDYwZDUzYTJiNGFjODE4MGNmNzdmMzhhZmFjOGIwMWVkNTZjYTU3OGQ4OTRkYjJmMzM5MGFhN2IyNjY1MjUwIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI0ODkzZjQwZTM3ODFlYjg5NmM4MmQwNDZhMDgwNjdhMTFlMzVjZGYyZjFkZmFmMjZmZWE5MGI4ZGI2Njc2NDEzIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJlZmYwYjcxZjAwMDdmMGFmYjQ5MGFlYjU5YTJiNWIxYTdlZDEzM2ZjMzg0YTBjZjlkNzIwZjI3M2QxNTY2YzUxIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MSwiZm9sbG93aW5nQ29udGV4dEhhc2giOiI0MTJjYTM0NWNjZjc1YmY5YzA4MDZiY2U2OTViZThkZTgwOGI3OTk4NDI1MWE3YTU0ZDIwMmNmNjEwMWRkNDUxIn0"
+        }
+      ]
+    },
+    {
+      "id": "claim_6104882d557f435995e924e71e10b1d0",
+      "statement": "CachingChatModelTest pins the CachingChatModel tool-call caching surface with a ScriptedChatModel: a tool-call reply is replayed from the cache with its tool-call ids, thinking, attributes, and finish reason without another delegate call; different tool sets do not share cache entries while tool order does not change the key; tool-free requests store plain text and a hand-written cache file in the pre-change format is hit byte-identically and left untouched; and an AiServices tool loop is fully served from the reloaded cache with zero further delegate calls. bifrostSharesCacheWithOpenAi proves hermetically that an entry written through native OPENAI cacheParameters() is served to a BIFROST openai/gpt-4o-mini model whose lazy client never connects.",
+      "evidence": [
+        {
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/chat/CachingChatModel.java#L22-L38",
+          "version": "repo-lines-v1:sha256:56a81ddfc81a877b873cd62a0b63ee7045d08e2e1d5a9536cc7e8915a10e6370:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhZjIyY2YwNzMyNTkyYzI0NzE0MWNiZTYxZWZhMTEwMTI2MTJmNWEzMTIyYjlhZjliYmFmNTJmNTcyNGQxOTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNmY2Y0YjkwYzg5NGU1ODQ1Y2VlNzA5MWM5YTM5ZWYzODA1NWMxM2EyMmMwMjg2NGRlM2Q1MzYxYzk2MWNkZDUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJjYzI5MzZmMzk5MzRjNmU0YTYxOTE1OTYwYzEyZTQ2OWMyMzg1NzFmNWZiNmQ3YzUyZjBmZGI1MmE1ZjU0ZDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk3ZmNlZWFmNjkxMjU4MTg3NWE5MWZhY2EzMzM3YzdhNjkzYjUwOGJjMjA1OTQ1NzRmNGQzMzg4ZDhkMzAzZDgifQ"
+        },
+        {
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/chat/CachingChatModel.java#L90-L110",
+          "version": "repo-lines-v1:sha256:344ef87fbe643ce86cebf8bf996617a4ad948b5eb1f49c5e306a17911aefb204:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU3OGVmNmM0NDMxNzU0ZGM0ZWY2MDIxZTAyNzc3ZmRjYTdlMDIwNTc5NmQ4NjBiNjkxMjg5MTFiODUyNWNjODUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ3ODBlNTE1OGRkMzY0YmM4YjBhNjJiZmJjNzNlMWY2MDgyMmI4ZWNhM2MyOWQwMWJjMDFjODBmZjI1ZTMxMTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhmZDA0NDg0NjNjNjJkNDIxZWVlYWRkOTEwMjk4OGEzYTVhZjE2ODMwMWExM2I2ZDY3NmVmYTM1MGZhMmQyNmQifQ"
+        },
+        {
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/chat/CachingChatModelTest.java#L176-L305",
+          "version": "repo-lines-v1:sha256:aca5eefa059f9dcac6f67f28742565bc6f9732e3ddbea79bff68869b6790ad96:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMwLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI3YzJlMWYzNTc5ZjhjZWIyNWY5MmJlMTRiNzAwYWVmNmI3YWNkOGZhYzMyOGRkN2M0MzAyOWViNzQyYWJjYTQ1IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIxNDAzNzk1ZjUxYzYxZTQ3OTA1ZTg5NTY5MzQ5MGViN2UyMWIyNTc5YzQ3MWY5NWY2MmMyYjNmOTEyMWVmYzliIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJlOGVhZjNlMWRiMjg0ZjZhNmZkNGUwNjZhZTJmYjY1NGFlNjhmZGZjZjNlN2U0ZGNhNGMyZGQyMTRhNDliOWQwIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI3MzFiMmM0Yzc1YTc5YjJjYzE0ZWIzZDc1MWU1NzFhMGNjMTM4NzMxMjljNGMxNDMwNWY3ZWJhOGYxNDcxY2QxIn0"
+        }
+      ]
+    },
+    {
+      "id": "claim_eaa002482d804729b0c5c48c1489dd39",
+      "statement": "ChatModelProviderTest pins the cache-identity rules of ChatModelProvider.cacheParameters(): a BIFROST provider configured with openai/gpt-4o-mini and an OPENAI provider with gpt-4o-mini produce equal cacheParameters() (the provider prefix is stripped only for cache identity, while modelName() keeps it), and Open WebUI model names like meta-llama/x are not stripped.",
+      "evidence": [
+        {
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/chat/ChatModelProvider.java#L297-L308",
+          "version": "repo-lines-v1:sha256:780978ad6c9f08385597e00ecb0ff0f33d812ba416e479c4b079999cb539f6e3:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMyMzEyNjIwODU5M2E3NzdlZGM4MGE1MDQwYWE2NzVkMzQwNTJmYWQ4YzVlOTAxNjM4ZDQwMDQ5YzY1ZGY4MjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVlMmI5ZTIxZmRjODZmYzJjMmVlNDQ3MjE4NWQ2NzY0NjdiZGQxY2JmMmUyNGI0ZGM2NDRhYjFhYmIzMzI1NDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/chat/ChatModelProviderTest.java#L49-L66",
+          "version": "repo-lines-v1:sha256:6b787cadc11b548b865188b0539a8d4fe376421319279192f9919d8abbb829b6:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI0NDVlNmFmNmJjYTQyYmRlN2QyMTgwMGU1ZTZmM2M4NzAyODBlZWNlOGZmOTMxZDA5MGExZDQ4MzE4YTMyNTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjZjA5ZWIwYzU3NDRmYjk3MzMxYjk4ZmYzZmJmMDVhNjAyYmEzZjdmNjdlNWRhNWJlOTA5NTAzM2Y2MjU4MjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU4ZWFmM2UxZGIyODRmNmE2ZmQ0ZTA2NmFlMmZiNjU0YWU2OGZkZmNmM2U3ZTRkY2E0YzJkZDIxNGE0OWI5ZDAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMzNDI3MmYxYTdiZTNlNjAwNjQ3M2IzMTU1ZmFkYWZjYzc1YWY1N2FmODQ2Y2YxNmIxNGYwNjdmOGYzNDM5YmUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_08741e3ff72c48fe88159805f581bd1b",
+      "statement": "CachedEmbeddingCreatorTest.bifrostCreatorSharesCacheWithOpenAi proves the embedding cache-identity rule hermetically: a vector stored through an EmbeddingCacheParameter(\"text-embedding-3-small\") (the native identity) in a flushed cache file is served to a BifrostEmbeddingCreator for openai/text-embedding-3-small with zero model calls.",
+      "evidence": [
+        {
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/embedding/CachedEmbeddingCreatorTest.java#L207-L224",
+          "version": "repo-lines-v1:sha256:124e685f3f83dd666ea9f9be96411355a349d8c4b97ca386227cdc812860affc:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjZjA5ZWIwYzU3NDRmYjk3MzMxYjk4ZmYzZmJmMDVhNjAyYmEzZjdmNjdlNWRhNWJlOTA5NTAzM2Y2MjU4MjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjZjA5ZWIwYzU3NDRmYjk3MzMxYjk4ZmYzZmJmMDVhNjAyYmEzZjdmNjdlNWRhNWJlOTA5NTAzM2Y2MjU4MjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZmY2M0NjUzYmRmZjRlNTU4ZDQ3YjkxMzVlYjAzZjEzOGIwMmRiOGU0MWJhMGNhM2RmYWQ4Y2YwNDlmMjdhOWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNhMWY2MThiNTY1ZDY5NGMwNmY4YjI4MWZlNWZjODhjNjllZDI0MmQ1Y2YzYjJjZGNjYWVlNjYxZjUzNjg3ZGUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_47792cc01bed4f0e830998bcd2bf17dc",
+      "statement": "The CountingChatModel wrapper in BifrostIntegrationTest forwards defaultRequestParameters() and supportedCapabilities() to its delegate because the provider-specific defaults must reach ChatModel.chat, which merges them into the request (the OpenAI transport expects its own parameter type); CachingChatModel makes the same forwarding a production contract by delegating defaultRequestParameters(), listeners(), provider(), and supportedCapabilities() to the wrapped model.",
+      "evidence": [
+        {
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/chat/CachingChatModel.java#L113-L131",
+          "version": "repo-lines-v1:sha256:7b9e16305dbf857f946d70ac19d8fb4e958e11eaa8e0ec63b790a2ba177a012f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYyZjZhMDJhNjAzNjM2OWU0ODAwZTBmMzk1YjYzODAyOGFmN2I5NzNjMjM4OWFjZWUzYmRkYWRhNTg5ODg4NDIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM2OTQ2ZTEwMWU1ZTc4ZDkwYTUxMGM2OWYyNjZlZjc2NTQwZDMwOWIxYjgyMjY5NWI1MzE3MmVkMmNhYTAyNTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://src/test/java/edu/kit/kastel/mcse/ardoco/llm/BifrostIntegrationTest.java#L191-L213",
+          "version": "repo-lines-v1:sha256:a5fa6593eca1b4d4a5ea679ef93a79afe446d726f7e05ef33a1bfd80e392c4d7:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlNTQ4MjA4MzUwZTM3M2E1ZTE0ZDkxODFhZWUyYWEyOTlhNzIwZjg0M2Q0MGI3YTg0ZjY3NDZmYmY5ZjNjYWEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZmYzQwZTE3NjVhNDEwZGYxOGM3ZDMwMDY4NDg1NThkZGRmMGZlYzE0ZmI1ZjBmZWYyOThkNDU5ZDNmMjdkZjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk5OWJkZWZlZWFjYTYzNDBlMDI5MGRjODZlODg5Yzg5ZDVlMTg5YWE1YmE0NGI1ODViM2I3MDczNGY0YTYyZDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI0YTM2NWE5MGVjMTFlOTA0MzI3NTJjZjkzNzZlYzVlZDM2YjgwYmE1ZThlNjg1NGZjZjk4OTcwZDMwNDQ0NjkifQ"
+        }
+      ]
     }
   ],
   "verification": {
     "by": "openwiki/0.9.0",
-    "at": "2026-11-23T17:22:55.858Z"
+    "at": "2026-11-30T18:21:15.831Z"
   }
 }

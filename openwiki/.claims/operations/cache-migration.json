@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:a8c5ddafe94aa5be7f4bdecf070bb44bc0f8ec21dc7d48a38589fa0125b0fb61",
+  "claims": [
+    {
+      "id": "claim_02cce19aa9534f0aa85f74537f25410e",
+      "statement": "scripts/migrate_cache_0_3_0.py merges ≤0.2.x local cache files named <Origin>_<params>.json into the 0.3.0 mode-prefixed names Chat_<params>.json / Embedding_<params>.json, mirroring the 0.3.0 rename of the cache-file identity from caller class to cache-mode prefix.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L204-L226",
+          "version": "repo-lines-v1:sha256:b331588ec5f445c50e46e5a15da63077b46a551162b982fbe8e4f6003670964c:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk4ZmM0MGZkZGMyZDMxZDViNDY2MjExOTFhNTM2ZmVjNDI1MjFiMzlmMDk4MzliYjRkYWJhYWIxZGRmYTc1ZDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAyZTA1MjIxOWRiZDIxOGQzNTYzZWU0MzdkZTFmNmFhYTU3MjNiMmJkNjY3MDdhOWFmZmZhYjU2MDQ3YWQ3MDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVlZTllMzNmNGY2ZTcwNWJkOTRmNTk3NGY3N2RmMzRiZDMyY2FiMmY2OWUyZmI4YTZjMWMzNTYzMTQyNWY5MjkifQ"
+        },
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L1-L16",
+          "version": "repo-lines-v1:sha256:cc62e231e54a15b5e6a87a37d7fbc510b54a8c0b5d52e0529ea257c7b4e16a97:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ2ODJjYmRiNGM4YjA3NTE4YmY0ODZjNTg5OTBmYzM5MTc4M2FhMjBhOTE2YmZiMjdhZDIxMWViMWQ1YzM2NDIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2MWE5MTEyYTI5MThlMmFiYTAzZTE5YTJmMjIxYTAyN2FiNGI2ZjllOTQ2YTZjMzk4MTRmNTRlMThlMDdkZmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYzYTRlZjU0YTBjNDdhY2JjNzg2NzUyOWQ4YzI1YTMzZDQzYTMzMzRmYjU5NjliOGZmZmE2NTJlODMwNWQyNDAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_0d79b251c95d43189c33d028876a8fe4",
+      "statement": "The migration script's CLI is `python3 scripts/migrate_cache_0_3_0.py <dir> [--dry-run] [--strip-provider-prefix[=openai,ollama|all]] [--backup-dir PATH]`: --dry-run plans and reports without writing, --strip-provider-prefix defaults to the provider list openai,ollama when given without a value, --backup-dir overrides the default backup directory, and a nonexistent directory is a usage error (exit code 2).",
+      "evidence": [
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L210-L227",
+          "version": "repo-lines-v1:sha256:9a91e900425874df76eba9ca173922e7cf5670c2ddc647030995faee6e14260f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUwZjM4MjNkYWM3NDVhODdkNWU2ZGIxN2EyZDcwYmYwYjJhMzc0ZDhiMDMwMmEyN2UzMmEyYmM1NThiOGE1NDAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE4MDllNzBhZDY0Mzc2OGY3MjJmMTRiNzBmNjY3MTg3MWU3ZTcyZWU5YzM5ZDA2NGI5OGJlMDQ5ZmZjMGEyYmYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJmZGIyNzQxOGM2NGE4YWMyMWFhN2VjNTU5YWYzNzFmYjllMzdiYmZhNDkzYWU5NGE5NzNmYmQ2ZTlkYmU4NjUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c5c3dabc6c8d428ea0406bf297d4f35a",
+      "statement": "The default backup directory is <dir>/pre-0.3.0-backup, sources are moved there (never deleted) with numeric-suffix name resolution for collisions, so the migration is reversible and lossless.",
+      "evidence": [
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L159-L184",
+          "version": "repo-lines-v1:sha256:4e1f01c95776e4deb9167ef6738459014eecbdedf54045c5524216c4d7487bd0:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImExZjMzNzc2YWQwMzQ2ZmRkMTBmNGU0YTVmMmJhNDRlNzBmOTMyYWY0ZmNhYmViZTE1MDFhMzkzZmVkZjBlYzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY0NDNmMzRkMTQ0NjQ3NjYxNTg4YmQxYjE2YzM2M2Y2OTcwOGY2NmFhMTRhMGQ2ZWZkM2M3YzBjZmIwYzE2NDQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM5MzY5YmFlMjkzYzNiMGY2YWYzODE4YzJkMzhkMTYwNzc5NTJmN2I2YWQ0MDRhZDQ1ZDFlMzU5NzQ1YmI1YzkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNlNDU5NDg3MzlmMmMzYTE4Nzc1NGNkNTQ4MWM2MTA3YTQ0NjIxOGRlZDJmYThmMjQ0ZjBkNDFhODVkYjRiZTIifQ"
+        },
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L88-L88",
+          "version": "repo-lines-v1:sha256:c3e35b792e21f22595a56c681bdcfaaa4be17ceb2e00f0ecac9e63b2ae4dd57f:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzNlMzViNzkyZTIxZjIyNTk1YTU2YzY4MWJkY2ZhYWE0YmUxN2NlYjJlMDBmMGVjYWM5ZTYzYjJhZTRkZDU3ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzNlMzViNzkyZTIxZjIyNTk1YTU2YzY4MWJkY2ZhYWE0YmUxN2NlYjJlMDBmMGVjYWM5ZTYzYjJhZTRkZDU3ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDJjYjhiNmI3MDhjZTMwZjlhNTc0M2Q3N2YzNTY1MzY0YTY2NGQ5MGYxYWI3OTk2MDZkMzM1OTFkM2M2MWE2MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTkxMjJhMjY5NWM1NTBkNjdkMWQ3MWNlMTUzYjQwYmQ3Y2E4MzI1YjdhN2I4YmU4ZGQxMjkxNDFiZjkzMjU0YSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_50596a32ce0449509b50d6acf4811649",
+      "statement": "The script exits 0 when it produced no conflicts and skipped nothing, 1 when conflicts or skipped files remain, and 2 for usage errors or a missing directory.",
+      "evidence": [
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L226-L226",
+          "version": "repo-lines-v1:sha256:631c595184c3bea187a3dc3fbee68ee3ebcc7fe65a550b215311cb882704a6d6:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjMxYzU5NTE4NGMzYmVhMTg3YTNkYzNmYmVlNjhlZTNlYmNjN2ZlNjVhNTUwYjIxNTMxMWNiODgyNzA0YTZkNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjMxYzU5NTE4NGMzYmVhMTg3YTNkYzNmYmVlNjhlZTNlYmNjN2ZlNjVhNTUwYjIxNTMxMWNiODgyNzA0YTZkNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjYyOTkzZDg1ZTNmNjI0ZjY2NjEzNGU2MDEwMDllNTlkOWMwZjJiMTIxZDc3MjJiYTk3ZDc4MDRiZmI2OTBjYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2Q0MTM0MGNjMjM5YTE1OWNlOWI2MDIyZTlmNjMyMjgzMmUyZWFkNzZjYWU5ZTQ3NTRkMjEwZWI4ZmI2ZDVlOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_7c77d8a71b72411897bac202407ffc46",
+      "statement": "Legacy file names are recognized with NAME_RE ^([A-Za-z0-9$]+)_(.+)\\.json$ (origin up to the first underscore, params after it); names without a match are reported as SKIPPED with the reason 'name does not match <Origin>_<parameters>.json'.",
+      "evidence": [
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L107-L108",
+          "version": "repo-lines-v1:sha256:188cc0e59b2f3683a9fcfc5952cdd1406dd5ffbe212c6564072f2bbec16dff5b:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTIwYjc4OGQzYjgyYWUxNDFkNzA3Y2NmNWJmNzc0YmMwNjFlNDZlOGFmYTgzOGQ0MDJjOWUyYTJiOTJhNzQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDEyMDAxNTkxMTkyNGY4YzEwYjk5OGJmNmUxZWNjMWQ2YzQ0MTdkMGI0YWRmNmMxM2VmZDEwNDRlODAyZWY3ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTExYWNiNDg0ZjU5OWQ3M2QzYWY1MjJhMzE4MzZmMzk3ZDJhYzMzOWQzNDI5NjQ1NGM2ZWE0YzkzNGFiYmEwOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTMxNzg4ZmNkNzlhMjM5ZDlmNDA0MDNjN2ZkNWI3MWE5NmJjZDE2ZTBjZDUxNzA2Yjg4OWIyMTNhMjI3ZGJlYyJ9"
+        },
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L28-L28",
+          "version": "repo-lines-v1:sha256:7a6353cebeda0726501e5225a4e7b5116759539cd2a7eb3def5bd1d97a68273a:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2E2MzUzY2ViZWRhMDcyNjUwMWU1MjI1YTRlN2I1MTE2NzU5NTM5Y2QyYTdlYjNkZWY1YmQxZDk3YTY4MjczYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2E2MzUzY2ViZWRhMDcyNjUwMWU1MjI1YTRlN2I1MTE2NzU5NTM5Y2QyYTdlYjNkZWY1YmQxZDk3YTY4MjczYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDExYmQxNDE5MWNmMzQyOTc5NzgwMGYxMzc2MmYwM2UyMzQzYmE5NzEzZDJjOGE1YWQ3MzNmZDk5MDM0MDk1YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTFjYWQyNDExNWE4YWQ1ZmZlZWRhODA5OTllOTQ4Y2Y2ODMyODBkYjk5MjFmY2NhOWE0ZWU4M2RhZTA1ZTc1ZiJ9"
+        },
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L99-L99",
+          "version": "repo-lines-v1:sha256:21f881d6a3664327c7a9919c7dc4ee90805db1fefe89fe2896e91b97b826a3e3:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjFmODgxZDZhMzY2NDMyN2M3YTk5MTljN2RjNGVlOTA4MDVkYjFmZWZlODlmZTI4OTZlOTFiOTdiODI2YTNlMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjFmODgxZDZhMzY2NDMyN2M3YTk5MTljN2RjNGVlOTA4MDVkYjFmZWZlODlmZTI4OTZlOTFiOTdiODI2YTNlMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWRjMzFmOTE5YWYwM2E1YmQzNmVjZjBhNTAzNGFlNzEyOTdhNGI1MzczODE3Njg0NzBiY2UwNjVjNjhjNzQ1MyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGY0ZGRlODAwZGZjMTI5ODdmZmUxZmViM2M0YjJkN2EzOGE1Y2U1ODg1ZjE4ODg3YWYwY2EzZDQ4NTNiNzc1ZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_91ab01c3ff154b7786e6d6ba06a0ad49",
+      "statement": "Only llm-access caches are migrated: every key must match KEY_RE — a lowercase hex UUID plus optional '_fixed_<tokens>' suffix for the truncated-embedding entries CachedEmbeddingCreator.tryToFixWithLength stores under newKey = originalKey.localKey() + \"_fixed_\" + MAX_TOKEN_LENGTH; files whose keys are not UUIDs (e.g. ARDoCo's <MODEL>-cache.json) are skipped as 'not an llm-access cache (keys are not UUIDs)'.",
+      "evidence": [
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L110-L111",
+          "version": "repo-lines-v1:sha256:6c5867d53e5afcba950e2bf210422a4b1b6beeb196fd9ee4cd535aa86f453d77:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmEyZWM2NDdhMzFhMTAzN2YxZGJiMGY5MjhiMzAxZThiOGFhZjgyNWIyZjRhNWU0YWU2MjRmZThhNWM0ZWI0MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjI3ZGMxNjZlOGE2Yzc5ODNjZjY4ZDcwMzA5MWM4Y2I0NzRhYTY2ODYwZjc0MDkzODA3OTExMjllOWU2NmIzZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2YzZDI5YTI3NTZmZGYwNzdlNWE5YjA0MTYxYmFhMTc3ZmZiNmYxZWFiMzUwOWMwZGIzZWY4OTkzYTQ5YTVmZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2NhZWU4NTNjMGMzNjk3NzM3MWVhN2E0NDBlZWI1MzExMDFlZGQwYjc2MTYxOWM4YjlmODZmMDVmOWQzZWQwZCJ9"
+        },
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L31-L32",
+          "version": "repo-lines-v1:sha256:8f1c02dc93f20b5dc767daaa73404b978e541cfad01bfdce1a14981a23712dd4:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDM4NTEzZTgwYTJlNGFmYmI5ZGY5OGFjOTNiZjIwOWY3YTY3YzVkODg0NDM5ODFhNGQwZDA0NjM3MWJhY2NhMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTI2NWZkZmJiZGFkMTQ0OWFiNTVhODEyYWRlMzJkZThkMDNkYjA4ZmNlMDM3N2JhNWY2OTIyYjYyNWVkMjllYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjBjM2I1YzI5ODY3OTNmMGY2N2ZjNjhhOWFhNGZkM2U0YzE4NmZjZWUzZWI1OTM2MWRjNTQxNTgxZjE0NzQ5OCJ9"
+        },
+        {
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/embedding/CachedEmbeddingCreator.java#L232-L245",
+          "version": "repo-lines-v1:sha256:624c9a5e77b26c49a9549f6b2288625600f355b60b6f12c9744aece57fbae897:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYyNDJlZWZmMjhiMGJhYzc1NzY2OTNjOWNiZDBlMmU1M2VjMmFlNTgzNTA1YTY5N2E4OGExMjUyMDM5OWEyOWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1MjJjNDJjZDE5YzZkMDNkODA4YzQ1MjcyMDU1MjgyNWI3ZWExYzViNDkxYjIxODUxMWNhYzc0MTVjZjlkOWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYwNzM4YTUxOWU3MDYyY2VhZjcxYTY0ZWEzOThmMTM0Y2QzOWJhMTU2ODA5YjMyNjhmYzVjNzViYmY5NGUyY2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZlYTQ4ZDEyNGNkZDM2MjY3NGUwZjVjMDlmNjBkZDliYzg2MjY4ZWFmZjMwNWU5ZjZhOGJiOTQ5YzQ1Y2I4ZDIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_36452e1428c244aa82582f38b820fe2a",
+      "statement": "A cache file is only loadable if it is a JSON object whose every value is a string (the LocalCache Map<String,String> serialization); invalid JSON or any other shape is skipped with 'invalid JSON' or 'not a JSON object of strings'.",
+      "evidence": [
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L59-L70",
+          "version": "repo-lines-v1:sha256:ca47944d2cdcaa47f6e85d50c55f8450098370f78a7ff02b61ff201c24947326:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJkNGIwMmEzNmZkZmU1ZWQxYWMzMmFkNzlkNGU4ZDJjNWI5YjM1NTA4MTc1OTI4OWIwMTVhZGM5NzhiODIwNGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNlOGNjOGQ4NDMzYjIwZTcyMWU1ODEzZWUyMjE0ZTIyZDY0YzA3YTk3NDMyODUyMTI2ZTk1ZWNjNTIyODA5MjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNlMjdmZGU3N2FhODAwNzllOWRhNzc5YTVhMzkyMzAyYWIwNGM2NjNhMDg1MWFhZGQ3MTc2NDRhNGM2NWI5Y2UiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjIxNzVjOGU3NTk5Njg3MmM5MmE3YzM1NmM4NThkMDNjMmIxMTlmMWMyYmVjZjhmMTlhOTk4YjhjYjQ1NjM5MjEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_49bc225af97346e8ae8409ccc6bc6edc",
+      "statement": "Blank legacy files that match NAME_RE are reported as 'EMPTY <name>: nothing to merge, moved to backup' and moved to the backup directory without merging, instead of being merged or skipped.",
+      "evidence": [
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L101-L102",
+          "version": "repo-lines-v1:sha256:76d938fb11b1e9768144c8d2eaaed8f27ff8beca775ca4dc867bb55dd1f67bfb:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODg1YzQzZTEzZWUwZDRjZDc5MTJhMjQyNGYyZTY3Y2E0YjkxMmIzZWQ4ODJhYTE3MTIxYmViMDM5YzBhZjQxNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDM3NDY4MzVmOGFiOTEzMDUxN2QxMWI3OGRkNTQzY2NiNjFjYzI5ZmZlZTg5ZDkzODQyM2ViNmUyZjkwMjBlMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjgzNzZkZGFjOTliNjYwZjI5NWI3NDdlYzI2MGVmMDlmYzVhYWRkZTY2YzUxZDc3ZmZjNDFhZDQ3NmE0ZDRmYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmQ4ZDNhODJlNjlhMzY5ZGJiMTMxMWIzNWE1Zjg5ZDhhYmI1NTEyZjlmNDczN2UxOTgyOGU2MTJmOWRjMGIxNyJ9"
+        },
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L180-L184",
+          "version": "repo-lines-v1:sha256:bb96ee063f85ab5a6e824a345a93221e5ebd91186f05639724fdd0b8dbf8b441:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTkzYmZiYTdiN2U5OGUxMmI5ZDA4ZmRmZmRiNzc2MjIxZTI2ODE3NmU1NzYwNjJkNjczOGJiNGU5YTg5YWZiMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjQ0M2YzNGQxNDQ2NDc2NjE1ODhiZDFiMTZjMzYzZjY5NzA4ZjY2YWExNGEwZDZlZmQzYzdjMGNmYjBjMTY0NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2Y5NGFmYWE5NjJmZTUyM2ViZDUzZTQ0OWM4MjdhZWVkZGIyNmIzZjc3NzNhZTM3MGNmNTM1NWUwNDhmNzgzNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2U0NTk0ODczOWYyYzNhMTg3NzU0Y2Q1NDgxYzYxMDdhNDQ2MjE4ZGVkMmZhOGYyNDRmMGQ0MWE4NWRiNGJlMiJ9"
+        },
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L196-L196",
+          "version": "repo-lines-v1:sha256:01e83a8579fe0a3fc4cf1282ae1e0cd97cdb66b7f2f067180da991b242fff2c2:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFlODNhODU3OWZlMGEzZmM0Y2YxMjgyYWUxZTBjZDk3Y2RiNjZiN2YyZjA2NzE4MGRhOTkxYjI0MmZmZjJjMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFlODNhODU3OWZlMGEzZmM0Y2YxMjgyYWUxZTBjZDk3Y2RiNjZiN2YyZjA2NzE4MGRhOTkxYjI0MmZmZjJjMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTcwNmUxZjJjYjY4NGQ5NTg1M2MwODc0ZTA0MTBjMTY0MWZjYzc4Y2I3M2MzOTkzNTE1ZGJiNTBhOTBjZjBmNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTdmMWIwODFhZWJiOGIzYzNhZjZmMzdiYjIwNGQxOWZkNWU5NDRmYzViNDBkMGI3Y2E3YzRjYmY5NzdlNzBjMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_e305d08d29e74d12b7992ebad4a4f63d",
+      "statement": "Temporary files (*.tmp.json — the temp-file pattern LocalCache.write() uses) are skipped as 'temporary file', and names already starting with Chat_ or Embedding_ are left untouched as 0.3.0 files (they still participate in the case-clash check).",
+      "evidence": [
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L93-L98",
+          "version": "repo-lines-v1:sha256:3b45d75010e6a7c11f466c95837744e8db24801d611f2099efdb4b41e3e03771:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjZhZDA1MmM0NGI5NTNmMGQ4MzI4NmEyZGRkZWMyMTg1ZTdmMTg5ZGIwZTRmNTAyYzZmMDZmMzQ3NTg0NTRhNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjZhZDA1MmM0NGI5NTNmMGQ4MzI4NmEyZGRkZWMyMTg1ZTdmMTg5ZGIwZTRmNTAyYzZmMDZmMzQ3NTg0NTRhNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmJjOTJhODQ2MjE0ZjcwNTc5MzcxNjE2N2RiZGQ2ZGQ5YmNjODUxMWQ5ZTk0YzM5Y2UwMWFjYzk0ZmE5YTQ1YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzlkY2MzYmM5YTVhMWQxZmVkMGYxOWUyYTFiMjM0OTQwOTk3YjJlNzMxN2E0ZjgzMWUyNWE2YjZkODAzNzdiZCJ9"
+        },
+        {
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/LocalCache.java#L178-L180",
+          "version": "repo-lines-v1:sha256:1a3ea7e9300ba614cbf14724717507a66c173fe1fb0015b9aeb79293c7331971:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2I2MmY5ZjUzMmE1ZmFhZDQ3NDhlNjJhN2YwNWEyZjg1MjkxZjYyODkwZDM4Njk5MjJlY2Y5ZTdmNTA0NGEwNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZGM2NjEyZTVjMDliZDQyODJiODljMTdiZDA5MjFkZjY5YzRkMTYzNjkwYTI4NWFmMjRkMDU2MmMzNjY2M2E1YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmM0YjJjODY2NWVlZTc1Y2MzNWYyYTc4NjYxMzk1NTI2ZWVhOWRhNzRjZTI2ZjE5OWQ5NzlmZDMwMGQxYWZiMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjUwZjhmNzJmNDJhZTliZTUxY2I1NzBhOWU5M2QyYjc0OWE0MjljN2JkZTcyMjIyNTIzNjNhMjExZGMzMzdmYyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_7d7a99a2184941209f6346ccd66f0ddc",
+      "statement": "A recognized file's content must match its implied kind: every value a numeric list (_is_number_list, the serialized float[] embeddings) for Embedding_ targets, none for Chat_ targets; mismatched files are skipped with 'content does not match kind (embedding|chat)'.",
+      "evidence": [
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L113-L116",
+          "version": "repo-lines-v1:sha256:60fa2afd851b82242ea743c286b05b084daceff6907ac3bbb41ad662c829c063:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNThmZTU4ODBlYWI1N2Y2ZmEyMWY0MDA0MzJiZTkzNmVhMjVlOTdkZDVmMmQyNTUwZTNlYTYyNTkyM2Q2NTdlYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjZhZDA1MmM0NGI5NTNmMGQ4MzI4NmEyZGRkZWMyMTg1ZTdmMTg5ZGIwZTRmNTAyYzZmMDZmMzQ3NTg0NTRhNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjFmOWEyNWQ0MDg3NzQyMDgxZTEwZGVhMjg2N2JlNjc0MmE1YjVjNGI3NWJmOTg4OWRhMDRmY2I1NTEyYmJiMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2IwMjgzMzdkZmE4ZTRiZjczYjYwYzI5NjIxN2ZmYjEwNTExMTQ2MzJkN2UxNTRhZjc5Njk0OWNiY2ZhMWRjNiJ9"
+        },
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L51-L56",
+          "version": "repo-lines-v1:sha256:90862195b208334fa3a239e0422ccb3df88923ae5f452980519e3f11171f2cca:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTNkNTk0NTEyMWJmNzZiNmU4NDgyNWVlMGZiNWE5ZGI5Mjk3OWEwOGZmMzBiMzQzOTExODg4ZGEwZWU4NDRkZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzYwYjI2OWMyZWQzYjY1MjIyYjVjMDk0M2IzM2I1YjQ1MjdiOTA3ZmU1MjEzOTY3OThlNzI2MTQ0NTA1NjlkYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzE3YjFjOGI1NzQ2ZWNkMDdlNzJjZDQ0ZGJjYWUyZmIxOWQxY2EzOTM0MDlhYmFiOTgyMzU3MDU4YmYyNTM3MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDFiZGM2ZWUyNTYzODZhYWZkMjQzNTQ1NTMxOGE3ZDQwZGVjNTdiNGE0NjgxM2NiNTkzYjI2M2E2M2MxMTkwOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_1153a86eda324c84ac1adb21eb8d0b1b",
+      "statement": "Target names are computed by _target_name: origins ending in 'EmbeddingCreator' become Embedding_ files, everything else Chat_; a '--'-separated first params segment is stripped when the origin is BifrostEmbeddingCreator or (for chat files) when the segment is in the selected provider list or 'all' was given, mirroring Bifrost.cacheModelName's prefix stripping.",
+      "evidence": [
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L74-L83",
+          "version": "repo-lines-v1:sha256:7ad3c051b2071dadaffa9ab331fd1204e829bd9e4321ac9822177288459d2f94:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBlZDY3MDBjY2ZiMjc0ZDEwMjExYzhhNzFhZjQ1ZDI0Y2ZhMDk1NjVmNTQ0MzNhN2Q0ZmMzOTlkOGQzNWY2MWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMzNzM3NjFkNjA1YTk3YTYyYzIyMjUwOGVmZmEwNzNmNzE5NzBiMTMzMmNjMzY4MDQ1MzViYTEwNjY2MTJmZjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIxNzVjOGU3NTk5Njg3MmM5MmE3YzM1NmM4NThkMDNjMmIxMTlmMWMyYmVjZjhmMTlhOTk4YjhjYjQ1NjM5MjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRkY2U4Nzk5ZDcyNDA3ZWQ5ZTBiN2IyZWU3OTZjMWRiNWE2MGU0ZWM5M2UwMTNmOGM4NGY1N2MxMWE2YzIzMDUifQ"
+        },
+        {
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/util/Bifrost.java#L68-L73",
+          "version": "repo-lines-v1:sha256:a1fb7190e32c8dfc1363d209e4d771fbec6deebe046e072d1a7395b2b0f3a772:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWQ0OTI4NjIyYmY0NGIxZjdiNDEwNGM3ZTg1ZDI5MTMyOTRhNjliOGJkNThhMTI3YWNkZmQ0YjRhODBjNTQ4YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNmFhYmZhZjcxNTVmMmE1MWRiZDRjZjFiOGQzNDAzNmRlOTRkZTMyMjk0MjY2ZjViYzNkNTdjMzU1N2Y5ZmJlYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjFlNWI2NGM4MzYxOWIwZmZhZTg4ZTA5Yjg1NmVkM2JmZmNiN2JmMzcyODZjMGM2YzhlZGVhMmM5MTk1NTU5OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzc5NGQwMmE4MTIxOTQ0ZDE3NmQyNjVlOWJiOWNjNTlmNmFiODkwYmNhZGY4YWVmZGViZGJiYjRmMmVhODQ0NCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_078740356e22451a8c1b4b7318220070",
+      "statement": "By default only embedding files with BifrostEmbeddingCreator origin are stripped; chat files keep a possible prefix because a legacy caller-class origin cannot tell Bifrost from other platforms. --strip-provider-prefix without a value selects the DEFAULT_PROVIDERS 'openai,ollama'; =all (ALL_PROVIDERS) strips any first params segment like Bifrost.cacheModelName does in Java, which also affects other platforms' model names containing '/' (e.g. Ollama hf.co/...).",
+      "evidence": [
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L212-L212",
+          "version": "repo-lines-v1:sha256:6160b6a8f3fe8156fbb70eeba58bd1ede31626965d9ef0798bc912200280ae4c:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjE2MGI2YThmM2ZlODE1NmZiYjcwZWViYTU4YmQxZWRlMzE2MjY5NjVkOWVmMDc5OGJjOTEyMjAwMjgwYWU0YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjE2MGI2YThmM2ZlODE1NmZiYjcwZWViYTU4YmQxZWRlMzE2MjY5NjVkOWVmMDc5OGJjOTEyMjAwMjgwYWU0YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTdjMjJhNmI5N2IyNmFiOGQzODFjMWVlMDk2Yjg2NTQ0ZmYwMGQ5MTcxM2ZkYTZjZTI2OGE2NzZiODBkN2ZjYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjAxYWY0ZDcyMDRiM2Q4NjUyMTMwMjgyZDVmOTA1OWFhMjc4YjNmMWMwODQxYTcwNmYzYTRlNmU1N2I1Nzg1MyJ9"
+        },
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L24-L27",
+          "version": "repo-lines-v1:sha256:2618b7263a58d81445e8f3069264c3d134e0dd573f1974182cdb6b960bc90245:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2M3ZGZkNWVhNzE3N2E2NzY2MjRkNGZlNzE4MWE0ZTZiOTlmY2Y5YmZhZDM1NjM2YTQ5NTkzNDhiYzEwMjQwNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDFmOWNkOTE0Zjc0ZGFjZTRiZDczOWViMWE2YmNiMGU3NjMxZWJlM2UwNTA1NDg3NDA5ZmYyMzg4NTY2ZTI4YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDc3M2JhYTlkODNlNzAwYjVlNzY0ZjZkYjY5NWNhZGRiMjczZmU0NjMzZGZmYjY0ODZlMDFlNmRmOTA3MDEzZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTI2NWZkZmJiZGFkMTQ0OWFiNTVhODEyYWRlMzJkZThkMDNkYjA4ZmNlMDM3N2JhNWY2OTIyYjYyNWVkMjllYSJ9"
+        },
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L77-L77",
+          "version": "repo-lines-v1:sha256:017289044a543b96248c858de6c38e31c40121412ad9a87a33d0c24357a6fb2c:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDE3Mjg5MDQ0YTU0M2I5NjI0OGM4NThkZTZjMzhlMzFjNDAxMjE0MTJhZDlhODdhMzNkMGMyNDM1N2E2ZmIyYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDE3Mjg5MDQ0YTU0M2I5NjI0OGM4NThkZTZjMzhlMzFjNDAxMjE0MTJhZDlhODdhMzNkMGMyNDM1N2E2ZmIyYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjYxMjUxZWEwYzJlYWUzMjI2NjkyNzkxYTQyZjRkOTAwMjllYWU5NWQxYWY3ZDM2NjFkMmVhOTFiMjUyMGNmMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzFmNzc3MWJkNTM1MGFmZmU4M2NhOTQ5MTYyYWVjMmM5YmMxMzdhZGI0ZWY4YTY1MDYyN2ZhMTY2NGVjNWFhYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_b847fba36eb14229a4064319abfe2686",
+      "statement": "Every chat file that kept a possible provider prefix produces a report NOTE '<name> -> <target> keeps <prefix>--' advising to rerun with --strip-provider-prefix=<prefix> (or =all), because 0.3.0 would not find the entries under the prefixed target name.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L218-L223",
+          "version": "repo-lines-v1:sha256:9f11cfa79f27ef432141adf13d6f0bfdc6e564323c326347656db06307821307:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTRmNjYxYjIwZGIyMGZkMmZkNThmOGRlOWM0MGQzMDQyY2IyOWNkNWY5YWUzZTU1M2M5MzIzODJlOTQzNTE5ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNThhMGUxMWRjY2VhNjczMjRhNTNkNDYzZDQ1Yjc5NDEwMWMyYWJhOWY4ZDExZGUyM2UzN2FiNDc5N2JjNjllNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDNiM2YwYWFkNzM5NjBkMTlkMzc0MTQxM2NjYTcxM2FiZjQwYTc3NzYyNGVlNTEyYTVkMzAwZDQ0ODI1OTJhNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjAxNzc5MjY4NmRiOWM1MjM1YjRkMGE3ZTQ4OWEwNDhlOWJiNGRlMmVhMWFhNTAxYTk0NDZmNzIyZTQ4N2ZmNCJ9"
+        },
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L199-L201",
+          "version": "repo-lines-v1:sha256:9a4941a4200f0a6ff63b5361c8f83cd6d1aee2bd8323a58a27256be186a0a1c0:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTRlM2VmNDc5NzU4ZGM2ZmE3YzdjYzRiNWMyMmI1OWFkNWZlMzJiYzhmYTNiMDEyMjE0ZjU5Y2NiNWFhOThlZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZGQyYjRiZGU3YmMwM2ZjOTAxOGE3Y2JkMjg0NzZlYTE3OWEwZWNlMDNhZjQ3ZjEzNTBjNDU4NGMzMjBhNmU0YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGUzMzQ3ZTFlZGFhYTA0ZjQ4YTRlYWI2ZmNkNDBjMjIwZGE0MWMyNzEyMWNjYTFmNDllMTIzNGFkNGI4MzdiNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOGI0OGNjYWMyY2EwMGRhMzUzOWE2OTNlYTUzNzc2MTdlYTBkZTU0OGE3NWE1NjY1N2M2NzcxNzk1ZmIxMDYwNyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_4fb79a5e8a62497287622252b8a292e9",
+      "statement": "Files mapping to the same target are merged in sorted order with first-source-wins; a key re-occurring with a different value is dropped and reported as 'CONFLICT in <target>, key <key>: kept value from <kept>, dropped value from <dropped>' (driving exit code 1). An existing target file's entries are read first and own their keys; an unreadable target skips its whole group.",
+      "evidence": [
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L128-L154",
+          "version": "repo-lines-v1:sha256:23843c7d4786755097c29e8fddc3edfef0cb50414e8ec1a8bbfe6479f49872f7:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY2YWQwNTJjNDRiOTUzZjBkODMyODZhMmRkZGVjMjE4NWU3ZjE4OWRiMGU0ZjUwMmM2ZjA2ZjM0NzU4NDU0YTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNhMTkwN2NiNTY3YTU3MGYxZDVhNWQxN2YzM2NiNDQ1YjFkYmU4NDU2OTk0OTdlNGM5ZjNhZjE4MWJlMDMyMDQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRiZWJiMjU5ZjNkMGM3OTY4MGQ1ZDFjMWQ1NGIxMWZlYTYwNzRjZmUyNjMyZTVjZTRkZjgzYjY0Y2Y5MWU1MzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUwOGJmYTc2MjM0M2QwZGI0NmFiNGQ4Yjg3OTBhOGI5NTA5YjI3YTdiODZmZWYwMmY4NzdkMmUyODg1NTg2NzIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ef7caf37f156433cbdc429fbc6359090",
+      "statement": "Targets that differ only in case from an existing or planned file are skipped entirely ('target <target> differs only in case from <other>') because Windows/macOS file systems are case-insensitive and would otherwise overwrite each other.",
+      "evidence": [
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L119-L127",
+          "version": "repo-lines-v1:sha256:5930795537c45ac28062ce62879bfdf671b5678f25c10ff8b32c854bdb6056da:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjRlNTIyYmNkNDczYWI2NDg5Y2Q1NTA0NWYwMzk2MTU2YWFmZGI2MGQ5OTZhMjhmNzhjNmU2MjNjMDU1OGEyOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMGRhN2IzOTdhNGJjNDlkYzRhMDE4MTk0YmIyZmVjODE2MjM4NjI1M2ZjYzIxOTI2NmY2ZWZiYmNlYjUyMDlmYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2Q2ZTI4MDU3YzM0Yjg0NDAyZWFhNzAxOTIxOWQ3NTVlOTRhYmMxODZiNWMyZGJlZGVkMmViNmUxYWM3ZTExYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDQwZDIyMDdkYmU0M2NjYWZjYmM5YWFhMmMyMTE3NWI3YmU2Nzk4YzRhYzNhNTZiOWMzYzE3YWZhNzEyZThjNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_5ad93f7cdc9c43d4a2e58c4ad2118a59",
+      "statement": "apply() writes each merged target atomically: a mkstemp temp file in the cache directory is filled with the merged JSON (compact separators, ensure_ascii=False), copies the permissions of the file being replaced (mkstemp files are owner-only), and os.replace replaces the target; on failure the temp file is removed.",
+      "evidence": [
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L159-L175",
+          "version": "repo-lines-v1:sha256:efc780316214bcc699eb11b1f0bd34d18bdbb8ec28853c77a9b0f86eed2fde82:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImExZjMzNzc2YWQwMzQ2ZmRkMTBmNGU0YTVmMmJhNDRlNzBmOTMyYWY0ZmNhYmViZTE1MDFhMzkzZmVkZjBlYzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ5MzNhNWQxNjliMmY1NDhlZTg2OGM5MDBiM2RjMjQ2ZmMzZTA2YTkwM2EyMDI3YjdlZDViNmM2NjcxYzI1Y2YiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM5MzY5YmFlMjkzYzNiMGY2YWYzODE4YzJkMzhkMTYwNzc5NTJmN2I2YWQ0MDRhZDQ1ZDFlMzU5NzQ1YmI1YzkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU3ZDA2MWNhNTgxNDViYzAxY2M1YzQwNmRlOWI5NTAzZjQzYzAyZGY4Mzg2OTZmZDg2MTA3YmFiNDAwNmVlMWQifQ"
+        },
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L163-L163",
+          "version": "repo-lines-v1:sha256:e5ddc06be8d73f16ed9e5130b83857b2c84c3bdcfc2430b20c4410d082aff1db:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTVkZGMwNmJlOGQ3M2YxNmVkOWU1MTMwYjgzODU3YjJjODRjM2JkY2ZjMjQzMGIyMGM0NDEwZDA4MmFmZjFkYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTVkZGMwNmJlOGQ3M2YxNmVkOWU1MTMwYjgzODU3YjJjODRjM2JkY2ZjMjQzMGIyMGM0NDEwZDA4MmFmZjFkYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmIwNDliZjA5MWFmNTYyNmEwMGUzNWRiNGI0ZTMzMWQzMDJlNzdjM2Y4NzEyZWUxNWNiMDhmZmU3MmYzM2E5NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDU0ZjJkNjNjZWYwYmNmNDFmMTlmYTk3ZDc3ZTQxNDI1NDI2Njg5MWJlZmUxM2ZhNTMwYTVlZmJlNzViMTBiNiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_c090d98d565c4bde8c10babee5152665",
+      "statement": "The backup move uses _free_name to append .1, .2, … until an unused name is found in the backup directory, so no original file is ever overwritten; blank legacy files go through the same backup move without merging.",
+      "evidence": [
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L151-L156",
+          "version": "repo-lines-v1:sha256:3a925472829c5e23ab6d6da36bfcecb9dfaf903cd6a1223380f7d6d5d4f2bc7c:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2FmODhlNDBlYmVhYWRmNTIyNDg5MTkyZmZjYTFjNDA4NjNiNDAwNGFhYWFmMDViYWE3NTRlMWEzOGVhNmIyNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDk3ZTE5OTYwNGNhYjJlM2FiOTZhNzM1MDljNzI2MzM1MTcyYjkwOWJiNDUxZTMwN2MxMGY1ZWExOWU0ODc0NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODUyZGRmNjViYWQwN2I2OGIwMDY4MzY5NTM4ZWNkMjc0NWNmNGZmNmRlNjkxYzlmOWI4YTI3NTJlNTc2ODZjZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmVkZDc2YzI2OWM5ZjQyMzRmMTU0OWQ2OTlhZjExOTBkNGI0ODJkMTFjMjJjOGJlMDAwZDdiMmM3YjhjYzIyZSJ9"
+        },
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L175-L184",
+          "version": "repo-lines-v1:sha256:2a6db9ae94224ab3426d2fd610181d66d20848d00e6ee88054aaadaf3dcfe7b6:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ5MzNhNWQxNjliMmY1NDhlZTg2OGM5MDBiM2RjMjQ2ZmMzZTA2YTkwM2EyMDI3YjdlZDViNmM2NjcxYzI1Y2YiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY0NDNmMzRkMTQ0NjQ3NjYxNTg4YmQxYjE2YzM2M2Y2OTcwOGY2NmFhMTRhMGQ2ZWZkM2M3YzBjZmIwYzE2NDQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJmOTIyYmQ5MTVlMWU4MjZhMWM5YmQ0MWJkYjA3MGI5MWM0NDU5NzcxZGE5NDFhNGFiYmRiMDY3NTBiNDQ1NzUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNlNDU5NDg3MzlmMmMzYTE4Nzc1NGNkNTQ4MWM2MTA3YTQ0NjIxOGRlZDJmYThmMjQ0ZjBkNDFhODVkYjRiZTIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_aaf8301a9e49466f917f4f98fa651a2b",
+      "statement": "The report lists per target '<target>: N entries' with per-source '<- <name> (+N new)' contributions, CONFLICT/EMPTY/SKIPPED/NOTE lines, 'nothing to migrate' when nothing was recognized, and 'dry run - nothing written' under --dry-run.",
+      "evidence": [
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L188-L205",
+          "version": "repo-lines-v1:sha256:30fea287535ea5ae93028902c5c1a0f47ed5d063f146cd0420b7aa8d93ac396e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUxNDNkOGI4MzRjN2YwMzkzOWUxMGJlY2YyZDRlMTZhYmEzZjM5YjcwYmI1Y2UyY2YxMWRiOWRmZTNjYWFhMjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJmYzI3NGU3ZTE3MDhjMjVlOWE1YmE0NjQwNGEwMDdiNmVhZmVhZjkxMWU5ZDIzZTBkNGRhYzQ3MjVjN2IyNjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNlNDU5NDg3MzlmMmMzYTE4Nzc1NGNkNTQ4MWM2MTA3YTQ0NjIxOGRlZDJmYThmMjQ0ZjBkNDFhODVkYjRiZTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjEwMGMxMzA4MmZhNjYxNjdhNDQ4N2E0ZDI5YTVjYjY4YTdhZDUwYjU0NzUyN2Q3MzAwMGUyYTMxNDljNTJmNTMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_fcb09821c0de448e9968c2b1ef7722fb",
+      "statement": "Redis entries are not migrated by the script: 0.2.1 Bifrost entries embed the provider prefix in the serialized cache key that is the Redis hash key (cacheKey.toJsonKey()), which 0.3.0 no longer looks up — the old entries are simply no longer hit.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L225-L227",
+          "version": "repo-lines-v1:sha256:75dfbea98cab76303e3f99f9c17cf322752d471beab0bb8c4680c9e66687ba36:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzVlMjc4ZjczMTc2MjI1NzJjOTRiYWI1NDZkNzk1MGQxM2NkMGE0MTM4MWFhMmZlN2MzYWVjMTA0YzVkMzRlNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOGZjYWU5ZDM4OWNlZmRmNjg3YzY5NmE1OTgyOWYzZmQ2ZmIyMGNiZmU4NmYwMzAxNzA1N2U3MDZhZjZjNDAxZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmE1ZTI2ZmU3ZDhiMjdlMjdmYzNkZjI1MzE5YjFiNTQxNzBjNjcyYjI4ZmNjYjhiZjg3NzFlOWZmZmEzMTkwZSJ9"
+        },
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L1-L13",
+          "version": "repo-lines-v1:sha256:15b00c07cab1d088f445397cde4916669dd660ec063c85ab82d2ea37de2b37a0:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ2ODJjYmRiNGM4YjA3NTE4YmY0ODZjNTg5OTBmYzM5MTc4M2FhMjBhOTE2YmZiMjdhZDIxMWViMWQ1YzM2NDIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgzODJjNjIyMTNhODlhNGUwZGRiMDE4OWY4YWIzYTcyNjMwMTFkM2E5YjY4ZTE0Y2FkM2M0M2E0ZTRjMzYxZWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVlOTVlY2FhMTNmYTg3N2IxMjE4YjEyNWNmMWU1Yjc4MTBmZjk2YWI0NTkxMDIwODE4ZmYyNmQ5ODRjMDZiNDkifQ"
+        },
+        {
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheKey.java#L13-L46",
+          "version": "repo-lines-v1:sha256:50314e1314ca8ed9e731c1697ab4fc24bc138b701b18f44f1fca1dde62543d84:eyJzZWxlY3RlZExpbmVDb3VudCI6MzQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM5Y2JiYzY1NDY5ZGIxY2EyODQyZWZkOTdkZjdlZTJjZTZjYzE1NzE0ODJkMDFhMThiNzkwYTEwYzdjNTEwZjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJkNGRjZjdkNTRjNmZhOTNkNmNiMDg4OTBmMGYwNmRmODA0NTFiYzc0YzMwYTY2MmJkMmUzYWQwMGFkMDA4MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU3OTE5NjQzM2YxNGQzZjgwMjQ3ZjQ1OWQwYmIzNTdkZWI0ZGU5YjJlNDA2N2Q4ZmY0MmNhYjVjNDc4NDJjNzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEifQ"
+        },
+        {
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/RedisCache.java#L96-L126",
+          "version": "repo-lines-v1:sha256:7492fcaf7d45cd3be3c0827f2f3d2facf2be314631b49d745aaf5f80fd46eb67:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZhMjBmODFmNTE4OTNiMDI0ZGUwYjY4ZDIxYTFkMDU1Yjk3NDkxZjEwMGU5ODMzZGY4NGJhODBlMDUwYjkwNGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZhNDA3ZDBkYjYzNmNiMjNhMzM3ZTEwNzU1ZWMwZTg2NjA3Mzg1MWMyYzcyMzExOGU3MWY1ZDY1NTZjNWRjODgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc4Mzg0M2YxNzAyODUwNTUxMjFjZjZjZTljYmI0N2EwY2VlYmEzM2Y5ZTc5OTQ1OGI0YTBhZjA3MDNjYmFiZjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVlMmI5ZTIxZmRjODZmYzJjMmVlNDQ3MjE4NWQ2NzY0NjdiZGQxY2JmMmUyNGI0ZGM2NDRhYjFhYmIzMzI1NDcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_553f607d541743ecbddce36dcb4b33d9",
+      "statement": "The script must not be run while a cache directory is in use by a running application (its docstring warns against it): LocalCache instances hold entries in memory, write through <file>.tmp.json, and flush on JVM shutdown, so concurrent migration can interleave with those writes and lose or corrupt data.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L222-L223",
+          "version": "repo-lines-v1:sha256:baf0fead4c6652563d950397df44b3d1af247cd2fdfc52ddcaca7f876bfa37ec:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzkzMzM4YTY1OTBjN2YzMDIxNDBhNzc1YWIxODUxNGRmMGIwM2UyNGM3OTY5ZjI5ODcwN2M4OTBmODY0MDQxNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNThhMGUxMWRjY2VhNjczMjRhNTNkNDYzZDQ1Yjc5NDEwMWMyYWJhOWY4ZDExZGUyM2UzN2FiNDc5N2JjNjllNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDQwMjVkNWRkZjhlZDIzMDcwNzhkMGUzNGU0Zjc1ZjViMmRhN2ZmNjI3N2FkMzAwOTRiZDk2ODUwYmZiNmE0MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjAxNzc5MjY4NmRiOWM1MjM1YjRkMGE3ZTQ4OWEwNDhlOWJiNGRlMmVhMWFhNTAxYTk0NDZmNzIyZTQ4N2ZmNCJ9"
+        },
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L13-L13",
+          "version": "repo-lines-v1:sha256:8382c62213a89a4e0ddb0189f8ab3a7263011d3a9b68e14cad3c43a4e4c361eb:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODM4MmM2MjIxM2E4OWE0ZTBkZGIwMTg5ZjhhYjNhNzI2MzAxMWQzYTliNjhlMTRjYWQzYzQzYTRlNGMzNjFlYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODM4MmM2MjIxM2E4OWE0ZTBkZGIwMTg5ZjhhYjNhNzI2MzAxMWQzYTliNjhlMTRjYWQzYzQzYTRlNGMzNjFlYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODhmNDk4YTcwMjFhMTRiMGEwM2FhN2I4ZWNkMjg1MTNkMWNlMTRjZjlhNzRiNTJmMWI5M2I0YjVmYjM5ODYzZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZWU5NWVjYWExM2ZhODc3YjEyMThiMTI1Y2YxZTViNzgxMGZmOTZhYjQ1OTEwMjA4MThmZjI2ZDk4NGMwNmI0OSJ9"
+        },
+        {
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/LocalCache.java#L171-L184",
+          "version": "repo-lines-v1:sha256:06463d2053d87fa1db9dc819599a763d2cce8f3861e7c5f2edcd380625f568c4:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNkMWUxZTI2MGJkYTc3MmZhYTk4MTU1ZDM4MDhmMDk1YzhiZDJhN2U5YTUzNmNiNzdiOWE0N2M3MTQ0NjE2NzgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgwMWQzMzA4ZjAxMjkzZTY0MGU4ZTIwNGVkZjlmNmZlOGY3YmZjZTVkZDczYWE4NjRiY2EyYmM5NWExN2ExZmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYxNTRkNGM1NmVlMWFkZjA2M2Y2ZDdkMjc0NTJlMjlkYjdhMjE2MTlmMTQ3YjIyZjI2MDU4YTE3ZDdiOGIxZjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk5OWJkZWZlZWFjYTYzNDBlMDI5MGRjODZlODg5Yzg5ZDVlMTg5YWE1YmE0NGI1ODViM2I3MDczNGY0YTYyZDgifQ"
+        },
+        {
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/LocalCache.java#L88-L107",
+          "version": "repo-lines-v1:sha256:148cce14e782daf5eaec8471325a60aaec68c02812a3053d3eab0e8391b270ca:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIxZWVmOTg3YmQ4YWVmYzI1N2VlNzJmM2ZjMGZhMzg4NGU3Njc5ZDQ3NjllZWU1MmYwMDRjY2ZkZjdkM2U5MTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImViMmU5YzdiYjFiYjcwMDk2NzFkYTA4YTRkYTM4YWU5MDIzOWM1NDkwNWQ2NWNiMmFkYzUxYmE0Mzc5ZmQyYmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNhNGFkN2FkY2Y1MjM1ZWE2MTY3ZGVmYTI0NDRkMDNkNDRhNWU1YzJlZmZjMDVkNWVmN2IyYzU3YjIwZmViMzcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_79c8bc30b26741179abd0eb5ddb6de5b",
+      "statement": "The 0.3.0 data model being migrated to: cache names are the mode's cacheNamePrefix (Chat/Embedding) plus parameters() — ChatCacheParameter.parameters() joins model name, seed, and temperature, omitting temperature at 0.0; EmbeddingCacheParameter.parameters() is the bare model name — independent of the calling class, with '/' sanitized to '--' in file names.",
+      "evidence": [
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L83-L88",
+          "version": "repo-lines-v1:sha256:40157c5814cf153c10a4ddfcc29b7f098668b3e4bbf4b29e810b91ecc4f1e9ae:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzM3Mzc2MWQ2MDVhOTdhNjJjMjIyNTA4ZWZmYTA3M2Y3MTk3MGIxMzMyY2MzNjgwNDUzNWJhMTA2NjYxMmZmNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzNlMzViNzkyZTIxZjIyNTk1YTU2YzY4MWJkY2ZhYWE0YmUxN2NlYjJlMDBmMGVjYWM5ZTYzYjJhZTRkZDU3ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzYwYmQ1NWQyNjRmODQ4ZGUyODk4ZjFmNjBkNzYyYmM5NmMyODAzYWM4MDRmYmQ0MGIyODUyZDY1MGUyZTU5YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTkxMjJhMjY5NWM1NTBkNjdkMWQ3MWNlMTUzYjQwYmQ3Y2E4MzI1YjdhN2I4YmU4ZGQxMjkxNDFiZjkzMjU0YSJ9"
+        },
+        {
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/CacheManager.java#L210-L216",
+          "version": "repo-lines-v1:sha256:d8dac631290f28a5012d2adeb9ee946d90b6f293cd60505582808395328eda58:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2QxZTFlMjYwYmRhNzcyZmFhOTgxNTVkMzgwOGYwOTVjOGJkMmE3ZTlhNTM2Y2I3N2I5YTQ3YzcxNDQ2MTY3OCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDAxYTE1M2JkYTE2ZTY5YzVjOTc2NmU3YzNjODIzZGE4ODAwMTg4ODBiYjZmMDhlMmIzZTUyNWRkYTBmNTJkNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjg1Y2I2NGUzNWVhYjI5NGY3YjA0ODQ3MDBlN2I1NDkwOGI5NTY4NjM2MzkwYTFlYjFiODQ2MWZjMmIzYjcwZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2NlNTcyYWNiNzhkNjc5NmE4MDAxNTZiNTQ1OWEzNjhjNzUxNzE2MzUxOGY4MWIzMmFkYmY2NzZmNzgzZjM5YSJ9"
+        },
+        {
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/LargeLanguageModelCacheMode.java#L13-L30",
+          "version": "repo-lines-v1:sha256:cd4a83c3e3a788b60f8d534d2a7ce3ffe275646082defb241d47168d1cacf251:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM5Y2JiYzY1NDY5ZGIxY2EyODQyZWZkOTdkZjdlZTJjZTZjYzE1NzE0ODJkMDFhMThiNzkwYTEwYzdjNTEwZjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE0NTQxMjVmZWNiNDVlMzc1NTViNGFmNjdkNzM2MTExMDFkM2E4NzMyNzViYzNiMDAzM2VkYzVlZTIzMzllYjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRmODBjZTU0NjBmMWExOGExOWYwZDlkNjEzNTYwN2Q2MzYwYmU5NDQ3Mzg4MjVjMzY3OTAwNjkyYWNlNTA2MGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM3OTRkMDJhODEyMTk0NGQxNzZkMjY1ZTliYjljYzU5ZjZhYjg5MGJjYWRmOGFlZmRlYmRiYmI0ZjJlYTg0NDQifQ"
+        },
+        {
+          "resource": "repo://src/main/java/edu/kit/kastel/mcse/ardoco/llm/cache/chat/ChatCacheParameter.java#L18-L25",
+          "version": "repo-lines-v1:sha256:1d7f3d567633bf1365581395ccbf2cfb3f143c25b0bc428f81d4f70d431e115d:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDEzNjZjNDk5MmQzYzRiZTUzYmNlMThmNTc1NDA3Mjc1NDA1MjM3MzkxZTZiZWM1OTAwMzQwYjRlMGE1NzQ5NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDg5M2Y0MGUzNzgxZWI4OTZjODJkMDQ2YTA4MDY3YTExZTM1Y2RmMmYxZGZhZjI2ZmVhOTBiOGRiNjY3NjQxMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjM5YmQwYjBkYjEyODJhZWY4ZWYxMWNjYWQ3NWJhNDhlMWNmMDAxMGQ1YWQwNjY2MWM2NzdkNjVkZDlkNzUxMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzE0ZmE3NmQxM2ZlODVhODUwNDY1N2I2MDAxNGJiMTYwZTA5N2YxZjllMzU2MTgwMTMwY2UyMjk0Mjg0NjI1ZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_febfbae4f653444580c756ee1b4f4e10",
+      "statement": "Non-regular entries are ignored silently (no report entry): directories, non-.json files, and symlinks are filtered out by the scanner before any classification.",
+      "evidence": [
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L219-L220",
+          "version": "repo-lines-v1:sha256:648c809abc064c4c3a10676f73dfe2b7e92b49f1e4e1a0b1c4cf45bb50913fee:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjkxMzg4NjIxNmI4ZmY2Y2IyOTFiMGQ5ODVmZDg0MzNkOTlmZmM1MWZkNjM4NzhlZWQ5M2YwM2Q4MWYwMDJlNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWY4ZjhmZDhiODYzYmQ4YmE0MmVlODA0ZTE5MTkwODc2Nzg3MjFjYTI3NWQwZWMxNDY1OTI0Y2UwMDUwMjFmOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTc3NTA1MzRjNmQzZGVjMDNkNjkyOTc3Yjg0ZmU2YjNmZTFmM2RiNzQ5ODM0NzdjZDkxMWIwMmQ0MzBjY2FhYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTRjYWEwYzNmOTUzNGQ3Y2E1ZmFhOTQ3ZTAzMmVjMjU3MjVhOTk2MDNmNGJhNTNlYWZiMjAwMzI1ZjQ3OTkyYSJ9"
+        },
+        {
+          "resource": "repo://scripts/migrate_cache_0_3_0.py#L92-L92",
+          "version": "repo-lines-v1:sha256:81671e35515712c3ae07afb05ff893de159a4e5d690e6e985d366434f127e689:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODE2NzFlMzU1MTU3MTJjM2FlMDdhZmIwNWZmODkzZGUxNTlhNGU1ZDY5MGU2ZTk4NWQzNjY0MzRmMTI3ZTY4OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODE2NzFlMzU1MTU3MTJjM2FlMDdhZmIwNWZmODkzZGUxNTlhNGU1ZDY5MGU2ZTk4NWQzNjY0MzRmMTI3ZTY4OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTkxMjJhMjY5NWM1NTBkNjdkMWQ3MWNlMTUzYjQwYmQ3Y2E4MzI1YjdhN2I4YmU4ZGQxMjkxNDFiZjkzMjU0YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTgzOGMwNTYzMzVmMzZkYzhmZDQyOThiYmQzNDA4OTUyZTMxOTIwNmNiYWJiNTc0MzVlMGYxMDAyNTA3NjYwNyJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-11-30T18:21:15.831Z"
+  }
+}
